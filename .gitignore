@@ -1,0 +1,6 @@
+
+# Protect secret files
+.env
+.env.*
+!.env.example
+backend/.env
