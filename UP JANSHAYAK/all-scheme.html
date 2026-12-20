@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>All Government Schemes | UP JanSahayak</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="jan-catalog.css">
+
+    <script defer src="schemes.js"></script>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #16324f;
+        }
+
+        .directory-header {
+            background: #102c4c;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .directory-header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .directory-hero {
+            text-align: center;
+            padding: 55px 20px;
+            background: linear-gradient(
+                110deg,
+                #ffdbad,
+                #ffffff,
+                #c4e8cf
+            );
+        }
+
+        .directory-hero h1 {
+            font-size: clamp(28px, 4vw, 46px);
+            margin: 10px 0;
+        }
+
+        .directory-hero p {
+            color: #526477;
+        }
+
+        .directory-container {
+            max-width: 1350px;
+            margin: auto;
+            padding: 30px 25px;
+        }
+
+        .directory-tools {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            background: white;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px #0000000b;
+        }
+
+        .directory-tools input,
+        .directory-tools select,
+        .directory-tools button {
+            padding: 13px;
+            border: 1px solid #dce3eb;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .directory-tools input {
+            flex: 2;
+            min-width: 200px;
+        }
+
+        .directory-tools select {
+            flex: 1;
+        }
+
+        .directory-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .directory-card {
+            display: flex;
+            flex-direction: column;
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #e0e6ed;
+            box-shadow: 0 5px 20px #00000008;
+            transition: transform .25s;
+        }
+
+        .directory-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .directory-image {
+            width: 100%;
+            height: 225px;
+            position: relative;
+            overflow: hidden;
+            background: #e4ebe7;
+        }
+
+        .directory-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .directory-image-credit {
+            position: absolute;
+            right: 7px;
+            bottom: 7px;
+            background: #000000bb;
+            color: white;
+            padding: 5px 8px;
+            font-size: 10px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .directory-content {
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .directory-tag {
+            align-self: flex-start;
+            padding: 6px 12px;
+            border-radius: 20px;
+            background: #e5f4e9;
+            color: #137a43;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .directory-content h3 {
+            font-size: 19px;
+            margin: 14px 0;
+        }
+
+        .directory-content p {
+            color: #687789;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .directory-description {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .directory-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: auto;
+            padding-top: 18px;
+        }
+
+        .directory-button {
+            padding: 12px 17px;
+            border: 0;
+            border-radius: 8px;
+            background: #13834b;
+            color: white;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .directory-button.secondary {
+            background: #102c4c;
+            color: white;
+        }
+
+        .directory-button:disabled {
+            opacity: .45;
+            cursor: not-allowed;
+        }
+
+        #resultCount {
+            padding: 20px 0;
+            font-weight: bold;
+        }
+
+        #directoryPagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 30px 0;
+        }
+
+        #schemeModal {
+            width: min(850px, 94vw);
+            max-height: 88vh;
+            border: none;
+            border-radius: 18px;
+            padding: 25px;
+            overflow-y: auto;
+            background: white;
+            color: #16324f;
+        }
+
+        #schemeModal::backdrop {
+            background: #00000099;
+            backdrop-filter: blur(4px);
+        }
+
+        #schemeModalContent p {
+            white-space: pre-line;
+            line-height: 1.8;
+        }
+
+        #schemeModalContent h3 {
+            margin-top: 22px;
+            color: #13834b;
+        }
+
+        #schemeModalContent .directory-image {
+            height: 300px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        #schemeModalClose {
+            display: block;
+            margin-left: auto;
+            margin-bottom: 15px;
+            cursor: pointer;
+            border: none;
+            background: #102c4c;
+            color: white;
+            border-radius: 50%;
+            width: 35px;
+            height: 35px;
+        }
+
+        .directory-footer {
+            text-align: center;
+            background: #102c4c;
+            color: white;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        body.dark {
+            background: #101827;
+            color: #e8edf5;
+        }
+
+        body.dark .directory-card,
+        body.dark .directory-tools,
+        body.dark #schemeModal {
+            background: #1c293b;
+            color: #e8edf5;
+            border-color: #35445a;
+        }
+
+        body.dark .directory-content p {
+            color: #c2ccda;
+        }
+
+        body.dark input,
+        body.dark select {
+            background: #101827;
+            color: white;
+            border-color: #35445a;
+        }
+
+        @media(max-width: 950px) {
+
+            .directory-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media(max-width: 600px) {
+
+            .directory-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .directory-container {
+                padding: 20px 15px;
+            }
+
+            .directory-image {
+                height: 210px;
+            }
+
+            .directory-tools input,
+            .directory-tools select {
+                width: 100%;
+                flex-basis: 100%;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header class="directory-header">
+
+    <strong>UP JanSahayak</strong>
+
+    <a href="index.html">
+        ← Back to Home
+    </a>
+
+    <button class="directory-button"
+            id="directoryTheme">
+        Dark / Light
+    </button>
+
+</header>
+
+<section class="directory-hero">
+
+    <h1 id="directoryTitle">
+        Government Scheme Directory
+    </h1>
+
+    <h2 id="totalSchemes">Loading...</h2>
+
+    <p id="directorySubtitle">
+        Discover government schemes, benefits,
+        eligibility and required documents.
+    </p>
+
+</section>
+
+<main class="directory-container">
+
+    <div class="directory-tools">
+
+        <input type="search"
+               id="search"
+               placeholder="Search government schemes...">
+
+        <select id="category">
+
+            <option value="all">
+                All Categories
+            </option>
+
+        </select>
+
+        <select id="language">
+
+            <option value="en">English</option>
+
+            <option value="hi">हिंदी</option>
+
+        </select>
+
+        <button class="directory-button secondary"
+                id="stopVoice">
+            Stop Voice
+        </button>
+
+    </div>
+
+    <div id="resultCount"
+         role="status"
+         aria-live="polite">
+        Loading schemes...
+    </div>
+
+    <div id="directoryGrid"
+         class="directory-grid">
+    </div>
+
+    <div id="directoryPagination"></div>
+
+</main>
+
+<dialog id="schemeModal">
+
+    <button id="schemeModalClose">✕</button>
+
+    <div id="schemeModalContent"></div>
+
+</dialog>
+
+<footer class="directory-footer">
+
+    UP JanSahayak — Independent Student Prototype
+
+    <p>
+        Photographs are representative.
+        Verify scheme information on official portals.
+        Demo applications are not government submissions.
+    </p>
+
+</footer>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    "use strict";
+
+    const API = "http://127.0.0.1:5000";
+
+    const $ = id => document.getElementById(id);
+
+    let records = [];
+
+    let currentPage = 1;
+
+    const pageSize = 12;
+
+    let language =
+        localStorage.getItem("janLanguage") === "hi"
+            ? "hi" : "en";
+
+    $("language").value = language;
+
+    const t = (en, hi) =>
+        language === "hi" ? hi : en;
+
+
+    // ==========================================
+    // REAL PHOTOGRAPH BACKUP COLLECTION
+    // ==========================================
+
+    const PHOTO = {
+
+        agriculture:
+            "photo-1500382017468-9049fed747ef",
+
+        farmer:
+            "photo-1500937386664-56d1dfef3854",
+
+        education:
+            "photo-1503676260728-1c00da094a0b",
+
+        student:
+            "photo-1523050854058-8df90110c9f1",
+
+        health:
+            "photo-1576091160399-112ba8d25d1d",
+
+        hospital:
+            "photo-1519494026892-80bbd2d6fd0d",
+
+        housing:
+            "photo-1564013799919-ab600027ffc6",
+
+        women:
+            "photo-1573496359142-b8d87734a5a2",
+
+        employment:
+            "photo-1521737711867-e3b97375f902",
+
+        banking:
+            "photo-1554224155-6726b3ff858f",
+
+        pension:
+            "photo-1516307365426-bea591f05011",
+
+        food:
+            "photo-1542838132-92c53300491e",
+
+        energy:
+            "photo-1509391366360-2e959784a276",
+
+        water:
+            "photo-1548839140-29a749e1cf4d",
+
+        welfare:
+            "photo-1529156069898-49953e39b3ac",
+
+        default:
+            "photo-1524492412937-b28074a5d7da"
+
+    };
+
+
+    // ================= PHOTO CATEGORY =================
+
+    function getPhotoCategory(scheme) {
+
+        const text = [
+
+            scheme.name,
+
+            scheme.name_hindi,
+
+            scheme.scheme_name,
+
+            scheme.category,
+
+            scheme.description
+
+        ].filter(Boolean).join(" ").toLowerCase();
+
+        if (/solar|energy|सौर|ऊर्जा/.test(text)) {
+            return "energy";
+        }
+
+        if (/water|jal jeevan|जल जीवन/.test(text)) {
+            return "water";
+        }
+
+        if (/scholarship|student|education|school|छात्र|शिक्षा/.test(text)) {
+            return "education";
+        }
+
+        if (/kisan|farmer|crop|agriculture|fasal|किसान|कृषि/.test(text)) {
+            return "farmer";
+        }
+
+        if (/ayushman|hospital|health|medical|स्वास्थ्य|आयुष्मान/.test(text)) {
+            return "health";
+        }
+
+        if (/awas|housing|house|आवास/.test(text)) {
+            return "housing";
+        }
+
+        if (/pension|senior|elderly|पेंशन/.test(text)) {
+            return "pension";
+        }
+
+        if (/ration|food|nutrition|राशन|पोषण/.test(text)) {
+            return "food";
+        }
+
+        if (/women|woman|girl|ujjwala|kanya|महिला|कन्या/.test(text)) {
+            return "women";
+        }
+
+        if (/bank|loan|mudra|insurance|बैंक|ऋण/.test(text)) {
+            return "banking";
+        }
+
+        if (/employment|skill|worker|job|रोजगार|कौशल/.test(text)) {
+            return "employment";
+        }
+
+        return "welfare";
+    }
+
+
+    function unsplashURL(id) {
+
+        return "https://images.unsplash.com/"
+
+            + id
+
+            + "?auto=format&fit=crop&w=900&q=80";
+    }
+
+
+    // ================= IMAGE ENGINE =================
+
+    function createImage(scheme) {
+
+        const wrapper = document.createElement("div");
+
+        wrapper.className = "directory-image";
+
+        const image = document.createElement("img");
+
+        image.alt = t(
+
+            "Representative scheme photograph",
+
+            "योजना का प्रतिनिधि फोटो"
+        );
+
+        image.loading = "lazy";
+
+        image.decoding = "async";
+
+        const category = getPhotoCategory(scheme);
+
+        const sources = [
+
+            unsplashURL(
+                PHOTO[category] || PHOTO.welfare
+            ),
+
+            unsplashURL(PHOTO.welfare),
+
+            unsplashURL(PHOTO.default),
+
+            unsplashURL(PHOTO.agriculture)
+
+        ];
+
+        let attempt = 0;
+
+        let commonsActive = false;
+
+        const credit = document.createElement("a");
+
+        credit.className = "directory-image-credit";
+
+        credit.textContent = "Representative photo";
+
+        credit.href = "https://unsplash.com/";
+
+        credit.target = "_blank";
+
+        credit.rel = "noopener noreferrer";
+
+        image.onerror = () => {
+
+            if (commonsActive) {
+
+                commonsActive = false;
+
+                attempt = 0;
+
+                credit.href = "https://unsplash.com/";
+
+                image.src = sources[attempt];
+
+                return;
+            }
+
+            attempt++;
+
+            if (attempt < sources.length) {
+
+                image.src = sources[attempt];
+
+            } else {
+
+                image.onerror = null;
+
+                image.remove();
+
+                credit.remove();
+
+                wrapper.textContent = t(
+
+                    "Photograph temporarily unavailable",
+
+                    "फोटो अस्थायी रूप से उपलब्ध नहीं है"
+                );
+            }
+        };
+
+        // Immediately load a category photograph.
+
+        image.src = sources[0];
+
+        wrapper.append(image, credit);
+
+
+        // Replace with a more relevant Commons
+        // photograph when available.
+
+        async function improvePhoto() {
+
+            try {
+
+                const engine = window.JanSchemes;
+
+                if (!engine?.getPhoto) return;
+
+                const query = engine.photoQuery(scheme);
+
+                if (!query) return;
+
+                const photo = await engine.getPhoto(query);
+
+                if (!photo?.url || !wrapper.isConnected) {
+
+                    return;
+                }
+
+                const testImage = new Image();
+
+                testImage.onload = () => {
+
+                    if (!wrapper.isConnected) return;
+
+                    if (!image.isConnected) {
+
+                        wrapper.replaceChildren(
+                            image,
+                            credit
+                        );
+                    }
+
+                    commonsActive = true;
+
+                    image.src = photo.url;
+
+                    credit.href = photo.source;
+
+                    credit.textContent =
+                        "Photo credits";
+
+                    credit.title =
+
+                        photo.author
+
+                        + " | "
+
+                        + photo.license;
+                };
+
+                testImage.src = photo.url;
+
+            } catch (error) {
+
+                console.warn(
+                    "Using backup photograph",
+                    error
+                );
+            }
+        }
+
+        if ("IntersectionObserver" in window) {
+
+            const observer =
+                new IntersectionObserver(entries => {
+
+                    if (entries[0].isIntersecting) {
+
+                        observer.disconnect();
+
+                        improvePhoto();
+                    }
+
+                }, {
+
+                    rootMargin: "200px"
+                });
+
+            observer.observe(wrapper);
+
+        } else {
+
+            setTimeout(improvePhoto, 100);
+        }
+
+        return wrapper;
+    }
+
+
+    // ================= SAFE TEXT =================
+
+    function make(tag, className, text) {
+
+        const element = document.createElement(tag);
+
+        if (className) {
+
+            element.className = className;
+        }
+
+        if (text !== undefined) {
+
+            element.textContent = text;
+        }
+
+        return element;
+    }
+
+    function plain(value) {
+
+        if (value == null) return "";
+
+        if (Array.isArray(value)) {
+
+            return value.map(plain).join("\n");
+        }
+
+        if (typeof value === "object") {
+
+            return Object.entries(value)
+
+                .map(([key, item]) =>
+
+                    key + ": " + plain(item)
+                )
+
+                .join("\n");
+        }
+
+        return String(value);
+    }
+
+    function field(scheme, key) {
+
+        return plain(
+
+            language === "hi"
+
+                ? scheme[key + "_hindi"]
+
+                    || scheme[key + "_hi"]
+
+                    || scheme[key]
+
+                : scheme[key]
+        );
+    }
+
+    function name(scheme) {
+
+        return field(scheme, "name")
+
+            || field(scheme, "scheme_name")
+
+            || t("Government Scheme", "सरकारी योजना");
+    }
+
+    function button(text, action, secondary = false) {
+
+        const btn = make(
+
+            "button",
+
+            "directory-button"
+
+            + (secondary ? " secondary" : ""),
+
+            text
+        );
+
+        btn.type = "button";
+
+        btn.onclick = action;
+
+        return btn;
+    }
+
+
+    // ================= VOICE READER =================
+
+    function speakScheme(scheme) {
+
+        if (!("speechSynthesis" in window)) {
+
+            alert("Voice playback unavailable.");
+
+            return;
+        }
+
+        speechSynthesis.cancel();
+
+        const text = [
+
+            name(scheme),
+
+            field(scheme, "description"),
+
+            field(scheme, "benefits"),
+
+            field(scheme, "eligibility"),
+
+            field(scheme, "documents")
+
+        ].filter(Boolean).join(". ");
+
+        const chunks = text.match(
+
+            /[^.!?।\n]+[.!?।\n]*/g
+
+        ) || [text];
+
+        chunks.forEach(chunk => {
+
+            const speech =
+                new SpeechSynthesisUtterance(chunk);
+
+            speech.lang = language === "hi"
+
+                ? "hi-IN"
+
+                : "en-IN";
+
+            speech.rate = 0.95;
+
+            speechSynthesis.speak(speech);
+        });
+    }
+
+
+    // ================= APPLICATION LINK =================
+
+    function applyScheme(scheme) {
+
+        sessionStorage.setItem(
+
+            "janSelectedScheme",
+
+            JSON.stringify({
+
+                scheme_id:
+                    scheme.scheme_id || scheme.id || "",
+
+                scheme_name:
+                    scheme.name || scheme.scheme_name || ""
+            })
+        );
+
+        window.location.href =
+            "index.html#applicationAssistant";
+    }
+
+
+    // ================= DETAILS POPUP =================
+
+    function openDetails(scheme) {
+
+        const modal = $("schemeModal");
+
+        const content = $("schemeModalContent");
+
+        content.replaceChildren();
+
+        content.append(
+
+            createImage(scheme),
+
+            make("h2", "", name(scheme)),
+
+            make(
+                "p",
+                "",
+                field(scheme, "description")
+            )
+        );
+
+        const fields = [
+
+            ["benefits", "Benefits", "लाभ"],
+
+            ["eligibility", "Eligibility", "पात्रता"],
+
+            ["documents", "Documents", "दस्तावेज"],
+
+            ["application_steps", "How to Apply", "आवेदन प्रक्रिया"],
+
+            ["offline_application", "Offline Application", "ऑफलाइन आवेदन"],
+
+            ["exclusions", "Exclusions", "अपात्रता"],
+
+            ["deadline", "Deadline", "अंतिम तिथि"],
+
+            ["helpline", "Helpline", "हेल्पलाइन"]
+
+        ];
+
+        fields.forEach(([key, en, hi]) => {
+
+            const value = field(scheme, key);
+
+            if (!value) return;
+
+            content.append(
+
+                make("h3", "", t(en, hi)),
+
+                make("p", "", value)
+            );
+        });
+
+        if ([true, 1, "1", "true"].includes(
+            scheme.verification_required
+        )) {
+
+            content.append(
+
+                make(
+
+                    "p",
+
+                    "",
+
+                    t(
+
+                        "Official verification required.",
+
+                        "आधिकारिक सत्यापन आवश्यक है।"
+                    )
+                )
+            );
+        }
+
+        const actions = make(
+            "div",
+            "directory-actions"
+        );
+
+        actions.append(
+
+            button(
+
+                t("Prepare Demo Application", "डेमो आवेदन"),
+
+                () => applyScheme(scheme)
+            ),
+
+            button(
+
+                t("Listen", "सुनें"),
+
+                () => speakScheme(scheme),
+
+                true
+            ),
+
+            button(
+
+                t("Stop Voice", "आवाज बंद करें"),
+
+                () => window.speechSynthesis?.cancel(),
+
+                true
+            )
+        );
+
+        const links = [
+
+            [
+                scheme.official_website,
+                t("Official Website", "आधिकारिक वेबसाइट")
+            ],
+
+            [
+                scheme.source_url,
+                t("Reference Source", "संदर्भ स्रोत")
+            ],
+
+            [
+                scheme.rural_website,
+                t("Rural Portal", "ग्रामीण पोर्टल")
+            ]
+        ];
+
+        const seen = new Set();
+
+        links.forEach(([value, label]) => {
+
+            try {
+
+                const url = new URL(value);
+
+                if (!["http:", "https:"]
+                    .includes(url.protocol)) return;
+
+                if (seen.has(url.href)) return;
+
+                seen.add(url.href);
+
+                const anchor = make(
+
+                    "a",
+
+                    "directory-button secondary",
+
+                    label
+                );
+
+                anchor.href = url.href;
+
+                anchor.target = "_blank";
+
+                anchor.rel = "noopener noreferrer";
+
+                actions.append(anchor);
+
+            } catch {}
+        });
+
+        content.append(actions);
+
+        modal.showModal();
+    }
+
+
+    // ================= SCHEME CARD =================
+
+    function createCard(scheme) {
+
+        const card = make(
+            "article",
+            "directory-card"
+        );
+
+        const content = make(
+            "div",
+            "directory-content"
+        );
+
+        content.append(
+
+            make(
+
+                "span",
+
+                "directory-tag",
+
+                field(scheme, "category") || "Welfare"
+            ),
+
+            make("h3", "", name(scheme)),
+
+            make(
+
+                "p",
+
+                "directory-description",
+
+                field(scheme, "description")
+
+                || field(scheme, "benefits")
+            )
+        );
+
+        const actions = make(
+            "div",
+            "directory-actions"
+        );
+
+        actions.append(
+
+            button(
+
+                t("View Details", "पूरी जानकारी"),
+
+                () => openDetails(scheme)
+            ),
+
+            button(
+
+                t("Listen", "सुनें"),
+
+                () => speakScheme(scheme),
+
+                true
+            )
+        );
+
+        content.append(actions);
+
+        card.append(
+
+            createImage(scheme),
+
+            content
+        );
+
+        return card;
+    }
+
+
+    // ================= SEARCH AND FILTER =================
+
+    function filteredRecords() {
+
+        const query = $("search").value
+
+            .toLowerCase()
+
+            .trim();
+
+        const category = $("category").value;
+
+        return records.filter(scheme => {
+
+            const text = [
+
+                scheme.name,
+
+                scheme.name_hindi,
+
+                scheme.name_hi,
+
+                scheme.description,
+
+                scheme.description_hindi,
+
+                scheme.category,
+
+                plain(scheme.keywords),
+
+                plain(scheme.aliases)
+
+            ].filter(Boolean).join(" ").toLowerCase();
+
+            const matchesSearch = query
+
+                .split(/\s+/)
+
+                .every(word => text.includes(word));
+
+            const matchesCategory =
+
+                category === "all"
+
+                || String(scheme.category) === category;
+
+            return matchesSearch && matchesCategory;
+        });
+    }
+
+
+    // ================= PAGINATION =================
+
+    function render() {
+
+        const filtered = filteredRecords();
+
+        const pages = Math.max(
+
+            1,
+
+            Math.ceil(filtered.length / pageSize)
+        );
+
+        currentPage = Math.min(currentPage, pages);
+
+        const start = (currentPage - 1) * pageSize;
+
+        const visible = filtered.slice(
+
+            start,
+
+            start + pageSize
+        );
+
+        const grid = $("directoryGrid");
+
+        grid.replaceChildren();
+
+        $("resultCount").textContent = t(
+
+            `${filtered.length} of ${records.length} schemes found`,
+
+            `${records.length} में से ${filtered.length} योजनाएँ मिलीं`
+        );
+
+        visible.forEach(scheme => {
+
+            grid.append(createCard(scheme));
+        });
+
+        if (!visible.length) {
+
+            grid.append(
+
+                make(
+
+                    "p",
+
+                    "",
+
+                    t(
+                        "No schemes found.",
+                        "कोई योजना नहीं मिली।"
+                    )
+                )
+            );
+        }
+
+        const pagination = $("directoryPagination");
+
+        pagination.replaceChildren();
+
+        const previous = button(
+
+            t("Previous", "पिछला"),
+
+            () => {
+
+                currentPage--;
+
+                render();
+
+                $("resultCount").scrollIntoView({
+
+                    behavior: "smooth"
+                });
+            },
+
+            true
+        );
+
+        previous.disabled = currentPage === 1;
+
+        const next = button(
+
+            t("Next", "अगला"),
+
+            () => {
+
+                currentPage++;
+
+                render();
+
+                $("resultCount").scrollIntoView({
+
+                    behavior: "smooth"
+                });
+            }
+        );
+
+        next.disabled = currentPage >= pages;
+
+        pagination.append(
+
+            previous,
+
+            make(
+
+                "span",
+
+                "",
+
+                `${currentPage} / ${pages}`
+            ),
+
+            next
+        );
+    }
+
+
+    // ================= LOAD ALL SCHEMES =================
+
+    async function loadSchemes() {
+
+        $("resultCount").textContent =
+
+            t("Loading schemes...", "योजनाएँ लोड हो रही हैं...");
+
+        const controller = new AbortController();
+
+        const timer = setTimeout(
+
+            () => controller.abort(),
+
+            15000
+        );
+
+        try {
+
+            const response = await fetch(
+
+                API + "/api/scheme-catalog",
+
+                {
+                    signal: controller.signal
+                }
+            );
+
+            if (!response.ok) {
+
+                throw new Error("Backend unavailable");
+            }
+
+            const data = await response.json();
+
+            if (!Array.isArray(data.schemes)) {
+
+                throw new Error("Invalid scheme catalog");
+            }
+
+            records = data.schemes.filter(
+
+                item => item && typeof item === "object"
+            );
+
+            $("totalSchemes").textContent =
+
+                records.length
+
+                + t(" Schemes", " योजनाएँ");
+
+            const categories = [...new Set(
+
+                records.map(scheme => scheme.category)
+
+                    .filter(Boolean)
+
+                    .map(String)
+            )].sort();
+
+            $("category").replaceChildren();
+
+            const all = new Option(
+
+                t("All Categories", "सभी श्रेणियाँ"),
+
+                "all"
+            );
+
+            $("category").append(all);
+
+            categories.forEach(category => {
+
+                $("category").append(
+
+                    new Option(
+
+                        category.replace(/_/g, " "),
+
+                        category
+                    )
+                );
+            });
+
+            const params = new URLSearchParams(
+
+                window.location.search
+            );
+
+            $("search").value = params.get("q") || "";
+
+            render();
+
+        } catch (error) {
+
+            console.error(error);
+
+            $("resultCount").textContent = t(
+
+                "Unable to load schemes. Start the Flask backend.",
+
+                "योजनाएँ लोड नहीं हुईं। Flask बैकएंड शुरू करें।"
+            );
+
+            $("directoryGrid").replaceChildren(
+
+                button("Retry", loadSchemes)
+            );
+
+        } finally {
+
+            clearTimeout(timer);
+        }
+    }
+
+
+    // ================= LANGUAGE =================
+
+    function updateLanguage() {
+
+        document.documentElement.lang = language;
+
+        $("directoryTitle").textContent = t(
+
+            "Government Scheme Directory",
+
+            "सरकारी योजना निर्देशिका"
+        );
+
+        $("directorySubtitle").textContent = t(
+
+            "Discover schemes, benefits, eligibility and documents.",
+
+            "योजनाएँ, लाभ, पात्रता और आवश्यक दस्तावेज देखें।"
+        );
+
+        $("search").placeholder = t(
+
+            "Search government schemes...",
+
+            "सरकारी योजनाएँ खोजें..."
+        );
+
+        $("stopVoice").textContent = t(
+
+            "Stop Voice",
+
+            "आवाज बंद करें"
+        );
+
+        if ($("category").options.length) {
+
+            $("category").options[0].textContent = t(
+
+                "All Categories",
+
+                "सभी श्रेणियाँ"
+            );
+        }
+
+        if (records.length) {
+
+            $("totalSchemes").textContent =
+
+                records.length
+
+                + t(" Schemes", " योजनाएँ");
+
+            render();
+        }
+    }
+
+
+    // ================= EVENTS =================
+
+    $("search").oninput = () => {
+
+        currentPage = 1;
+
+        render();
+    };
+
+    $("category").onchange = () => {
+
+        currentPage = 1;
+
+        render();
+    };
+
+    $("language").onchange = () => {
+
+        language = $("language").value;
+
+        localStorage.setItem(
+
+            "janLanguage",
+
+            language
+        );
+
+        window.speechSynthesis?.cancel();
+
+        updateLanguage();
+    };
+
+    $("stopVoice").onclick = () => {
+
+        window.speechSynthesis?.cancel();
+    };
+
+    $("schemeModalClose").onclick = () => {
+
+        $("schemeModal").close();
+    };
+
+    $("schemeModal").addEventListener(
+
+        "close",
+
+        () => window.speechSynthesis?.cancel()
+    );
+
+    $("schemeModal").addEventListener(
+
+        "click",
+
+        event => {
+
+            if (event.target === $("schemeModal")) {
+
+                $("schemeModal").close();
+            }
+        }
+    );
+
+    $("directoryTheme").onclick = () => {
+
+        document.body.classList.toggle("dark");
+
+        localStorage.setItem(
+
+            "janTheme",
+
+            document.body.classList.contains("dark")
+
+                ? "dark"
+
+                : "light"
+        );
+    };
+
+    if (localStorage.getItem("janTheme") === "dark") {
+
+        document.body.classList.add("dark");
+    }
+
+    window.addEventListener(
+
+        "pagehide",
+
+        () => window.speechSynthesis?.cancel()
+    );
+
+    updateLanguage();
+
+    loadSchemes();
+
+});
+
+</script>
+
+</body>
+
+</html>

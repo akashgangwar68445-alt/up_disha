@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "name": "PM Kisan Samman Nidhi",
+    "name_hindi": "प्रधानमंत्री किसान सम्मान निधि",
+    "category": "Agriculture",
+    "description": "Financial assistance for eligible farmer families.",
+    "benefits": "Rs. 6000 per year in three installments.",
+    "eligibility": "Eligible landholding farmer families, subject to exclusion criteria.",
+    "documents": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Land Records"
+    ],
+    "official_website": "https://pmkisan.gov.in/",
+    "keywords": [
+      "farmer", "kisan", "agriculture",
+      "किसान", "खेती", "कृषि"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Ayushman Bharat PM-JAY",
+    "name_hindi": "आयुष्मान भारत योजना",
+    "category": "Healthcare",
+    "description": "Health coverage for eligible beneficiaries.",
+    "benefits": "Hospitalization coverage under applicable PM-JAY rules.",
+    "eligibility": "Beneficiaries meeting applicable government eligibility criteria.",
+    "documents": [
+      "Identity Proof",
+      "Family Details"
+    ],
+    "official_website": "https://pmjay.gov.in/",
+    "keywords": [
+      "health", "hospital", "medical",
+      "ayushman", "स्वास्थ्य", "इलाज", "अस्पताल"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "UP Scholarship",
+    "name_hindi": "उत्तर प्रदेश छात्रवृत्ति योजना",
+    "category": "Education",
+    "description": "Scholarship assistance for eligible students.",
+    "benefits": "Financial assistance according to the scholarship category.",
+    "eligibility": "Students meeting applicable income, education and category requirements.",
+    "documents": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Academic Records",
+      "Bank Account Details"
+    ],
+    "official_website": "https://scholarship.up.gov.in/",
+    "keywords": [
+      "student", "scholarship", "education",
+      "छात्र", "छात्रवृत्ति", "पढ़ाई"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Pradhan Mantri Awas Yojana",
+    "name_hindi": "प्रधानमंत्री आवास योजना",
+    "category": "Housing",
+    "description": "Housing assistance for eligible households.",
+    "benefits": "Housing support according to applicable rural or urban scheme rules.",
+    "eligibility": "Households meeting the relevant housing scheme criteria.",
+    "documents": [
+      "Identity Proof",
+      "Household Details",
+      "Income Details"
+    ],
+    "official_website": "https://pmaymis.gov.in/",
+    "rural_website": "https://pmayg.nic.in/",
+    "keywords": [
+      "house", "housing", "awas", "home",
+      "घर", "मकान", "आवास"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Mukhyamantri Kanya Sumangala Yojana",
+    "name_hindi": "मुख्यमंत्री कन्या सुमंगला योजना",
+    "category": "Women and Child Welfare",
+    "description": "Financial support for eligible girl children in Uttar Pradesh.",
+    "benefits": "Financial assistance at different stages of a girl's development.",
+    "eligibility": "Families meeting Uttar Pradesh residence, income and other scheme criteria.",
+    "documents": [
+      "Birth Certificate",
+      "Residence Proof",
+      "Identity Proof",
+      "Bank Account Details"
+    ],
+    "official_website": "https://mksy.up.gov.in/",
+    "keywords": [
+      "girl", "daughter", "kanya",
+      "sumangala", "बेटी", "बालिका", "कन्या"
+    ]
+  }
+]

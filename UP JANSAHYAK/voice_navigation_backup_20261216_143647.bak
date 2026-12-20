@@ -1,0 +1,602 @@
+(() => {
+    "use strict";
+
+    function init() {
+
+        const $ = id => document.getElementById(id);
+
+        if ($("janHandsFree")) return;
+
+        const SR =
+            window.SpeechRecognition ||
+            window.webkitSpeechRecognition;
+
+        let recognition = null;
+        let active = false;
+        let timer = null;
+
+        // ================= INTERFACE =================
+
+        const panel = document.createElement("div");
+
+        panel.id = "janHandsFree";
+
+        panel.style.cssText = `
+            position:fixed;
+            bottom:20px;
+            left:15px;
+            width:min(300px,calc(100vw - 30px));
+            background:#10243e;
+            color:white;
+            padding:16px;
+            box-sizing:border-box;
+            border:1px solid #16a34a;
+            border-radius:15px;
+            z-index:9998;
+            box-shadow:0 5px 25px #0005;
+        `;
+
+        panel.innerHTML = `
+            <details open>
+
+                <summary style="cursor:pointer;font-weight:bold">
+                    🎙️ Smart Voice Navigation
+                </summary>
+
+                <p style="color:white">
+                    Speak without a wake word
+                </p>
+
+                <select id="navVoiceLang"
+                    aria-label="Voice language"
+                    style="width:100%;margin:8px 0">
+
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="hinglish">Hinglish</option>
+                    <option value="bho">Bhojpuri</option>
+                    <option value="awa">Awadhi</option>
+                    <option value="braj">Braj</option>
+                    <option value="pa">Punjabi</option>
+
+                </select>
+
+                <button id="navActivate"
+                    type="button"
+                    class="btn primary">
+                    Activate
+                </button>
+
+                <button id="navStop"
+                    type="button"
+                    class="btn secondary"
+                    disabled>
+                    Stop
+                </button>
+
+                <p id="navStatus"
+                    role="status"
+                    style="color:#86efac;margin:10px 0">
+                    Ready
+                </p>
+
+                <p id="navHeard"
+                    style="font-size:13px;color:white">
+                    Heard: Nothing yet
+                </p>
+
+                <input id="navTestInput"
+                    placeholder="Type command to test"
+                    style="width:100%;box-sizing:border-box">
+
+                <button id="navTestButton"
+                    type="button"
+                    class="btn secondary">
+                    Test Command
+                </button>
+
+                <small style="display:block;margin-top:8px">
+                    Try: Home, Applications, योजना दिखाओ
+                </small>
+
+            </details>
+        `;
+
+        document.body.appendChild(panel);
+
+        const start = $("navActivate");
+        const stop = $("navStop");
+        const status = $("navStatus");
+        const heard = $("navHeard");
+        const lang = $("navVoiceLang");
+
+        // Regional dialects use Hindi recognition.
+
+        const languageMap = {
+            en: "en-IN",
+            hi: "hi-IN",
+            hinglish: "hi-IN",
+            bho: "hi-IN",
+            awa: "hi-IN",
+            braj: "hi-IN",
+            pa: "pa-IN"
+        };
+
+        function say(text) {
+            status.textContent = text;
+            console.log("VOICE NAV:", text);
+        }
+
+        function normalize(text) {
+
+            return String(text)
+                .normalize("NFC")
+                .toLowerCase()
+                .replace(/[\p{P}\p{S}]/gu, " ")
+                .replace(/\s+/g, " ")
+                .trim()
+                .replace(/^please\s+/, "")
+                .replace(/\s+please$/, "");
+        }
+
+        // ================= NAVIGATION =================
+
+        function go(id, name) {
+
+            const target = $(id);
+
+            if (!target) {
+                say(name + " section unavailable.");
+                return;
+            }
+
+            location.hash = id;
+
+            target.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+            say("Opened: " + name);
+        }
+
+        function openSchemes() {
+
+            const link = Array.from(
+                document.querySelectorAll("#navigation a")
+            ).find(a =>
+                /^(all schemes|schemes)$/i.test(
+                    (a.dataset.en || a.textContent).trim()
+                )
+            );
+
+            if (link) {
+                link.click();
+                say("Opening schemes.");
+            } else {
+                go("schemes", "Schemes");
+            }
+        }
+
+        function track() {
+
+            go("applicationTracking", "Tracking");
+
+            const input = $("janTrackId");
+
+            if (!input) return;
+
+            try {
+                if (!input.value) {
+                    input.value = sessionStorage.getItem(
+                        "janLastApplicationId"
+                    ) || "";
+                }
+            } catch (_) {}
+
+            if (input.value.trim()) {
+                $("janTrackButton")?.click();
+            }
+        }
+
+        function receipt() {
+
+            let id = $("janTrackId")?.value.trim() || "";
+
+            try {
+                id = id || sessionStorage.getItem(
+                    "janLastApplicationId"
+                ) || "";
+            } catch (_) {}
+
+            if (!/^APP-[a-f0-9]{32}$/i.test(id)) {
+
+                go("applicationTracking", "Tracking");
+
+                return say("Enter Application ID first.");
+            }
+
+            deactivate("Opening receipt.");
+
+            location.assign(
+                "http://127.0.0.1:5000/api/demo-receipts/"
+                + encodeURIComponent(id)
+            );
+        }
+
+        // ================= EASY COMMANDS =================
+
+        const commands = [
+
+            [
+                "stop|stop listening|बंद करो|सुनना बंद करो|ਬੰਦ ਕਰੋ",
+                () => deactivate("Microphone stopped.")
+            ],
+
+            [
+                "home|open home|go home|home page|home kholo|होम|होम खोलो|होम पेज खोलो|मुख्य पेज|ਮੁੱਖ ਪੰਨਾ",
+                () => go("home", "Home")
+            ],
+
+            [
+                "schemes|scheme|all schemes|show schemes|show all schemes|open schemes|scheme dikhao|स्कीम|स्कीम दिखाओ|योजना|योजना दिखाओ|योजनाएं दिखाओ|योजनाएँ दिखाओ|योजना देखाईं|योजना देखाई|योजना दिखावा|योजना दिखायौ|ਯੋਜਨਾਵਾਂ|ਯੋਜਨਾਵਾਂ ਦਿਖਾਓ",
+                openSchemes
+            ],
+
+            [
+                "eligibility|check eligibility|eligibility check karo|एलिजिबिलिटी|पात्रता|पात्रता दिखाओ|पात्रता जांचो|पात्रता चेक करो|पात्रता बताईं|पात्रता बतावा|पात्रता बतायौ|ਯੋਗਤਾ|ਯੋਗਤਾ ਦੱਸੋ",
+                () => go("eligibility", "Eligibility")
+            ],
+
+            [
+                "my schemes|show my schemes|meri scheme|मेरी योजना|मेरी योजनाएं दिखाओ|मेरी योजनाएँ दिखाओ|हमार योजना|हमरी योजना|मेरी योजना दिखायौ|ਮੇਰੀਆਂ ਯੋਜਨਾਵਾਂ",
+                () => go("familyRecommendation", "My Schemes")
+            ],
+
+            [
+                "application|applications|open application|open applications|application kholo|एप्लीकेशन|एप्लीकेशन खोलो|आवेदन|आवेदन खोलो|आवेदन खोलीं|आवेदन खोली|आवेदन खोलौ|ਅਰਜ਼ੀ|ਅਰਜ਼ੀ ਖੋਲ੍ਹੋ",
+                () => go("applicationAssistant", "Applications")
+            ],
+
+            [
+                "tracking|track|track application|track my application|application status|स्टेटस|आवेदन की स्थिति|आवेदन दिखाओ|आवेदन की स्थिति बताओ|आवेदन के हाल बताईं|आवेदन का हाल बतावा|आवेदन की स्थिति बतायौ|ਅਰਜ਼ੀ ਦੀ ਸਥਿਤੀ",
+                track
+            ],
+
+            [
+                "receipt|open receipt|show receipt|show my receipt|qr code|रसीद|रसीद दिखाओ|रसीद खोलो|रसीद देखाईं|रसीद दिखावा|रसीद दिखायौ|ਰਸੀਦ|ਰਸੀਦ ਦਿਖਾਓ",
+                receipt
+            ],
+
+            [
+                "documents|show documents|documents dikhao|डॉक्यूमेंट|दस्तावेज|दस्तावेज़|दस्तावेज दिखाओ|दस्तावेज़ दिखाओ|कागज दिखाओ|कागज देखाईं|कागज दिखावा|कागज दिखायौ|ਦਸਤਾਵੇਜ਼|ਕਾਗਜ਼ ਦਿਖਾਓ",
+                () => go("documents", "Documents")
+            ],
+
+            [
+                "chatbot|chat bot|open chatbot|ai assistant|चैटबॉट|चैटबॉट खोलो|सहायक खोलो|ਚੈਟਬੋਟ",
+                () => go("chatbot", "AI Assistant")
+            ],
+
+            [
+                "scroll down|down|नीचे|नीचे जाओ|नीचे चलीं|नीचे चलौ|ਹੇਠਾਂ",
+                () => window.scrollBy({
+                    top: 650,
+                    behavior: "smooth"
+                })
+            ],
+
+            [
+                "scroll up|up|ऊपर|ऊपर जाओ|ऊपर चलीं|ऊपर चलौ|ਉੱਪਰ",
+                () => window.scrollBy({
+                    top: -650,
+                    behavior: "smooth"
+                })
+            ],
+
+            [
+                "hindi|switch to hindi|हिंदी|हिंदी में बदलो|हिन्दी",
+                () => {
+                    if (
+                        localStorage.getItem("janLanguage") !== "hi"
+                    ) {
+                        $("languageToggle")?.click();
+                    }
+                    say("Hindi selected.");
+                }
+            ],
+
+            [
+                "english|switch to english|अंग्रेजी|अंग्रेज़ी",
+                () => {
+                    if (
+                        localStorage.getItem("janLanguage") === "hi"
+                    ) {
+                        $("languageToggle")?.click();
+                    }
+                    say("English selected.");
+                }
+            ],
+
+            [
+                "change theme|toggle theme|थीम बदलो",
+                () => {
+                    $("themeToggle")?.click();
+                    say("Theme changed.");
+                }
+            ]
+        ];
+
+        function execute(raw) {
+
+            const text = normalize(raw);
+
+            heard.textContent = "Heard: " + raw;
+
+            for (const [aliases, action] of commands) {
+
+                if (
+                    aliases.split("|").some(
+                        alias => normalize(alias) === text
+                    )
+                ) {
+
+                    try {
+                        action();
+                    } catch (error) {
+                        say("Command error: " + error.message);
+                    }
+
+                    return;
+                }
+            }
+
+            say("Not recognized. Try a short command.");
+        }
+
+        // ================= STOP LISTENING =================
+
+        function deactivate(message) {
+
+            active = false;
+
+            clearTimeout(timer);
+
+            const old = recognition;
+
+            recognition = null;
+
+            if (old) {
+                try {
+                    old.abort();
+                } catch (_) {}
+            }
+
+            start.disabled = !SR;
+            stop.disabled = true;
+            lang.disabled = false;
+
+            say(message || "Microphone stopped.");
+        }
+
+        // ================= CONTINUOUS LISTENING =================
+
+        function listen() {
+
+            if (!active || recognition) return;
+
+            if (document.hidden) {
+                return deactivate("Activate again to resume.");
+            }
+
+            const r = new SR();
+
+            recognition = r;
+
+            r.lang = languageMap[lang.value];
+
+            r.continuous = true;
+            r.interimResults = true;
+            r.maxAlternatives = 1;
+
+            r.onstart = () => {
+
+                if (recognition !== r) return;
+
+                say("Listening... Speak a command.");
+            };
+
+            r.onspeechstart = () => {
+
+                if (recognition !== r) return;
+
+                say("Speech detected...");
+            };
+
+            r.onresult = event => {
+
+                if (!active || recognition !== r) return;
+
+                for (
+                    let i = event.resultIndex;
+                    i < event.results.length;
+                    i++
+                ) {
+
+                    if (window.speechSynthesis?.speaking) {
+                        continue;
+                    }
+
+                    const item = event.results[i];
+
+                    const text = item[0].transcript.trim();
+
+                    heard.textContent = "Heard: " + text;
+
+                    if (item.isFinal && text) {
+
+                        execute(text);
+                    }
+
+                    if (!active) break;
+                }
+            };
+
+            r.onerror = event => {
+
+                if (recognition !== r) return;
+
+                if (event.error === "no-speech") {
+                    say("No speech detected. Retrying...");
+                    return;
+                }
+
+                const errors = {
+                    "not-allowed":
+                        "Allow microphone in Chrome settings.",
+
+                    "audio-capture":
+                        "Microphone unavailable. Check Windows input.",
+
+                    "network":
+                        "Speech network error. Check internet.",
+
+                    "language-not-supported":
+                        "Recognition language unsupported.",
+
+                    "service-not-allowed":
+                        "Browser speech service unavailable."
+                };
+
+                deactivate(
+                    errors[event.error] ||
+                    "Voice error: " + event.error
+                );
+            };
+
+            r.onend = () => {
+
+                if (recognition !== r) return;
+
+                recognition = null;
+
+                if (active) {
+
+                    timer = setTimeout(listen, 800);
+                }
+            };
+
+            try {
+
+                r.start();
+
+            } catch (error) {
+
+                deactivate(
+                    "Microphone error: " + error.message
+                );
+            }
+        }
+
+        // ================= ACTIVATE =================
+
+        start.addEventListener("click", () => {
+
+            if (active) return;
+
+            if (!SR) {
+                return say("Use Google Chrome.");
+            }
+
+            if (
+                $("liveVoiceStart")?.disabled &&
+                $("liveVoiceStop") &&
+                !$("liveVoiceStop").disabled
+            ) {
+                return say("Stop Live AI first.");
+            }
+
+            window.speechSynthesis?.cancel();
+
+            active = true;
+
+            start.disabled = true;
+            stop.disabled = false;
+            lang.disabled = true;
+
+            say("Starting microphone...");
+
+            listen();
+        });
+
+        stop.addEventListener("click", () => {
+
+            deactivate("Microphone stopped.");
+        });
+
+        // ================= TEST WITHOUT MICROPHONE =================
+
+        $("navTestButton").addEventListener("click", () => {
+
+            execute($("navTestInput").value);
+        });
+
+        $("navTestInput").addEventListener("keydown", event => {
+
+            if (event.key === "Enter") {
+
+                event.preventDefault();
+
+                execute(event.target.value);
+            }
+        });
+
+        // ================= AVOID MICROPHONE CONFLICT =================
+
+        document.addEventListener("click", event => {
+
+            if (
+                active &&
+                event.target.closest(
+                    "#liveVoiceStart, #voiceButton"
+                )
+            ) {
+
+                deactivate("Navigation paused for chatbot.");
+            }
+
+        }, true);
+
+        document.addEventListener("visibilitychange", () => {
+
+            if (document.hidden && active) {
+
+                deactivate("Tab hidden. Activate again.");
+            }
+        });
+
+        window.addEventListener("pagehide", () => {
+
+            deactivate();
+        });
+
+        if (!SR) {
+
+            start.disabled = true;
+
+            say("Speech recognition unsupported.");
+        }
+
+        console.log("SMART VOICE NAVIGATION READY");
+    }
+
+    if (document.readyState === "loading") {
+
+        document.addEventListener("DOMContentLoaded", init);
+
+    } else {
+
+        init();
+    }
+
+})();

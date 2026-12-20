@@ -1,0 +1,1893 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="UP JanSahayak - Government schemes and citizen services in Uttar Pradesh.">
+
+    <title>UP JanSahayak | Citizen Services Portal</title>
+
+    <!-- ================= STYLES ================= -->
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="jan-catalog.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #janHandsFree {
+            display: none !important;
+        }
+
+        .service-stats {
+            display: none !important;
+        }
+
+        .hero-person {
+            display: none !important;
+        }
+
+        #janFullCatalog,
+        #eligibility,
+        #citizenDashboard,
+        #familyRecommendation,
+        #applicationAssistant,
+        #applicationTracking,
+        #documents,
+        #chatbot {
+            scroll-margin-top: 150px;
+        }
+
+        body > #dishaCommands {
+            position: fixed !important;
+            bottom: 18px !important;
+            left: 18px !important;
+            right: auto !important;
+            top: auto !important;
+            z-index: 10000 !important;
+        }
+
+        #liveVoicePanel {
+            position: fixed !important;
+            bottom: 18px !important;
+            right: 18px !important;
+            left: auto !important;
+            z-index: 9999 !important;
+        }
+
+        @media (max-width: 600px) {
+
+            body > #dishaCommands {
+                bottom: 10px !important;
+                left: 8px !important;
+            }
+
+            #liveVoicePanel {
+                bottom: 10px !important;
+                right: 8px !important;
+            }
+
+            #janFullCatalog,
+            #eligibility,
+            #citizenDashboard {
+                scroll-margin-top: 110px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
+    </style>
+
+    <!-- ================= JAVASCRIPT MODULES ================= -->
+
+    <script defer src="script.js"></script>
+    <script defer src="schemes.js"></script>
+    <script defer src="scheme-images.js"></script>
+    <script defer src="recommendations.js"></script>
+    <script defer src="applications.js"></script>
+    <script defer src="tracking.js"></script>
+    <script defer src="jan-catalog.js"></script>
+    <script defer src="dashboard.js"></script>
+    <script defer src="voice_assistant.js"></script>
+    <script defer src="voice_navigation.js"></script>
+    <script defer src="disha-commands.js"></script>
+    <script defer src="disha-seven.js"></script>
+
+    <!-- ================= DISHA LANGUAGE SUPPORT ================= -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const language =
+                document.getElementById("navVoiceLang");
+
+            if (!language) return;
+
+            language.innerHTML = `
+                <option value="en">English</option>
+                <option value="hi">हिन्दी</option>
+                <option value="hinglish">Hinglish</option>
+                <option value="bho">भोजपुरी</option>
+                <option value="pa">ਪੰਜਾਬੀ</option>
+                <option value="awa">अवधी</option>
+                <option value="braj">ब्रज भाषा</option>
+            `;
+
+            const savedLanguage =
+                localStorage.getItem(
+                    "janNavigationLanguage"
+                ) || "en";
+
+            language.value = savedLanguage;
+
+            window.DishaCommands?.change?.(
+                savedLanguage
+            );
+
+        });
+
+    </script>
+
+</head>
+
+<body>
+
+<!-- ================= ACCESSIBILITY ================= -->
+
+<a class="skip-link"
+   href="#home"
+   data-en="Skip to main content"
+   data-hi="मुख्य सामग्री पर जाएँ">
+    Skip to main content
+</a>
+
+<div class="tricolor-strip"></div>
+
+<!-- ================= TOP UTILITY BAR ================= -->
+
+<div class="utility-bar">
+
+    <div class="utility-inner">
+
+        <span
+            data-en="Independent Student Project • Citizen Services"
+            data-hi="स्वतंत्र छात्र परियोजना • नागरिक सेवाएँ">
+
+            Independent Student Project • Citizen Services
+
+        </span>
+
+        <div class="accessibility-controls">
+
+            <button id="fontDecrease"
+                    type="button"
+                    aria-label="Decrease font size">
+                A-
+            </button>
+
+            <button id="fontReset"
+                    type="button"
+                    aria-label="Reset font size">
+                A
+            </button>
+
+            <button id="fontIncrease"
+                    type="button"
+                    aria-label="Increase font size">
+                A+
+            </button>
+
+            <button id="languageToggle"
+                    type="button">
+                हिंदी
+            </button>
+
+            <button id="themeToggle"
+                    type="button"
+                    aria-label="Change theme">
+                🌙
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= BRAND HEADER ================= -->
+
+<header class="main-header">
+
+    <div class="brand-header">
+
+        <a class="brand" href="#home">
+
+            <img id="upEmblem"
+                 class="government-emblem"
+                 alt="Uttar Pradesh emblem"
+                 hidden>
+
+            <div class="brand-text">
+
+                <h1>UP जनसहायक</h1>
+
+                <strong>UP JanSahayak</strong>
+
+                <p
+                    data-en="Your Digital Citizen Assistant"
+                    data-hi="आपका डिजिटल नागरिक सहायक">
+
+                    Your Digital Citizen Assistant
+
+                </p>
+
+            </div>
+
+        </a>
+
+        <div class="header-actions">
+
+            <a class="btn secondary"
+               href="#citizenDashboard"
+               data-en="Citizen Dashboard"
+               data-hi="नागरिक डैशबोर्ड">
+
+                Citizen Dashboard
+
+            </a>
+
+            <button id="loginOpen"
+                    class="btn primary"
+                    type="button"
+                    data-en="Demo Login"
+                    data-hi="डेमो लॉगिन">
+
+                Demo Login
+
+            </button>
+
+            <button id="menuToggle"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-controls="navigation"
+                    aria-expanded="false">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <nav id="navigation" class="nav">
+
+        <a href="#home"
+           data-en="Home"
+           data-hi="होम">
+
+            Home
+
+        </a>
+
+        <a href="#janFullCatalog"
+           data-en="All Schemes"
+           data-hi="सभी योजनाएँ">
+
+            All Schemes
+
+        </a>
+
+        <a href="#eligibility"
+           data-en="Eligibility"
+           data-hi="पात्रता">
+
+            Eligibility
+
+        </a>
+
+        <a href="#familyRecommendation"
+           data-en="My Schemes"
+           data-hi="मेरी योजनाएँ">
+
+            My Schemes
+
+        </a>
+
+        <a href="#applicationAssistant"
+           data-en="Applications"
+           data-hi="आवेदन">
+
+            Applications
+
+        </a>
+
+        <a href="#applicationTracking"
+           data-en="Tracking"
+           data-hi="आवेदन स्थिति">
+
+            Tracking
+
+        </a>
+
+        <a href="#documents"
+           data-en="Documents"
+           data-hi="दस्तावेज़">
+
+            Documents
+
+        </a>
+
+        <a href="#chatbot"
+           data-en="AI Assistant"
+           data-hi="AI सहायक">
+
+            AI Assistant
+
+        </a>
+
+    </nav>
+
+</header>
+
+<main>
+
+<!-- ================= MONUMENT HERO BANNER ================= -->
+
+<section id="home"
+         class="hero premium-hero">
+
+    <div class="hero-architecture"
+         aria-hidden="true">
+
+        <div class="monument-background"></div>
+
+        <div class="monument-tricolor"></div>
+
+    </div>
+
+    <!-- Retained for existing JavaScript compatibility -->
+
+    <div class="hero-person hero-person-left"
+         hidden>
+
+        <img id="modiPortrait"
+             alt=""
+             hidden>
+
+    </div>
+
+    <div class="hero-content">
+
+        <span class="hero-label"
+              data-en="Citizen Services for Everyone"
+              data-hi="हर नागरिक के लिए सरकारी सेवाएँ">
+
+            Citizen Services for Everyone
+
+        </span>
+
+        <h2>UP <span>जनसहायक</span></h2>
+
+        <h3
+            data-en="A Unified Portal for Government Schemes"
+            data-hi="सरकारी योजनाओं का एकीकृत पोर्टल">
+
+            A Unified Portal for Government Schemes
+
+        </h3>
+
+        <p
+            data-en="Discover government schemes, check eligibility and access citizen services in your own language."
+            data-hi="अपनी भाषा में सरकारी योजनाएँ खोजें, पात्रता जांचें और नागरिक सेवाओं का लाभ लें।">
+
+            Discover government schemes, check eligibility
+            and access citizen services in your own language.
+
+        </p>
+
+        <form id="heroSearchForm"
+              class="hero-search">
+
+            <input id="heroSearchInput"
+                   type="search"
+                   placeholder="Search government schemes..."
+                   aria-label="Search government schemes">
+
+            <button type="submit"
+                    data-en="Search"
+                    data-hi="खोजें">
+
+                Search
+
+            </button>
+
+        </form>
+
+        <div class="hero-buttons">
+
+            <a href="#janFullCatalog"
+               class="btn primary"
+               data-en="Explore Schemes"
+               data-hi="योजनाएँ देखें">
+
+                Explore Schemes
+
+            </a>
+
+            <a href="#eligibility"
+               class="btn secondary"
+               data-en="Check Eligibility"
+               data-hi="पात्रता जांचें">
+
+                Check Eligibility
+
+            </a>
+
+            <button id="openLiveVoice"
+                    type="button"
+                    class="btn voice-btn"
+                    data-en="🎙 JanSahayak Live AI"
+                    data-hi="🎙 जनसहायक लाइव AI">
+
+                🎙 JanSahayak Live AI
+
+            </button>
+
+        </div>
+
+        <p class="prototype-label"
+           data-en="Student Prototype • Not an official government portal"
+           data-hi="छात्र प्रोटोटाइप • आधिकारिक सरकारी पोर्टल नहीं">
+
+            Student Prototype • Not an official government portal
+
+        </p>
+
+    </div>
+
+    <div class="hero-person hero-person-right"
+         hidden>
+
+        <img id="yogiPortrait"
+             alt=""
+             hidden>
+
+    </div>
+
+</section>
+
+<!-- ================= QUICK SERVICES ================= -->
+
+<section class="quick-services">
+
+    <a class="quick-service"
+       href="#janFullCatalog">
+
+        <span class="quick-icon">🔍</span>
+
+        <strong
+            data-en="Find Schemes"
+            data-hi="योजनाएँ खोजें">
+
+            Find Schemes
+
+        </strong>
+
+    </a>
+
+    <a class="quick-service"
+       href="#eligibility">
+
+        <span class="quick-icon">✓</span>
+
+        <strong
+            data-en="Check Eligibility"
+            data-hi="पात्रता जांचें">
+
+            Check Eligibility
+
+        </strong>
+
+    </a>
+
+    <a class="quick-service"
+       href="#familyRecommendation">
+
+        <span class="quick-icon">👨‍👩‍👧‍👦</span>
+
+        <strong
+            data-en="Family Services"
+            data-hi="परिवार सेवाएँ">
+
+            Family Services
+
+        </strong>
+
+    </a>
+
+    <a class="quick-service"
+       href="#applicationAssistant">
+
+        <span class="quick-icon">📝</span>
+
+        <strong
+            data-en="Prepare Application"
+            data-hi="आवेदन तैयार करें">
+
+            Prepare Application
+
+        </strong>
+
+    </a>
+
+    <a class="quick-service"
+       href="#applicationTracking">
+
+        <span class="quick-icon">📍</span>
+
+        <strong
+            data-en="Track Application"
+            data-hi="आवेदन स्थिति">
+
+            Track Application
+
+        </strong>
+
+    </a>
+
+</section>
+
+<!-- Hidden count retained for existing JavaScript -->
+
+<section class="service-stats"
+         hidden
+         aria-hidden="true">
+
+    <strong id="schemeCount">—</strong>
+
+</section>
+
+<!-- ================= FEATURED SCHEME SLIDER ================= -->
+
+<section id="featuredSchemes"
+         class="section">
+
+    <div class="section-heading">
+
+        <span class="eyebrow"
+              data-en="Featured Schemes"
+              data-hi="प्रमुख योजनाएँ">
+
+            Featured Schemes
+
+        </span>
+
+        <h2
+            data-en="Popular and Important Government Schemes"
+            data-hi="लोकप्रिय और महत्वपूर्ण सरकारी योजनाएँ">
+
+            Popular and Important Government Schemes
+
+        </h2>
+
+        <p
+            data-en="Discover important opportunities for citizens of Uttar Pradesh."
+            data-hi="उत्तर प्रदेश के नागरिकों के लिए महत्वपूर्ण योजनाएँ खोजें।">
+
+            Discover important opportunities
+            for citizens of Uttar Pradesh.
+
+        </p>
+
+    </div>
+
+    <div id="featuredSlider"
+         class="featured-slider"
+         aria-label="Featured schemes carousel">
+
+        <div id="sliderTrack"
+             class="slider-track">
+
+            <p data-en="Loading featured schemes..."
+               data-hi="प्रमुख योजनाएँ लोड हो रही हैं...">
+
+                Loading featured schemes...
+
+            </p>
+
+        </div>
+
+        <button id="sliderPrev"
+                class="slider-arrow previous"
+                type="button"
+                aria-label="Previous scheme">
+
+            ❮
+
+        </button>
+
+        <button id="sliderNext"
+                class="slider-arrow next"
+                type="button"
+                aria-label="Next scheme">
+
+            ❯
+
+        </button>
+
+        <div class="slider-controls">
+
+            <div id="sliderDots"></div>
+
+            <button id="sliderPause"
+                    type="button"
+                    aria-label="Pause slideshow">
+
+                ⏸
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= POPULAR SCHEMES ================= -->
+
+<section id="popularSchemes"
+         class="section alternate">
+
+    <div class="section-heading">
+
+        <span class="eyebrow"
+              data-en="Citizen Welfare"
+              data-hi="नागरिक कल्याण">
+
+            Citizen Welfare
+
+        </span>
+
+        <h2
+            data-en="Popular Government Schemes"
+            data-hi="लोकप्रिय सरकारी योजनाएँ">
+
+            Popular Government Schemes
+
+        </h2>
+
+        <p
+            data-en="Explore schemes for farmers, students, women, families and senior citizens."
+            data-hi="किसानों, छात्रों, महिलाओं, परिवारों और वरिष्ठ नागरिकों के लिए योजनाएँ खोजें।">
+
+            Explore schemes for farmers, students,
+            women, families and senior citizens.
+
+        </p>
+
+    </div>
+
+    <div id="popularSchemeGrid"
+         class="scheme-grid"></div>
+
+    <div class="center-actions">
+
+        <a href="#janFullCatalog"
+           class="btn primary"
+           data-en="View All Government Schemes ↓"
+           data-hi="सभी सरकारी योजनाएँ देखें ↓">
+
+            View All Government Schemes ↓
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= ALL SCHEMES ================= -->
+
+<!-- Existing catalog JavaScript renders schemes here -->
+
+<section id="janFullCatalog"></section>
+
+<!-- ================= FALLBACK SCHEMES ================= -->
+
+<section id="schemes"
+         class="section">
+
+    <div class="section-heading">
+
+        <h2
+            data-en="Government Schemes"
+            data-hi="सरकारी योजनाएँ">
+
+            Government Schemes
+
+        </h2>
+
+    </div>
+
+    <div class="search-box">
+
+        <input id="schemeSearch"
+               type="search"
+               placeholder="Search schemes"
+               aria-label="Search schemes">
+
+        <button id="searchButton"
+                type="button"
+                data-en="Search"
+                data-hi="खोजें">
+
+            Search
+
+        </button>
+
+    </div>
+
+    <div class="filter-row">
+
+        <button class="filter active"
+                data-category="all"
+                type="button"
+                data-en="All"
+                data-hi="सभी">
+
+            All
+
+        </button>
+
+        <button class="filter"
+                data-category="student"
+                type="button"
+                data-en="Students"
+                data-hi="छात्र">
+
+            Students
+
+        </button>
+
+        <button class="filter"
+                data-category="farmer"
+                type="button"
+                data-en="Farmers"
+                data-hi="किसान">
+
+            Farmers
+
+        </button>
+
+        <button class="filter"
+                data-category="women"
+                type="button"
+                data-en="Women"
+                data-hi="महिलाएँ">
+
+            Women
+
+        </button>
+
+        <button class="filter"
+                data-category="health"
+                type="button"
+                data-en="Healthcare"
+                data-hi="स्वास्थ्य">
+
+            Healthcare
+
+        </button>
+
+    </div>
+
+    <div id="schemeGrid"
+         class="scheme-grid">
+
+        <article class="scheme-card"
+                 data-category="farmer">
+
+            <h3
+                data-en="PM Kisan Samman Nidhi"
+                data-hi="पीएम किसान सम्मान निधि">
+
+                PM Kisan Samman Nidhi
+
+            </h3>
+
+            <p
+                data-en="Financial assistance for eligible farmer families."
+                data-hi="पात्र किसान परिवारों के लिए आर्थिक सहायता।">
+
+                Financial assistance for eligible farmer families.
+
+            </p>
+
+            <a href="https://pmkisan.gov.in/"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-en="Official Website"
+               data-hi="आधिकारिक वेबसाइट">
+
+                Official Website
+
+            </a>
+
+        </article>
+
+        <article class="scheme-card"
+                 data-category="student">
+
+            <h3
+                data-en="UP Scholarship"
+                data-hi="उत्तर प्रदेश छात्रवृत्ति">
+
+                UP Scholarship
+
+            </h3>
+
+            <p
+                data-en="Educational assistance for eligible students."
+                data-hi="पात्र छात्रों के लिए शैक्षिक सहायता।">
+
+                Educational assistance for eligible students.
+
+            </p>
+
+            <a href="https://scholarship.up.gov.in/"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-en="Official Website"
+               data-hi="आधिकारिक वेबसाइट">
+
+                Official Website
+
+            </a>
+
+        </article>
+
+        <article class="scheme-card"
+                 data-category="health">
+
+            <h3
+                data-en="Ayushman Bharat"
+                data-hi="आयुष्मान भारत">
+
+                Ayushman Bharat
+
+            </h3>
+
+            <p
+                data-en="Healthcare assistance for eligible beneficiaries."
+                data-hi="पात्र लाभार्थियों के लिए स्वास्थ्य सहायता।">
+
+                Healthcare assistance for eligible beneficiaries.
+
+            </p>
+
+            <a href="https://pmjay.gov.in/"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-en="Official Website"
+               data-hi="आधिकारिक वेबसाइट">
+
+                Official Website
+
+            </a>
+
+        </article>
+
+    </div>
+
+    <p id="noResults"
+       class="hidden"
+       data-en="No matching schemes found."
+       data-hi="कोई संबंधित योजना नहीं मिली।">
+
+        No matching schemes found.
+
+    </p>
+
+</section>
+
+<!-- ================= CITIZEN DASHBOARD ================= -->
+
+<section id="citizenDashboard"
+         class="section">
+
+    <div class="section-heading">
+
+        <span class="eyebrow"
+              data-en="Personalized Services"
+              data-hi="व्यक्तिगत सेवाएँ">
+
+            Personalized Services
+
+        </span>
+
+        <h2
+            data-en="Citizen Dashboard"
+            data-hi="नागरिक डैशबोर्ड">
+
+            Citizen Dashboard
+
+        </h2>
+
+    </div>
+
+    <div id="dashboardContent">
+
+        <p
+            data-en="Loading citizen dashboard..."
+            data-hi="नागरिक डैशबोर्ड लोड हो रहा है...">
+
+            Loading citizen dashboard...
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= ELIGIBILITY ================= -->
+
+<section id="eligibility"
+         class="section alternate">
+
+    <div class="section-heading">
+
+        <span class="eyebrow"
+              data-en="Find Your Benefits"
+              data-hi="अपने लाभ खोजें">
+
+            Find Your Benefits
+
+        </span>
+
+        <h2
+            data-en="Smart Eligibility Checker"
+            data-hi="स्मार्ट पात्रता जांच">
+
+            Smart Eligibility Checker
+
+        </h2>
+
+    </div>
+
+    <form id="eligibilityForm"
+          class="form-card">
+
+        <label for="userAge"
+               data-en="Your Age"
+               data-hi="आपकी उम्र">
+
+            Your Age
+
+        </label>
+
+        <input id="userAge"
+               type="number"
+               min="1"
+               max="120"
+               required>
+
+        <label for="userCategory"
+               data-en="Citizen Category"
+               data-hi="नागरिक श्रेणी">
+
+            Citizen Category
+
+        </label>
+
+        <select id="userCategory" required>
+
+            <option value="student"
+                    data-en="Student"
+                    data-hi="छात्र">
+                Student
+            </option>
+
+            <option value="farmer"
+                    data-en="Farmer"
+                    data-hi="किसान">
+                Farmer
+            </option>
+
+            <option value="women"
+                    data-en="Woman"
+                    data-hi="महिला">
+                Woman
+            </option>
+
+            <option value="senior"
+                    data-en="Senior Citizen"
+                    data-hi="वरिष्ठ नागरिक">
+                Senior Citizen
+            </option>
+
+            <option value="worker"
+                    data-en="Worker"
+                    data-hi="श्रमिक">
+                Worker
+            </option>
+
+            <option value="other"
+                    data-en="Other"
+                    data-hi="अन्य">
+                Other
+            </option>
+
+        </select>
+
+        <label for="userIncome"
+               data-en="Annual Family Income (₹)"
+               data-hi="वार्षिक पारिवारिक आय (₹)">
+
+            Annual Family Income (₹)
+
+        </label>
+
+        <input id="userIncome"
+               type="number"
+               min="0"
+               required>
+
+        <button class="btn primary full"
+                type="submit"
+                data-en="Check Eligibility"
+                data-hi="पात्रता जांचें">
+
+            Check Eligibility
+
+        </button>
+
+        <div id="eligibilityResult"
+             class="result-box"
+             aria-live="polite"></div>
+
+        <p class="note"
+           data-en="Results are indicative. Verify eligibility on official portals."
+           data-hi="परिणाम केवल सुझाव हैं। आधिकारिक पोर्टल पर पात्रता की पुष्टि करें।">
+
+            Results are indicative.
+            Verify eligibility on official portals.
+
+        </p>
+
+    </form>
+
+</section>
+
+<!-- ================= DYNAMIC SERVICES ================= -->
+
+<div id="familyRecommendationMount"></div>
+
+<section id="applicationAssistant"></section>
+
+<section id="applicationTracking"></section>
+
+<!-- ================= DOCUMENT CHECKLIST ================= -->
+
+<section id="documents"
+         class="section">
+
+    <div class="section-heading">
+
+        <h2
+            data-en="Document Checklist"
+            data-hi="दस्तावेज़ सूची">
+
+            Document Checklist
+
+        </h2>
+
+    </div>
+
+    <div class="checklist-card">
+
+        <p id="progressText">0% completed</p>
+
+        <div class="progress-track">
+
+            <div id="progressBar"></div>
+
+        </div>
+
+        <div id="checklist">
+
+            <label>
+
+                <input type="checkbox">
+
+                <span
+                    data-en="Identity Proof"
+                    data-hi="पहचान प्रमाण">
+
+                    Identity Proof
+
+                </span>
+
+            </label>
+
+            <label>
+
+                <input type="checkbox">
+
+                <span
+                    data-en="Income Certificate"
+                    data-hi="आय प्रमाण पत्र">
+
+                    Income Certificate
+
+                </span>
+
+            </label>
+
+            <label>
+
+                <input type="checkbox">
+
+                <span
+                    data-en="Residence Certificate"
+                    data-hi="निवास प्रमाण पत्र">
+
+                    Residence Certificate
+
+                </span>
+
+            </label>
+
+            <label>
+
+                <input type="checkbox">
+
+                <span
+                    data-en="Bank Passbook"
+                    data-hi="बैंक पासबुक">
+
+                    Bank Passbook
+
+                </span>
+
+            </label>
+
+            <label>
+
+                <input type="checkbox">
+
+                <span
+                    data-en="Category Certificate (if applicable)"
+                    data-hi="जाति प्रमाण पत्र (यदि लागू हो)">
+
+                    Category Certificate (if applicable)
+
+                </span>
+
+            </label>
+
+            <label>
+
+                <input type="checkbox">
+
+                <span
+                    data-en="Passport-size Photograph"
+                    data-hi="पासपोर्ट आकार की फोटो">
+
+                    Passport-size Photograph
+
+                </span>
+
+            </label>
+
+            <label>
+
+                <input type="checkbox">
+
+                <span
+                    data-en="Scheme-specific Documents"
+                    data-hi="योजना संबंधी दस्तावेज़">
+
+                    Scheme-specific Documents
+
+                </span>
+
+            </label>
+
+        </div>
+
+        <button id="resetChecklist"
+                class="btn secondary"
+                type="button"
+                data-en="Reset Checklist"
+                data-hi="सूची रीसेट करें">
+
+            Reset Checklist
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= CITIZEN CHAT ASSISTANT ================= -->
+
+<section id="chatbot"
+         class="section alternate">
+
+    <div class="section-heading">
+
+        <span class="eyebrow"
+              data-en="Citizen Assistance"
+              data-hi="नागरिक सहायता">
+
+            Citizen Assistance
+
+        </span>
+
+        <h2
+            data-en="JanSahayak AI Assistant"
+            data-hi="जनसहायक AI सहायक">
+
+            JanSahayak AI Assistant
+
+        </h2>
+
+    </div>
+
+    <div class="chat-card">
+
+        <div class="chat-header">
+
+            <div class="assistant-avatar">AI</div>
+
+            <div>
+
+                <strong>UP JanSahayak</strong>
+
+                <p id="chatConnectionStatus">
+
+                    Government Scheme Assistant
+
+                </p>
+
+            </div>
+
+            <button id="resetChat"
+                    type="button"
+                    aria-label="Reset conversation">
+
+                ↻
+
+            </button>
+
+        </div>
+
+        <div id="chatMessages"
+             role="log"
+             aria-live="polite">
+
+            <div class="message bot-message">
+
+                <span
+                    data-en="Namaste! How can I help you with government schemes today?"
+                    data-hi="नमस्ते! आज मैं सरकारी योजनाओं के बारे में आपकी क्या सहायता कर सकता हूँ?">
+
+                    Namaste! How can I help you
+                    with government schemes today?
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <form id="chatForm">
+
+            <input id="chatInput"
+                   type="text"
+                   maxlength="4000"
+                   placeholder="Ask about government schemes..."
+                   aria-label="Your question"
+                   required>
+
+            <button type="submit"
+                    class="btn primary"
+                    data-en="Send"
+                    data-hi="भेजें">
+
+                Send
+
+            </button>
+
+        </form>
+
+        <div class="voice-controls">
+
+            <button id="voiceButton"
+                    type="button"
+                    data-en="🎙 Speak"
+                    data-hi="🎙 बोलें">
+
+                🎙 Speak
+
+            </button>
+
+            <button id="speakToggle"
+                    type="button">
+
+                Voice ON
+
+            </button>
+
+            <button id="stopVoice"
+                    type="button"
+                    data-en="Stop"
+                    data-hi="रोकें">
+
+                Stop
+
+            </button>
+
+            <button id="repeatVoice"
+                    type="button"
+                    data-en="Repeat"
+                    data-hi="दोबारा सुनें">
+
+                Repeat
+
+            </button>
+
+            <button id="chatLiveVoice"
+                    type="button">
+
+                Live AI
+
+            </button>
+
+        </div>
+
+        <p id="voiceStatus"
+           role="status">
+
+            Ready
+
+        </p>
+
+        <p class="note"
+           data-en="Do not share Aadhaar numbers, OTPs, passwords or bank account numbers."
+           data-hi="आधार नंबर, ओटीपी, पासवर्ड या बैंक खाता नंबर साझा न करें।">
+
+            Do not share Aadhaar numbers,
+            OTPs, passwords or bank account numbers.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= OFFICIAL PORTALS ================= -->
+
+<section id="official"
+         class="section">
+
+    <div class="section-heading">
+
+        <h2
+            data-en="Official Government Portals"
+            data-hi="आधिकारिक सरकारी पोर्टल">
+
+            Official Government Portals
+
+        </h2>
+
+    </div>
+
+    <div class="portal-grid">
+
+        <a class="portal-card"
+           href="https://up.gov.in/"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-en="Uttar Pradesh Government ↗"
+           data-hi="उत्तर प्रदेश सरकार ↗">
+
+            Uttar Pradesh Government ↗
+
+        </a>
+
+        <a class="portal-card"
+           href="https://www.myscheme.gov.in/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            MyScheme ↗
+
+        </a>
+
+        <a class="portal-card"
+           href="https://scholarship.up.gov.in/"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-en="UP Scholarship ↗"
+           data-hi="उत्तर प्रदेश छात्रवृत्ति ↗">
+
+            UP Scholarship ↗
+
+        </a>
+
+        <a class="portal-card"
+           href="https://pmkisan.gov.in/"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-en="PM Kisan ↗"
+           data-hi="पीएम किसान ↗">
+
+            PM Kisan ↗
+
+        </a>
+
+        <a class="portal-card"
+           href="https://www.india.gov.in/"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-en="National Portal of India ↗"
+           data-hi="भारत का राष्ट्रीय पोर्टल ↗">
+
+            National Portal of India ↗
+
+        </a>
+
+        <a class="portal-card"
+           href="https://www.digilocker.gov.in/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            DigiLocker ↗
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="main-footer">
+
+    <div class="footer-grid">
+
+        <div>
+
+            <h2>UP जनसहायक</h2>
+
+            <p
+                data-en="Making government schemes and citizen services accessible to everyone."
+                data-hi="सरकारी योजनाओं और नागरिक सेवाओं को सभी के लिए सुलभ बनाना।">
+
+                Making government schemes
+                and citizen services accessible to everyone.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3 data-en="Quick Links"
+                data-hi="महत्वपूर्ण लिंक">
+
+                Quick Links
+
+            </h3>
+
+            <a href="#home"
+               data-en="Home"
+               data-hi="होम">
+
+                Home
+
+            </a>
+
+            <a href="#janFullCatalog"
+               data-en="All Schemes"
+               data-hi="सभी योजनाएँ">
+
+                All Schemes
+
+            </a>
+
+            <a href="#citizenDashboard"
+               data-en="Dashboard"
+               data-hi="डैशबोर्ड">
+
+                Dashboard
+
+            </a>
+
+            <a href="#chatbot"
+               data-en="AI Assistant"
+               data-hi="AI सहायक">
+
+                AI Assistant
+
+            </a>
+
+        </div>
+
+        <div>
+
+            <h3 data-en="Citizen Services"
+                data-hi="नागरिक सेवाएँ">
+
+                Citizen Services
+
+            </h3>
+
+            <a href="#eligibility"
+               data-en="Eligibility"
+               data-hi="पात्रता">
+
+                Eligibility
+
+            </a>
+
+            <a href="#familyRecommendation"
+               data-en="Family Services"
+               data-hi="परिवार सेवाएँ">
+
+                Family Services
+
+            </a>
+
+            <a href="#applicationAssistant"
+               data-en="Applications"
+               data-hi="आवेदन">
+
+                Applications
+
+            </a>
+
+            <a href="#applicationTracking"
+               data-en="Tracking"
+               data-hi="आवेदन स्थिति">
+
+                Tracking
+
+            </a>
+
+        </div>
+
+        <div>
+
+            <h3 data-en="Important Notice"
+                data-hi="महत्वपूर्ण सूचना">
+
+                Important Notice
+
+            </h3>
+
+            <p
+                data-en="Independent student prototype. Not affiliated with the Government of Uttar Pradesh. No application is submitted to the government."
+                data-hi="स्वतंत्र छात्र प्रोटोटाइप। उत्तर प्रदेश सरकार से संबद्ध नहीं है। सरकार को कोई आवेदन नहीं भेजा जाता है।">
+
+                Independent student prototype.
+                Not affiliated with the Government
+                of Uttar Pradesh.
+                No application is submitted to the government.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © <span id="year"></span> UP JanSahayak.
+
+        <span
+            data-en="Independent Student Project."
+            data-hi="स्वतंत्र छात्र परियोजना।">
+
+            Independent Student Project.
+
+        </span>
+
+    </div>
+
+</footer>
+
+<!-- ================= SCHEME DETAILS MODAL ================= -->
+
+<dialog id="schemeModal"
+        class="scheme-modal">
+
+    <button id="schemeModalClose"
+            class="modal-close"
+            type="button"
+            aria-label="Close scheme details">
+
+        ×
+
+    </button>
+
+    <div id="schemeModalContent"></div>
+
+</dialog>
+
+<!-- ================= LOGIN MODAL ================= -->
+
+<div id="loginModal"
+     class="modal hidden"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="loginTitle">
+
+    <div class="modal-content">
+
+        <button id="loginClose"
+                class="modal-close"
+                type="button"
+                aria-label="Close login">
+
+            ×
+
+        </button>
+
+        <h2 id="loginTitle"
+            data-en="Demo Citizen Login"
+            data-hi="डेमो नागरिक लॉगिन">
+
+            Demo Citizen Login
+
+        </h2>
+
+        <p
+            data-en="Demonstration only. Do not enter real credentials."
+            data-hi="केवल प्रदर्शन के लिए। वास्तविक लॉगिन जानकारी दर्ज न करें।">
+
+            Demonstration only.
+            Do not enter real credentials.
+
+        </p>
+
+        <form id="loginForm">
+
+            <label for="loginEmail"
+                   data-en="Demo Email"
+                   data-hi="डेमो ईमेल">
+
+                Demo Email
+
+            </label>
+
+            <input id="loginEmail"
+                   type="email"
+                   value="demo@example.com"
+                   required>
+
+            <label for="loginPassword"
+                   data-en="Demo Password"
+                   data-hi="डेमो पासवर्ड">
+
+                Demo Password
+
+            </label>
+
+            <input id="loginPassword"
+                   type="password"
+                   value="demo1234"
+                   required>
+
+            <button type="submit"
+                    class="btn primary full"
+                    data-en="Demo Login"
+                    data-hi="डेमो लॉगिन">
+
+                Demo Login
+
+            </button>
+
+        </form>
+
+        <p id="loginMessage"
+           role="status"></p>
+
+    </div>
+
+</div>
+
+<!-- ================= FIXED LIVE AI PANEL ================= -->
+
+<aside id="liveVoicePanel"
+       class="live-voice-panel">
+
+    <details id="liveVoiceDetails">
+
+        <summary>
+
+            <span class="live-indicator"></span>
+
+            <span
+                data-en="🎙 JanSahayak Live AI"
+                data-hi="🎙 जनसहायक लाइव AI">
+
+                🎙 JanSahayak Live AI
+
+            </span>
+
+        </summary>
+
+        <div class="live-voice-body">
+
+            <div class="voice-orb">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+            <h3
+                data-en="Talk to JanSahayak"
+                data-hi="जनसहायक से बात करें">
+
+                Talk to JanSahayak
+
+            </h3>
+
+            <label for="liveVoiceLanguage"
+                   data-en="Conversation Language"
+                   data-hi="बातचीत की भाषा">
+
+                Conversation Language
+
+            </label>
+
+            <select id="liveVoiceLanguage">
+
+                <option value="en">English</option>
+
+                <option value="hi" selected>
+                    हिंदी
+                </option>
+
+                <option value="hinglish">
+                    Hinglish
+                </option>
+
+                <option value="bho">
+                    भोजपुरी
+                </option>
+
+                <option value="pa">
+                    ਪੰਜਾਬੀ
+                </option>
+
+                <option value="awa">
+                    अवधी
+                </option>
+
+                <option value="braj">
+                    ब्रज भाषा
+                </option>
+
+            </select>
+
+            <div class="live-voice-buttons">
+
+                <button id="liveVoiceStart"
+                        type="button"
+                        class="btn primary"
+                        data-en="Start Conversation"
+                        data-hi="बातचीत शुरू करें">
+
+                    Start Conversation
+
+                </button>
+
+                <button id="liveVoiceStop"
+                        type="button"
+                        class="btn danger"
+                        data-en="Stop"
+                        data-hi="बंद करें"
+                        disabled>
+
+                    Stop
+
+                </button>
+
+            </div>
+
+            <p id="liveVoiceStatus"
+               role="status">
+
+                Ready to connect
+
+            </p>
+
+            <small
+                data-en="Internet and available API quota required. Audio is sent to Gemini during live conversations. Do not share sensitive information."
+                data-hi="इंटरनेट और उपलब्ध API कोटा आवश्यक है। लाइव बातचीत के दौरान ऑडियो Gemini को भेजा जाता है। संवेदनशील जानकारी साझा न करें।">
+
+                Internet and available API quota required.
+                Audio is sent to Gemini during live conversations.
+                Do not share sensitive information.
+
+            </small>
+
+            <a href="live_voice.html"
+               class="voice-expand-link"
+               data-en="Open Full Voice Assistant"
+               data-hi="पूरा वॉइस सहायक खोलें">
+
+                Open Full Voice Assistant
+
+            </a>
+
+        </div>
+
+    </details>
+
+</aside>
+
+<!-- Disha AI is generated by existing JavaScript. -->
+<!-- Redundant navigation panel is hidden through CSS. -->
+
+<!-- ================= IMAGE ATTRIBUTION ================= -->
+
+<dialog id="imageCreditsModal">
+
+    <h2
+        data-en="Photograph Credits"
+        data-hi="फोटोग्राफ श्रेय">
+
+        Photograph Credits
+
+    </h2>
+
+    <div id="imageCreditsContent"></div>
+
+    <form method="dialog">
+
+        <button type="submit"
+                data-en="Close"
+                data-hi="बंद करें">
+
+            Close
+
+        </button>
+
+    </form>
+
+</dialog>
+
+<!-- ================= EXISTING ACCOUNT SERVICES ================= -->
+
+<script defer src="./jan-account.js?v=2"></script>
+
+<script defer src="./jan-portal.js?v=1"></script>
+
+</body>
+
+</html>

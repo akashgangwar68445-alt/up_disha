@@ -1,0 +1,3787 @@
+[
+    {
+        "id": 1,
+        "name": "PM Kisan Samman Nidhi",
+        "name_hindi": "प्रधानमंत्री किसान सम्मान निधि",
+        "category": "Agriculture",
+        "description": "Financial assistance for eligible farmer families.",
+        "benefits": "Rs. 6000 annually in three installments of Rs. 2000 through DBT.",
+        "eligibility": "Eligible landholding farmer families, subject to government exclusion rules.",
+        "documents": [
+            "Aadhaar Card",
+            "Bank Account Details",
+            "Land Records"
+        ],
+        "official_website": "https://pmkisan.gov.in/",
+        "keywords": [
+            "farmer",
+            "kisan",
+            "agriculture",
+            "किसान",
+            "खेती",
+            "कृषि"
+        ],
+        "benefits_hindi": "सालाना 6000 रुपये, 2000 रुपये की तीन किस्तों में सीधे बैंक खाते में।",
+        "eligibility_hindi": "सरकारी अपात्रता नियमों के अधीन पात्र भूमिधारक किसान परिवार।",
+        "application_steps": [
+            "Visit pmkisan.gov.in.",
+            "Select New Farmer Registration.",
+            "Complete the official registration form.",
+            "Complete required e-KYC and land verification.",
+            "Check beneficiary status on the portal."
+        ],
+        "application_steps_hindi": [
+            "pmkisan.gov.in वेबसाइट खोलें।",
+            "न्यू फार्मर रजिस्ट्रेशन चुनें।",
+            "आधिकारिक पंजीकरण फॉर्म भरें।",
+            "आवश्यक ई-केवाईसी और भूमि सत्यापन पूरा करें।",
+            "पोर्टल पर लाभार्थी स्थिति जांचें।"
+        ],
+        "source_url": "https://pmkisan.gov.in/",
+        "data_status": "partially_enriched",
+        "source_reviewed_on": "2026-12-15",
+        "verification_required": true,
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification."
+    },
+    {
+        "id": 2,
+        "name": "Ayushman Bharat PM-JAY",
+        "name_hindi": "आयुष्मान भारत योजना",
+        "category": "Healthcare",
+        "description": "Health coverage for eligible beneficiaries.",
+        "benefits": "Health coverage up to Rs. 5 lakh per eligible family per year for covered secondary and tertiary hospitalization.",
+        "eligibility": "Beneficiaries meeting applicable government eligibility criteria.",
+        "documents": [
+            "Identity Proof",
+            "Family Details"
+        ],
+        "official_website": "https://pmjay.gov.in/",
+        "keywords": [
+            "health",
+            "hospital",
+            "medical",
+            "ayushman",
+            "स्वास्थ्य",
+            "इलाज",
+            "अस्पताल"
+        ],
+        "benefits_hindi": "पात्र परिवार को निर्धारित अस्पताल उपचार के लिए सालाना 5 लाख रुपये तक का स्वास्थ्य कवरेज।",
+        "application_steps": [
+            "Check eligibility on the official beneficiary portal.",
+            "Contact an Ayushman Mitra at an empanelled hospital.",
+            "Complete beneficiary identity verification.",
+            "Obtain the Ayushman card if eligible."
+        ],
+        "application_steps_hindi": [
+            "आधिकारिक लाभार्थी पोर्टल पर पात्रता जांचें।",
+            "सूचीबद्ध अस्पताल में आयुष्मान मित्र से संपर्क करें।",
+            "लाभार्थी पहचान सत्यापन पूरा करें।",
+            "पात्र होने पर आयुष्मान कार्ड प्राप्त करें।"
+        ],
+        "helpline": "14555",
+        "source_url": "https://beneficiary.nha.gov.in/",
+        "data_status": "partially_enriched",
+        "source_reviewed_on": "2026-12-15",
+        "verification_required": true,
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification."
+    },
+    {
+        "id": 3,
+        "name": "UP Scholarship",
+        "name_hindi": "उत्तर प्रदेश छात्रवृत्ति योजना",
+        "category": "Education",
+        "description": "Scholarship assistance for eligible students.",
+        "benefits": "Financial assistance according to the scholarship category.",
+        "eligibility": "Students meeting applicable income, education and category requirements.",
+        "documents": [
+            "Aadhaar Card",
+            "Income Certificate",
+            "Academic Records",
+            "Bank Account Details"
+        ],
+        "official_website": "https://scholarship.up.gov.in/",
+        "keywords": [
+            "student",
+            "scholarship",
+            "education",
+            "छात्र",
+            "छात्रवृत्ति",
+            "पढ़ाई"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Pradhan Mantri Awas Yojana",
+        "name_hindi": "प्रधानमंत्री आवास योजना",
+        "category": "Housing",
+        "description": "Housing assistance for eligible households.",
+        "benefits": "PMAY-U 2.0 supports eligible urban households through housing construction, purchase, affordable rental housing or applicable home loan subsidy. PMAY-G is a separate rural housing programme with different rules.",
+        "eligibility": "For PMAY-U 2.0, eligible urban families must not own a pucca house anywhere in India. EWS income is up to Rs. 3 lakh, LIG above Rs. 3 lakh and up to Rs. 6 lakh, and MIG above Rs. 6 lakh and up to Rs. 9 lakh annually. Other conditions apply. Rural eligibility must be assessed separately.",
+        "documents": [
+            "Identity Proof",
+            "Household Details",
+            "Income Details"
+        ],
+        "official_website": "https://pmaymis.gov.in/",
+        "rural_website": "https://pmayg.nic.in/",
+        "keywords": [
+            "house",
+            "housing",
+            "awas",
+            "home",
+            "घर",
+            "मकान",
+            "आवास"
+        ],
+        "benefits_hindi": "पीएम आवास योजना शहरी 2.0 पात्र शहरी परिवारों को मकान निर्माण, खरीद, किफायती किराये के आवास या लागू गृह ऋण सब्सिडी में सहायता देती है। ग्रामीण आवास योजना के नियम अलग हैं।",
+        "eligibility_hindi": "शहरी योजना में परिवार के पास भारत में कहीं भी पक्का मकान नहीं होना चाहिए। ईडब्ल्यूएस की वार्षिक आय 3 लाख रुपये तक, एलआईजी की 3 से 6 लाख और एमआईजी की 6 से 9 लाख रुपये तक है। अन्य शर्तें लागू हैं। ग्रामीण पात्रता की अलग जांच होगी।",
+        "application_steps": [
+            "Identify whether the household is rural or urban.",
+            "For urban housing, visit the PMAY-U 2.0 portal.",
+            "Complete the eligibility check.",
+            "Submit the relevant application and supporting documents.",
+            "Wait for departmental verification.",
+            "For rural housing, contact the Gram Panchayat."
+        ],
+        "application_steps_hindi": [
+            "परिवार का ग्रामीण या शहरी क्षेत्र निर्धारित करें।",
+            "शहरी आवास के लिए पीएम आवास शहरी 2.0 पोर्टल खोलें।",
+            "पात्रता की जांच करें।",
+            "आवेदन और आवश्यक दस्तावेज जमा करें।",
+            "विभागीय सत्यापन पूरा होने दें।",
+            "ग्रामीण आवास के लिए ग्राम पंचायत से संपर्क करें।"
+        ],
+        "offline_application": "Visit the concerned municipality or CSC for urban applications. Contact the Gram Panchayat for rural guidance.",
+        "offline_application_hindi": "शहरी आवेदन के लिए नगर निकाय या जन सेवा केंद्र जाएं। ग्रामीण सहायता के लिए ग्राम पंचायत से संपर्क करें।",
+        "source_url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "verification_required": true,
+        "eligibility_verified": false,
+        "field_sources": {
+            "benefits": {
+                "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+                "review_date": "2026-12-15"
+            },
+            "offline_application": {
+                "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+                "review_date": "2026-12-15"
+            },
+            "offline_application_hindi": {
+                "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 5,
+        "name": "Mukhyamantri Kanya Sumangala Yojana",
+        "name_hindi": "मुख्यमंत्री कन्या सुमंगला योजना",
+        "category": "Women and Child Welfare",
+        "description": "Financial support for eligible girl children in Uttar Pradesh.",
+        "benefits": "Financial assistance at different stages of a girl's development.",
+        "eligibility": "Families meeting Uttar Pradesh residence, income and other scheme criteria.",
+        "documents": [
+            "Birth Certificate",
+            "Residence Proof",
+            "Identity Proof",
+            "Bank Account Details"
+        ],
+        "official_website": "https://mksy.up.gov.in/",
+        "keywords": [
+            "girl",
+            "daughter",
+            "kanya",
+            "sumangala",
+            "बेटी",
+            "बालिका",
+            "कन्या"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Pradhan Mantri Ujjwala Yojana",
+        "name_hindi": "प्रधानमंत्री उज्ज्वला योजना",
+        "category": "women",
+        "description": "LPG connection assistance for eligible women from poor households.",
+        "description_hindi": "गरीब परिवारों की पात्र महिलाओं के लिए एलपीजी कनेक्शन सहायता योजना।",
+        "eligibility": "Woman aged 18 or above from a qualifying poor household without an existing household LPG connection.",
+        "eligibility_hindi": "18 वर्ष या अधिक आयु की पात्र गरीब परिवार की महिला, जिसके परिवार में पहले से एलपीजी कनेक्शन नहीं है।",
+        "benefits": "Deposit-free LPG connection, first LPG refill and stove without charge under applicable PMUY rules.",
+        "benefits_hindi": "लागू नियमों के अनुसार बिना सुरक्षा जमा के गैस कनेक्शन, पहला रिफिल और गैस चूल्हा निःशुल्क।",
+        "documents": [
+            "KYC application form",
+            "Applicant Aadhaar",
+            "Adult family members Aadhaar copies",
+            "Family composition proof",
+            "Bank passbook or cancelled cheque",
+            "Deprivation declaration",
+            "Address proof where applicable"
+        ],
+        "documents_hindi": [
+            "केवाईसी आवेदन पत्र",
+            "आवेदक का आधार कार्ड",
+            "वयस्क परिवार सदस्यों के आधार की प्रतियां",
+            "परिवार का विवरण",
+            "बैंक पासबुक या निरस्त चेक",
+            "वंचना घोषणा पत्र",
+            "आवश्यक होने पर पता प्रमाण"
+        ],
+        "keywords": [
+            "ujjwala",
+            "pmuy",
+            "lpg",
+            "gas connection",
+            "gas cylinder",
+            "ujwala",
+            "gas chulha",
+            "उज्ज्वला",
+            "गैस कनेक्शन",
+            "गैस सिलेंडर",
+            "रसोई गैस"
+        ],
+        "official_website": "https://www.pmuy.gov.in/",
+        "source_url": "https://pmuy.gov.in/ujjwala2.html",
+        "application_steps": [
+            "Open the official PMUY website.",
+            "Select new LPG connection.",
+            "Choose an LPG company or distributor.",
+            "Submit the required form and documents."
+        ],
+        "application_steps_hindi": [
+            "आधिकारिक उज्ज्वला वेबसाइट खोलें।",
+            "नया गैस कनेक्शन चुनें।",
+            "गैस कंपनी या वितरक चुनें।",
+            "आवेदन पत्र और आवश्यक दस्तावेज जमा करें।"
+        ],
+        "offline_application": "Submit the application at an LPG distributor.",
+        "offline_application_hindi": "गैस वितरक के कार्यालय में आवेदन जमा करें।",
+        "helpline": "14438 (Ujjwala)",
+        "documents_verified": true,
+        "eligibility_verified": true,
+        "data_status": "partially_enriched",
+        "source_reviewed_on": "2026-12-15",
+        "verification_required": true,
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification."
+    },
+    {
+        "id": 7,
+        "name": "Pradhan Mantri Fasal Bima Yojana",
+        "name_hindi": "प्रधानमंत्री फसल बीमा योजना",
+        "category": "farmer",
+        "description": "Crop insurance against covered agricultural risks.",
+        "description_hindi": "निर्धारित कृषि जोखिमों से फसल को होने वाले नुकसान के लिए बीमा योजना।",
+        "eligibility": "Farmers cultivating eligible notified crops in notified areas, subject to applicable cultivation evidence and enrollment conditions.",
+        "eligibility_hindi": "अधिसूचित क्षेत्र में अधिसूचित फसल उगाने वाले किसान, जो खेती के प्रमाण और पंजीकरण की शर्तें पूरी करते हैं।",
+        "benefits": "Crop insurance protection against specified crop losses under the notified insurance policy. Premium, insured amount and claim conditions depend on the crop, season, district and notification.",
+        "benefits_hindi": "अधिसूचित बीमा पॉलिसी के अंतर्गत निर्धारित फसल नुकसान से आर्थिक सुरक्षा। प्रीमियम, बीमित राशि और दावा नियम फसल, मौसम, जिले तथा अधिसूचना पर निर्भर हैं।",
+        "documents": [
+            "Aadhaar Card",
+            "Bank Account Details",
+            "Land or Cultivation Records",
+            "Sowing Proof if required"
+        ],
+        "documents_hindi": [
+            "आधार कार्ड",
+            "बैंक खाते का विवरण",
+            "भूमि या खेती संबंधी दस्तावेज",
+            "आवश्यक होने पर बुवाई का प्रमाण"
+        ],
+        "keywords": [
+            "pmfby",
+            "fasal bima",
+            "crop insurance",
+            "crop loss",
+            "fasal nuksan",
+            "फसल बीमा",
+            "फसल नुकसान",
+            "फसल मुआवजा"
+        ],
+        "official_website": "https://pmfby.gov.in/",
+        "source_url": "https://pmfby.gov.in/",
+        "application_steps": [
+            "Open the PMFBY official portal.",
+            "Select the farmer registration or insurance application service.",
+            "Check the notified crop, district and season.",
+            "Use the premium calculator.",
+            "Complete the required enrollment.",
+            "Keep the insurance application or policy details.",
+            "Use official claim reporting services if crop damage occurs."
+        ],
+        "application_steps_hindi": [
+            "पीएम फसल बीमा पोर्टल खोलें।",
+            "किसान पंजीकरण या बीमा आवेदन सेवा चुनें।",
+            "अधिसूचित फसल, जिला और मौसम जांचें।",
+            "प्रीमियम कैलकुलेटर का उपयोग करें।",
+            "आवश्यक पंजीकरण पूरा करें।",
+            "बीमा आवेदन या पॉलिसी का विवरण सुरक्षित रखें।",
+            "फसल नुकसान होने पर आधिकारिक दावा सेवा का उपयोग करें।"
+        ],
+        "deadline": "Enrollment and claim-reporting deadlines vary by crop, season and notification.",
+        "deadline_hindi": "पंजीकरण और नुकसान की सूचना देने की समय सीमा फसल, मौसम और अधिसूचना के अनुसार अलग होती है।",
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "verification_required": true,
+        "eligibility_verified": false,
+        "field_sources": {
+            "benefits": {
+                "url": "https://pmfby.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://pmfby.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://pmfby.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://pmfby.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://pmfby.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://pmfby.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "deadline": {
+                "url": "https://pmfby.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "deadline_hindi": {
+                "url": "https://pmfby.gov.in/",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 8,
+        "name": "PM Vishwakarma Yojana",
+        "name_hindi": "पीएम विश्वकर्मा योजना",
+        "category": "employment",
+        "description": "Support for traditional self-employed artisans and craftspeople.",
+        "description_hindi": "पारंपरिक स्वरोजगार करने वाले कारीगरों और शिल्पकारों के लिए सहायता योजना।",
+        "eligibility": "Self-employed traditional artisans aged 18 or above working in one of the 18 notified trades. Only one eligible member per family. Prior loan and government employment restrictions apply.",
+        "eligibility_hindi": "18 वर्ष या अधिक आयु के स्वरोजगार करने वाले पारंपरिक कारीगर, जो निर्धारित 18 व्यवसायों में कार्यरत हैं। एक परिवार से एक पात्र सदस्य। पूर्व ऋण और सरकारी नौकरी संबंधी प्रतिबंध लागू हैं।",
+        "benefits": [
+            "Toolkit support up to Rs. 15,000.",
+            "Training stipend of Rs. 500 per eligible training day.",
+            "First enterprise loan up to Rs. 1 lakh.",
+            "Second loan up to Rs. 2 lakh, subject to conditions.",
+            "Concessional loan interest rate of 5 percent.",
+            "Skill training, certification and marketing assistance."
+        ],
+        "benefits_hindi": [
+            "15,000 रुपये तक टूलकिट सहायता।",
+            "पात्र प्रशिक्षण दिवस पर 500 रुपये का भत्ता।",
+            "पहला व्यवसाय ऋण 1 लाख रुपये तक।",
+            "शर्तों के अनुसार दूसरा ऋण 2 लाख रुपये तक।",
+            "5 प्रतिशत रियायती ऋण ब्याज दर।",
+            "कौशल प्रशिक्षण, प्रमाण पत्र और विपणन सहायता।"
+        ],
+        "documents": [
+            "Aadhaar Card",
+            "Active mobile number",
+            "Bank account details",
+            "Ration card or applicable family verification details"
+        ],
+        "documents_hindi": [
+            "आधार कार्ड",
+            "सक्रिय मोबाइल नंबर",
+            "बैंक खाते का विवरण",
+            "राशन कार्ड या लागू पारिवारिक सत्यापन विवरण"
+        ],
+        "keywords": [
+            "vishwakarma",
+            "artisan",
+            "carpenter",
+            "tailor",
+            "potter",
+            "karigar",
+            "silai",
+            "विश्वकर्मा",
+            "कारीगर",
+            "बढ़ई",
+            "दर्जी",
+            "कुम्हार"
+        ],
+        "official_website": "https://pmvishwakarma.gov.in/",
+        "source_url": "https://ncs.gov.in/pmVishwakarmaScheme",
+        "application_steps": [
+            "Visit a Common Service Centre.",
+            "Complete official identity authentication.",
+            "Select the applicable traditional trade.",
+            "Complete local and departmental verification.",
+            "Receive the certificate after approval.",
+            "Complete training and apply for available benefits."
+        ],
+        "application_steps_hindi": [
+            "जन सेवा केंद्र जाएं।",
+            "आधिकारिक पहचान सत्यापन पूरा करें।",
+            "अपना पात्र पारंपरिक व्यवसाय चुनें।",
+            "स्थानीय और विभागीय सत्यापन पूरा करें।",
+            "स्वीकृति के बाद प्रमाण पत्र प्राप्त करें।",
+            "प्रशिक्षण पूरा करके उपलब्ध लाभ के लिए आवेदन करें।"
+        ],
+        "offline_application": "Visit a CSC for registration assistance.",
+        "offline_application_hindi": "पंजीकरण के लिए जन सेवा केंद्र जाएं।",
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "verification_required": true,
+        "eligibility_verified": false,
+        "documents_verified": false,
+        "field_sources": {
+            "benefits": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "documents": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "documents_hindi": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "offline_application": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            },
+            "offline_application_hindi": {
+                "url": "https://ncs.gov.in/pmVishwakarmaScheme",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 9,
+        "name": "Atal Pension Yojana",
+        "name_hindi": "अटल पेंशन योजना",
+        "category": "pension",
+        "description": "A voluntary contribution-based retirement pension scheme.",
+        "description_hindi": "अंशदान आधारित स्वैच्छिक सेवानिवृत्ति पेंशन योजना।",
+        "eligibility": "Indian citizens aged 18 to 40 with an eligible savings account. Income-tax payers are excluded from new enrollment under applicable rules.",
+        "eligibility_hindi": "18 से 40 वर्ष के भारतीय नागरिक जिनके पास पात्र बचत खाता है। लागू नियमों के अनुसार आयकरदाता नया पंजीकरण नहीं कर सकते।",
+        "benefits": "Guaranteed minimum pension of Rs. 1000 to Rs. 5000 per month after age 60, depending on contributions.",
+        "benefits_hindi": "अंशदान के अनुसार 60 वर्ष की आयु के बाद 1000 से 5000 रुपये तक न्यूनतम मासिक पेंशन।",
+        "documents": [
+            "Savings Bank or Post Office Account",
+            "Nominee Details",
+            "Identity and Enrollment Documents"
+        ],
+        "documents_hindi": [
+            "बैंक या डाकघर बचत खाता",
+            "नामांकित व्यक्ति का विवरण",
+            "पहचान और पंजीकरण दस्तावेज"
+        ],
+        "keywords": [
+            "atal pension",
+            "apy",
+            "retirement pension",
+            "atal pension yojana",
+            "अटल पेंशन",
+            "सेवानिवृत्ति पेंशन"
+        ],
+        "official_website": "https://pfrda.org.in/",
+        "source_url": "https://pfrda.org.in/w/faqs/atal-pension-yojana",
+        "application_steps": [
+            "Contact your bank or post office.",
+            "Complete the APY enrollment form.",
+            "Select the pension amount.",
+            "Authorize contribution deductions."
+        ],
+        "application_steps_hindi": [
+            "अपने बैंक या डाकघर से संपर्क करें।",
+            "अटल पेंशन योजना का फॉर्म भरें।",
+            "पेंशन राशि चुनें।",
+            "नियमित अंशदान की कटौती अधिकृत करें।"
+        ],
+        "data_status": "partially_enriched",
+        "source_reviewed_on": "2026-12-15",
+        "verification_required": true,
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification."
+    },
+    {
+        "id": 10,
+        "name": "UP Old Age Pension Scheme",
+        "name_hindi": "उत्तर प्रदेश वृद्धावस्था पेंशन योजना",
+        "category": "senior_citizen",
+        "description": "Financial assistance for eligible elderly residents of Uttar Pradesh.",
+        "description_hindi": "उत्तर प्रदेश के पात्र बुजुर्ग नागरिकों के लिए आर्थिक सहायता।",
+        "eligibility": "UP residents aged 60 or above meeting the prescribed income and pension conditions.",
+        "eligibility_hindi": "60 वर्ष या अधिक आयु के उत्तर प्रदेश निवासी जो निर्धारित आय और पेंशन संबंधी शर्तें पूरी करते हैं।",
+        "benefits": "Rs. 1000 per month according to the published UP district scheme information, subject to applicable rules.",
+        "benefits_hindi": "प्रकाशित जिला योजना जानकारी के अनुसार लागू नियमों के अधीन 1000 रुपये प्रतिमाह।",
+        "documents": [
+            "Age proof",
+            "Income certificate",
+            "Aadhaar Card",
+            "Bank passbook",
+            "Passport size photograph",
+            "Family register for rural applicants"
+        ],
+        "documents_hindi": [
+            "आयु प्रमाण पत्र",
+            "आय प्रमाण पत्र",
+            "आधार कार्ड",
+            "बैंक पासबुक",
+            "पासपोर्ट आकार का फोटो",
+            "ग्रामीण आवेदकों के लिए परिवार रजिस्टर"
+        ],
+        "keywords": [
+            "old age pension",
+            "senior citizen pension",
+            "vridha pension",
+            "budhapa pension",
+            "vridhavastha",
+            "वृद्धावस्था पेंशन",
+            "बुढ़ापा पेंशन",
+            "वृद्ध पेंशन"
+        ],
+        "official_website": "https://sspy-up.gov.in/",
+        "source_url": "https://mau.nic.in/en/scheme/national-old-age-pension-scheme/",
+        "application_steps": [
+            "Open the integrated pension portal.",
+            "Select Old Age Pension.",
+            "Complete the online application.",
+            "Submit the required documents.",
+            "Complete departmental verification."
+        ],
+        "application_steps_hindi": [
+            "एकीकृत पेंशन पोर्टल खोलें।",
+            "वृद्धावस्था पेंशन चुनें।",
+            "ऑनलाइन आवेदन भरें।",
+            "आवश्यक दस्तावेज जमा करें।",
+            "विभागीय सत्यापन पूरा करें।"
+        ],
+        "offline_application": "Visit a Jan Suvidha Kendra for application assistance.",
+        "offline_application_hindi": "आवेदन सहायता के लिए जन सुविधा केंद्र जाएं।",
+        "data_status": "partially_enriched",
+        "source_reviewed_on": "2026-12-15",
+        "verification_required": true,
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification."
+    },
+    {
+        "id": 11,
+        "name": "UP Divyang Pension Scheme",
+        "name_hindi": "उत्तर प्रदेश दिव्यांग पेंशन योजना",
+        "category": "disability",
+        "description": "Financial assistance for eligible persons with disabilities in Uttar Pradesh.",
+        "description_hindi": "उत्तर प्रदेश के पात्र दिव्यांग नागरिकों के लिए आर्थिक सहायता योजना।",
+        "eligibility": "Applicants must meet official disability certification, residence, income and other applicable conditions.",
+        "eligibility_hindi": "आवेदक को निर्धारित दिव्यांगता प्रमाण, निवास, आय और अन्य लागू शर्तें पूरी करनी होंगी।",
+        "benefits": "Regular pension assistance according to applicable state government rules.",
+        "benefits_hindi": "राज्य सरकार के लागू नियमों के अनुसार नियमित पेंशन सहायता।",
+        "documents": [
+            "Disability Certificate",
+            "Income Proof",
+            "Other documents required by the pension portal"
+        ],
+        "documents_hindi": [
+            "दिव्यांगता प्रमाण पत्र",
+            "आय प्रमाण",
+            "पेंशन पोर्टल द्वारा निर्धारित अन्य दस्तावेज"
+        ],
+        "keywords": [
+            "divyang pension",
+            "disability pension",
+            "viklang pension",
+            "divyangjan",
+            "दिव्यांग पेंशन",
+            "विकलांग पेंशन"
+        ],
+        "official_website": "https://sspy-up.gov.in/",
+        "source_url": "https://saharanpur.nic.in/scheme/divyang-pension-scheme/"
+    },
+    {
+        "id": 12,
+        "name": "PM SVANidhi Yojana",
+        "name_hindi": "पीएम स्वनिधि योजना",
+        "category": "employment",
+        "description": "Working capital loans for eligible street vendors.",
+        "description_hindi": "पात्र रेहड़ी पटरी विक्रेताओं के लिए ऋण सहायता।",
+        "benefits": [
+            "First working capital loan up to Rs. 15,000.",
+            "Second loan up to Rs. 25,000 after eligible repayment.",
+            "Third loan up to Rs. 50,000 after eligible repayment.",
+            "Interest subsidy of 7 percent for timely repayment.",
+            "Eligible digital transaction incentives."
+        ],
+        "benefits_hindi": [
+            "पहला कार्यशील पूंजी ऋण 15,000 रुपये तक।",
+            "पात्र पुनर्भुगतान के बाद दूसरा ऋण 25,000 रुपये तक।",
+            "पात्र पुनर्भुगतान के बाद तीसरा ऋण 50,000 रुपये तक।",
+            "समय पर ऋण चुकाने पर 7 प्रतिशत ब्याज सब्सिडी।",
+            "पात्र डिजिटल लेनदेन पर प्रोत्साहन।"
+        ],
+        "eligibility": "Eligible street vendors with recognized vending status, such as a Certificate of Vending or Letter of Recommendation, subject to current scheme rules.",
+        "eligibility_hindi": "वर्तमान योजना नियमों के अनुसार प्रमाणित रेहड़ी-पटरी विक्रेता, जिनके पास विक्रय प्रमाण पत्र या अनुशंसा पत्र जैसी मान्य पहचान हो।",
+        "documents": [
+            "Certificate of Vending or Letter of Recommendation, as applicable"
+        ],
+        "documents_hindi": [
+            "लागू विक्रय प्रमाण पत्र या अनुशंसा पत्र"
+        ],
+        "keywords": [
+            "svanidhi",
+            "street vendor",
+            "rehri",
+            "thela",
+            "स्वनिधि",
+            "रेहड़ी",
+            "ठेला"
+        ],
+        "official_website": "https://pmsvanidhi.mohua.gov.in/",
+        "source_url": "https://ncs.gov.in/pmStreetVendorScheme",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Contact the urban local body to verify vending status.",
+            "Visit the PM SVANidhi portal.",
+            "Submit the loan application.",
+            "Complete lender verification.",
+            "Repay the loan according to its terms to qualify for subsequent stages."
+        ],
+        "application_steps_hindi": [
+            "विक्रेता स्थिति सत्यापन के लिए नगर निकाय से संपर्क करें।",
+            "पीएम स्वनिधि पोर्टल खोलें।",
+            "ऋण आवेदन जमा करें।",
+            "ऋणदाता का सत्यापन पूरा करें।",
+            "अगले चरण के लिए निर्धारित शर्तों के अनुसार ऋण चुकाएं।"
+        ],
+        "deadline": "The restructured lending programme is scheduled until March 31, 2030, subject to further government revisions.",
+        "deadline_hindi": "संशोधित ऋण कार्यक्रम 31 मार्च 2030 तक निर्धारित है। सरकारी संशोधन संभव हैं।",
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "documents": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "documents_hindi": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "deadline": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            },
+            "deadline_hindi": {
+                "url": "https://ncs.gov.in/pmStreetVendorScheme",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 13,
+        "name": "Pradhan Mantri MUDRA Yojana",
+        "name_hindi": "प्रधानमंत्री मुद्रा योजना",
+        "category": "employment",
+        "description": "Loan assistance for eligible micro businesses.",
+        "description_hindi": "पात्र छोटे व्यवसायों के लिए ऋण सहायता।",
+        "benefits": [
+            "Shishu: loan up to Rs. 50,000.",
+            "Kishore: above Rs. 50,000 and up to Rs. 5 lakh.",
+            "Tarun: above Rs. 5 lakh and up to Rs. 10 lakh.",
+            "Tarun Plus: above Rs. 10 lakh and up to Rs. 20 lakh.",
+            "Tarun Plus requires successful repayment of an earlier Tarun loan."
+        ],
+        "benefits_hindi": [
+            "शिशु: 50,000 रुपये तक ऋण।",
+            "किशोर: 50,000 से अधिक और 5 लाख रुपये तक।",
+            "तरुण: 5 लाख से अधिक और 10 लाख रुपये तक।",
+            "तरुण प्लस: 10 लाख से अधिक और 20 लाख रुपये तक।",
+            "तरुण प्लस के लिए पूर्व तरुण ऋण का सफल पुनर्भुगतान आवश्यक है।"
+        ],
+        "eligibility": "Eligible micro-enterprises and entrepreneurs seeking business credit. Loan approval depends on business activity, lender assessment and scheme conditions.",
+        "eligibility_hindi": "व्यवसाय ऋण चाहने वाले पात्र सूक्ष्म उद्यम और उद्यमी। ऋण स्वीकृति व्यवसाय, ऋणदाता की जांच और योजना नियमों पर निर्भर है।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "mudra",
+            "pmmy",
+            "business loan",
+            "shop loan",
+            "मुद्रा",
+            "व्यवसाय ऋण"
+        ],
+        "official_website": "https://www.mudra.org.in/",
+        "source_url": "https://www.financialservices.gov.in/node/3467",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Identify your business financing requirement.",
+            "Select the appropriate MUDRA loan category.",
+            "Contact a participating bank or financial institution.",
+            "Prepare the business information and lender-required documents.",
+            "Submit the loan application for assessment."
+        ],
+        "application_steps_hindi": [
+            "व्यवसाय के लिए आवश्यक ऋण राशि निर्धारित करें।",
+            "उपयुक्त मुद्रा ऋण श्रेणी चुनें।",
+            "संबंधित बैंक या वित्तीय संस्था से संपर्क करें।",
+            "व्यवसाय विवरण और ऋणदाता के आवश्यक दस्तावेज तैयार करें।",
+            "ऋण जांच के लिए आवेदन जमा करें।"
+        ],
+        "offline_application": "Contact a participating bank or lending institution. This is a repayable loan, not a free cash grant.",
+        "offline_application_hindi": "संबंधित बैंक या ऋणदाता से संपर्क करें। यह चुकाने वाला ऋण है, मुफ्त नकद अनुदान नहीं।",
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.financialservices.gov.in/node/3467",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.financialservices.gov.in/node/3467",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.financialservices.gov.in/node/3467",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.financialservices.gov.in/node/3467",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.financialservices.gov.in/node/3467",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.financialservices.gov.in/node/3467",
+                "review_date": "2026-12-15"
+            },
+            "offline_application": {
+                "url": "https://www.financialservices.gov.in/node/3467",
+                "review_date": "2026-12-15"
+            },
+            "offline_application_hindi": {
+                "url": "https://www.financialservices.gov.in/node/3467",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 14,
+        "name": "Prime Minister Employment Generation Programme",
+        "name_hindi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम",
+        "category": "employment",
+        "description": "Credit-linked subsidy for eligible new enterprises.",
+        "description_hindi": "पात्र नए उद्यमों के लिए ऋण आधारित सब्सिडी।",
+        "benefits": "Credit-linked support for eligible new enterprises. Published project limits are Rs. 50 lakh for manufacturing and Rs. 20 lakh for service activities. Margin money subsidy generally ranges from 15 to 35 percent depending on category and location.",
+        "benefits_hindi": "पात्र नए उद्यमों के लिए ऋण आधारित सहायता। विनिर्माण परियोजना की प्रकाशित सीमा 50 लाख और सेवा परियोजना की 20 लाख रुपये है। श्रेणी और स्थान के अनुसार मार्जिन मनी सब्सिडी सामान्यतः 15 से 35 प्रतिशत होती है।",
+        "eligibility": "Applicants establishing eligible new enterprises under applicable PMEGP guidelines. Education, project type, previous subsidy and bank appraisal conditions must be checked.",
+        "eligibility_hindi": "लागू पीएमईजीपी दिशानिर्देशों के अनुसार पात्र नया उद्यम स्थापित करने वाले आवेदक। शिक्षा, परियोजना, पूर्व सब्सिडी और बैंक जांच की शर्तें सत्यापित करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "pmegp",
+            "self employment",
+            "business subsidy",
+            "स्वरोजगार",
+            "रोजगार सृजन"
+        ],
+        "official_website": "https://www.kviconline.gov.in/pmegpeportal/",
+        "source_url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Prepare a business project report.",
+            "Open the official PMEGP application portal.",
+            "Submit the applicable online application.",
+            "Complete agency and bank appraisal.",
+            "Complete applicable training and loan formalities."
+        ],
+        "application_steps_hindi": [
+            "व्यवसाय परियोजना रिपोर्ट तैयार करें।",
+            "आधिकारिक पीएमईजीपी आवेदन पोर्टल खोलें।",
+            "लागू ऑनलाइन आवेदन जमा करें।",
+            "एजेंसी और बैंक की जांच पूरी करें।",
+            "लागू प्रशिक्षण और ऋण औपचारिकताएं पूरी करें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.common-pmegp.msme.gov.in/Home/FAQ",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 15,
+        "name": "PM Shram Yogi Maandhan Yojana",
+        "name_hindi": "प्रधानमंत्री श्रम योगी मानधन योजना",
+        "category": "pension",
+        "description": "Contribution-based retirement pension for eligible unorganised workers.",
+        "description_hindi": "पात्र असंगठित श्रमिकों के लिए अंशदान आधारित पेंशन।",
+        "benefits": "Contributory pension of Rs. 3,000 per month after attaining 60 years of age, subject to regular contributions and scheme conditions. The government makes the applicable matching contribution.",
+        "benefits_hindi": "नियमित अंशदान और योजना की शर्तों के अनुसार 60 वर्ष की आयु के बाद 3,000 रुपये मासिक पेंशन। सरकार लागू समान अंशदान देती है।",
+        "eligibility": "Unorganised workers aged 18 to 40 with monthly income up to Rs. 15,000. Applicable EPFO, ESIC, NPS and income-tax exclusions must be satisfied.",
+        "eligibility_hindi": "18 से 40 वर्ष के असंगठित क्षेत्र के श्रमिक जिनकी मासिक आय 15,000 रुपये तक हो। ईपीएफओ, ईएसआईसी, एनपीएस और आयकर संबंधी अपात्रता नियम लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "shram yogi",
+            "maandhan",
+            "pmsym",
+            "worker pension",
+            "मानधन",
+            "मजदूर पेंशन"
+        ],
+        "official_website": "https://maandhan.in/",
+        "source_url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Check age and occupation eligibility.",
+            "Visit a CSC for enrollment.",
+            "Complete identity and bank account verification.",
+            "Select the applicable age-based contribution.",
+            "Maintain regular pension contributions."
+        ],
+        "application_steps_hindi": [
+            "आयु और व्यवसाय पात्रता जांचें।",
+            "पंजीकरण के लिए जन सेवा केंद्र जाएं।",
+            "पहचान और बैंक खाता सत्यापन पूरा करें।",
+            "आयु के अनुसार लागू अंशदान निर्धारित करें।",
+            "नियमित पेंशन अंशदान जारी रखें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.labour.gov.in/offerings/schemes-and-services/details/pm-sym-QTOzATMtQWa",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 16,
+        "name": "e-Shram Registration",
+        "name_hindi": "ई-श्रम पंजीकरण",
+        "category": "employment",
+        "description": "Worker registration and information about linked welfare services. Cash benefits are not guaranteed.",
+        "description_hindi": "श्रमिक पंजीकरण और कल्याण सेवाओं की जानकारी। नकद लाभ की गारंटी नहीं है।",
+        "benefits": "Free registration in the national database of unorganised workers and allocation of a permanent Universal Account Number. Registration facilitates access to applicable welfare services but does not guarantee a cash payment.",
+        "benefits_hindi": "असंगठित श्रमिकों के राष्ट्रीय डेटाबेस में मुफ्त पंजीकरण और स्थायी यूनिवर्सल अकाउंट नंबर। पंजीकरण लागू कल्याणकारी सेवाओं तक पहुंच में सहायता करता है, लेकिन नकद भुगतान की गारंटी नहीं देता।",
+        "eligibility": "Unorganised workers aged 16 to 59, subject to other prescribed conditions. Income-tax payers are excluded.",
+        "eligibility_hindi": "16 से 59 वर्ष के असंगठित श्रमिक, अन्य निर्धारित शर्तों के अधीन। आयकरदाता अपात्र हैं।",
+        "documents": [
+            "Aadhaar Card",
+            "Aadhaar-linked mobile number for self-registration"
+        ],
+        "documents_hindi": [
+            "आधार कार्ड",
+            "स्वयं पंजीकरण के लिए आधार से जुड़ा मोबाइल नंबर"
+        ],
+        "keywords": [
+            "eshram",
+            "e shram",
+            "labour card",
+            "worker card",
+            "ई श्रम",
+            "श्रम कार्ड"
+        ],
+        "official_website": "https://eshram.gov.in/",
+        "source_url": "https://eshram.gov.in/faqs",
+        "record_type": "service",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Visit eshram.gov.in.",
+            "Select registration.",
+            "Complete official identity verification.",
+            "Enter occupation and other required information.",
+            "Download the e-Shram card after registration."
+        ],
+        "application_steps_hindi": [
+            "eshram.gov.in खोलें।",
+            "पंजीकरण विकल्प चुनें।",
+            "आधिकारिक पहचान सत्यापन पूरा करें।",
+            "व्यवसाय और अन्य आवश्यक जानकारी भरें।",
+            "पंजीकरण के बाद ई-श्रम कार्ड डाउनलोड करें।"
+        ],
+        "offline_application": "Visit a CSC or State Seva Kendra, including for biometric assistance when an Aadhaar-linked mobile is unavailable.",
+        "offline_application_hindi": "जन सेवा केंद्र या राज्य सेवा केंद्र जाएं। आधार से जुड़ा मोबाइल उपलब्ध न होने पर बायोमेट्रिक सहायता ली जा सकती है।",
+        "helpline": "14434 / 18008896811",
+        "helpline_hindi": "14434 / 18008896811",
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "documents": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "documents_hindi": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "offline_application": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "offline_application_hindi": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "helpline": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            },
+            "helpline_hindi": {
+                "url": "https://eshram.gov.in/faqs",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 17,
+        "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+        "name_hindi": "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+        "category": "insurance",
+        "description": "Renewable life insurance protection.",
+        "description_hindi": "नवीकरण योग्य जीवन बीमा सुरक्षा।",
+        "benefits": "Life insurance cover of Rs. 2 lakh for covered death. Published annual premium is Rs. 436, subject to revision.",
+        "benefits_hindi": "बीमा नियमों के अनुसार मृत्यु पर 2 लाख रुपये का जीवन बीमा। प्रकाशित वार्षिक प्रीमियम 436 रुपये है, जिसमें बदलाव संभव है।",
+        "eligibility": "Eligible bank or post office account holders aged 18 to 50 at enrollment.",
+        "eligibility_hindi": "पंजीकरण के समय 18 से 50 वर्ष की आयु के पात्र बैंक या डाकघर खाताधारक।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "pmjjby",
+            "jeevan jyoti",
+            "life insurance",
+            "जीवन ज्योति",
+            "जीवन बीमा"
+        ],
+        "official_website": "https://jansuraksha.gov.in/",
+        "source_url": "https://www.financialservices.gov.in/pmjjby",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Contact a participating bank or post office.",
+            "Submit the insurance enrollment form.",
+            "Provide consent for premium auto-debit."
+        ],
+        "application_steps_hindi": [
+            "संबंधित बैंक या डाकघर से संपर्क करें।",
+            "बीमा पंजीकरण फॉर्म जमा करें।",
+            "प्रीमियम की स्वतः कटौती की सहमति दें।"
+        ],
+        "data_status": "partially_enriched",
+        "source_reviewed_on": "2026-12-15",
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification."
+    },
+    {
+        "id": 18,
+        "name": "Pradhan Mantri Suraksha Bima Yojana",
+        "name_hindi": "प्रधानमंत्री सुरक्षा बीमा योजना",
+        "category": "insurance",
+        "description": "Insurance against covered accidental death or disability.",
+        "description_hindi": "बीमा नियमों के अनुसार दुर्घटना से मृत्यु या दिव्यांगता पर सुरक्षा।",
+        "benefits": "Accident insurance for covered accidental death or disability. Published annual premium is Rs. 20, subject to revision.",
+        "benefits_hindi": "बीमा नियमों के अनुसार दुर्घटना से मृत्यु या दिव्यांगता पर बीमा सुरक्षा। प्रकाशित वार्षिक प्रीमियम 20 रुपये है, जिसमें बदलाव संभव है।",
+        "eligibility": "Eligible bank or post office account holders aged 18 to 70 who consent to premium deductions.",
+        "eligibility_hindi": "18 से 70 वर्ष के पात्र बैंक या डाकघर खाताधारक जो प्रीमियम कटौती की सहमति देते हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "pmsby",
+            "suraksha bima",
+            "accident insurance",
+            "सुरक्षा बीमा",
+            "दुर्घटना बीमा"
+        ],
+        "official_website": "https://jansuraksha.gov.in/",
+        "source_url": "https://www.financialservices.gov.in/pmsby",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Contact a participating bank or post office.",
+            "Complete PMSBY enrollment.",
+            "Authorize premium auto-debit."
+        ],
+        "application_steps_hindi": [
+            "संबंधित बैंक या डाकघर से संपर्क करें।",
+            "सुरक्षा बीमा योजना का पंजीकरण पूरा करें।",
+            "प्रीमियम की स्वतः कटौती अधिकृत करें।"
+        ],
+        "data_status": "partially_enriched",
+        "source_reviewed_on": "2026-12-15",
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification."
+    },
+    {
+        "id": 19,
+        "name": "Pradhan Mantri Jan Dhan Yojana",
+        "name_hindi": "प्रधानमंत्री जन धन योजना",
+        "category": "banking",
+        "description": "Basic savings accounts and applicable banking services.",
+        "description_hindi": "बुनियादी बचत खाते और लागू बैंकिंग सेवाएं।",
+        "benefits": [
+            "Basic savings account with no minimum balance requirement.",
+            "Access to banking and remittance facilities.",
+            "Overdraft up to Rs. 10,000 for eligible account holders.",
+            "Access to applicable direct benefit transfers."
+        ],
+        "benefits_hindi": [
+            "बिना न्यूनतम बैलेंस की आवश्यकता वाला बचत खाता।",
+            "बैंकिंग और धन हस्तांतरण की सुविधा।",
+            "पात्र खाताधारकों को 10,000 रुपये तक ओवरड्राफ्ट।",
+            "लागू प्रत्यक्ष लाभ हस्तांतरण की सुविधा।"
+        ],
+        "eligibility": "Eligible unbanked persons seeking a basic bank account. Bank KYC requirements apply. Overdraft eligibility is assessed separately.",
+        "eligibility_hindi": "बैंक खाता न रखने वाले पात्र व्यक्ति। बैंक के केवाईसी नियम लागू हैं। ओवरड्राफ्ट पात्रता की अलग जांच होती है।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "jan dhan",
+            "pmjdy",
+            "bank account",
+            "zero balance",
+            "जन धन",
+            "बैंक खाता"
+        ],
+        "official_website": "https://pmjdy.gov.in/",
+        "source_url": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Visit a participating bank or banking correspondent.",
+            "Request a PM Jan Dhan account.",
+            "Complete bank-approved KYC.",
+            "Complete account opening formalities."
+        ],
+        "application_steps_hindi": [
+            "संबंधित बैंक या बैंक मित्र के पास जाएं।",
+            "प्रधानमंत्री जनधन खाता खोलने का अनुरोध करें।",
+            "बैंक द्वारा मान्य केवाईसी पूरी करें।",
+            "खाता खोलने की औपचारिकताएं पूरी करें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.pmjdy.gov.in/scheme-detail.aspx",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 20,
+        "name": "Sukanya Samriddhi Yojana",
+        "name_hindi": "सुकन्या समृद्धि योजना",
+        "category": "women",
+        "description": "Long-term savings scheme for girl children.",
+        "description_hindi": "बालिकाओं के लिए लंबी अवधि की बचत योजना।",
+        "benefits": "Government small savings account for a girl child. Annual deposits range from Rs. 250 to Rs. 1.5 lakh. The account normally matures after 21 years from opening. Interest rates are notified periodically.",
+        "benefits_hindi": "बालिका के लिए सरकारी छोटी बचत योजना। वार्षिक जमा राशि 250 रुपये से 1.5 लाख रुपये तक है। खाता सामान्यतः खोलने के 21 वर्ष बाद परिपक्व होता है। ब्याज दर समय-समय पर घोषित होती है।",
+        "eligibility": "A parent or legal guardian can open the account for an eligible girl child below 10 years of age, subject to family and account rules.",
+        "eligibility_hindi": "माता-पिता या कानूनी अभिभावक 10 वर्ष से कम आयु की पात्र बालिका के लिए खाता खोल सकते हैं। परिवार और खाते के अन्य नियम लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "sukanya",
+            "ssy",
+            "girl savings",
+            "beti saving",
+            "सुकन्या",
+            "बेटी बचत"
+        ],
+        "official_website": "https://www.indiapost.gov.in/",
+        "source_url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Visit an authorised bank or post office.",
+            "Request the Sukanya Samriddhi account form.",
+            "Complete the required child and guardian verification.",
+            "Make the initial deposit.",
+            "Continue deposits according to scheme rules."
+        ],
+        "application_steps_hindi": [
+            "अधिकृत बैंक या डाकघर जाएं।",
+            "सुकन्या समृद्धि खाता फॉर्म प्राप्त करें।",
+            "बालिका और अभिभावक का आवश्यक सत्यापन पूरा करें।",
+            "प्रारंभिक जमा राशि जमा करें।",
+            "योजना के नियमों के अनुसार आगे की जमा राशि जमा करें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 21,
+        "name": "Pradhan Mantri Matru Vandana Yojana",
+        "name_hindi": "प्रधानमंत्री मातृ वंदना योजना",
+        "category": "women",
+        "description": "Financial maternity assistance under applicable scheme stages.",
+        "description_hindi": "योजना के लागू चरणों के अनुसार मातृत्व आर्थिक सहायता।",
+        "benefits": [
+            "Rs. 5,000 for the eligible first living child in two installments.",
+            "First installment of Rs. 3,000 after prescribed pregnancy-related conditions.",
+            "Second installment of Rs. 2,000 after birth and required immunisation.",
+            "Rs. 6,000 for an eligible second child when the child is a girl, subject to conditions."
+        ],
+        "benefits_hindi": [
+            "पात्र प्रथम जीवित बच्चे के लिए दो किस्तों में 5,000 रुपये।",
+            "गर्भावस्था संबंधी निर्धारित शर्तों के बाद 3,000 रुपये की पहली किस्त।",
+            "जन्म और आवश्यक टीकाकरण के बाद 2,000 रुपये की दूसरी किस्त।",
+            "दूसरी संतान बालिका होने पर शर्तों के अनुसार 6,000 रुपये।"
+        ],
+        "eligibility": "Pregnant and lactating women meeting the notified beneficiary-category and maternity benefit conditions. Pregnancy, childbirth and immunisation requirements apply.",
+        "eligibility_hindi": "अधिसूचित लाभार्थी श्रेणी और मातृत्व सहायता की शर्तें पूरी करने वाली गर्भवती और स्तनपान कराने वाली महिलाएं। गर्भावस्था, प्रसव और टीकाकरण की शर्तें लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "pmmvy",
+            "matru vandana",
+            "pregnancy",
+            "maternity",
+            "मातृ वंदना",
+            "गर्भवती"
+        ],
+        "official_website": "https://wcd.gov.in/",
+        "source_url": "https://spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna/faqs",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Contact the local Anganwadi worker or ASHA.",
+            "Check PMMVY beneficiary eligibility.",
+            "Complete pregnancy registration.",
+            "Submit applicable eligibility and health records.",
+            "Complete birth and immunisation requirements for later payments."
+        ],
+        "application_steps_hindi": [
+            "स्थानीय आंगनवाड़ी कार्यकर्ता या आशा से संपर्क करें।",
+            "पीएम मातृ वंदना की पात्रता जांचें।",
+            "गर्भावस्था का पंजीकरण पूरा करें।",
+            "लागू पात्रता और स्वास्थ्य रिकॉर्ड जमा करें।",
+            "आगे के भुगतान के लिए जन्म और टीकाकरण की शर्तें पूरी करें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna/faqs",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna/faqs",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna/faqs",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna/faqs",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna/faqs",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna/faqs",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 22,
+        "name": "Janani Suraksha Yojana",
+        "name_hindi": "जननी सुरक्षा योजना",
+        "category": "health",
+        "description": "Maternal healthcare and institutional delivery assistance.",
+        "description_hindi": "मातृ स्वास्थ्य और संस्थागत प्रसव सहायता।",
+        "benefits": "Under the published NHM rates applicable to Uttar Pradesh, eligible mothers receive Rs. 1,400 for rural institutional delivery or Rs. 1,000 for urban institutional delivery. ASHA incentives are separate.",
+        "benefits_hindi": "उत्तर प्रदेश में प्रकाशित राष्ट्रीय स्वास्थ्य मिशन की दरों के अनुसार पात्र माताओं को ग्रामीण संस्थागत प्रसव पर 1,400 रुपये और शहरी संस्थागत प्रसव पर 1,000 रुपये मिलते हैं। आशा प्रोत्साहन राशि अलग है।",
+        "eligibility": "Pregnant women delivering at eligible government health facilities in Uttar Pradesh. Accredited private facility deliveries have additional eligibility conditions.",
+        "eligibility_hindi": "उत्तर प्रदेश में पात्र सरकारी स्वास्थ्य संस्थानों में प्रसव कराने वाली गर्भवती महिलाएं। मान्यता प्राप्त निजी संस्थान में प्रसव के लिए अतिरिक्त पात्रता नियम लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "janani suraksha",
+            "jsy",
+            "hospital delivery",
+            "जननी सुरक्षा",
+            "प्रसव"
+        ],
+        "official_website": "https://nhm.gov.in/",
+        "source_url": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Contact the local ASHA or ANM.",
+            "Complete pregnancy registration.",
+            "Identify an eligible health facility.",
+            "Complete institutional delivery.",
+            "Ask the health facility about benefit processing."
+        ],
+        "application_steps_hindi": [
+            "स्थानीय आशा या एएनएम से संपर्क करें।",
+            "गर्भावस्था पंजीकरण पूरा करें।",
+            "पात्र स्वास्थ्य संस्थान चुनें।",
+            "संस्थागत प्रसव कराएं।",
+            "लाभ भुगतान प्रक्रिया की जानकारी स्वास्थ्य संस्थान से लें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://nhm.gov.in/nhm_live/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 23,
+        "name": "UP National Family Benefit Scheme",
+        "name_hindi": "राष्ट्रीय पारिवारिक लाभ योजना",
+        "category": "social_welfare",
+        "description": "Financial assistance to eligible families after the death of a breadwinner.",
+        "description_hindi": "कमाऊ सदस्य की मृत्यु के बाद पात्र परिवारों को आर्थिक सहायता।",
+        "benefits": "One-time financial assistance for eligible low-income families following the death of their primary earning member. The published UP assistance is Rs. 30,000, subject to current departmental rules.",
+        "benefits_hindi": "परिवार के मुख्य कमाऊ सदस्य की मृत्यु के बाद पात्र निम्न आय वाले परिवार को एकमुश्त आर्थिक सहायता। उत्तर प्रदेश में प्रकाशित सहायता राशि 30,000 रुपये है, वर्तमान विभागीय नियमों के अधीन।",
+        "eligibility": "Eligible economically disadvantaged families whose primary earning member died between the ages of 18 and 59. Applicable household income and other conditions require verification.",
+        "eligibility_hindi": "आर्थिक रूप से कमजोर पात्र परिवार जिनके 18 से 59 वर्ष आयु वाले मुख्य कमाऊ सदस्य की मृत्यु हो गई हो। पारिवारिक आय और अन्य शर्तों की जांच आवश्यक है।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "nfbs",
+            "parivarik labh",
+            "family benefit",
+            "पारिवारिक लाभ",
+            "मृत्यु सहायता"
+        ],
+        "official_website": "https://samajkalyan.up.gov.in/",
+        "source_url": "https://saharanpur.nic.in/scheme/national-family-benefit-scheme/",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Contact the district Social Welfare Department.",
+            "Check current family benefit eligibility.",
+            "Prepare evidence of death, family relationship and income as required.",
+            "Submit the prescribed application.",
+            "Complete departmental verification."
+        ],
+        "application_steps_hindi": [
+            "जिला समाज कल्याण विभाग से संपर्क करें।",
+            "वर्तमान पारिवारिक लाभ पात्रता जांचें।",
+            "आवश्यक मृत्यु, पारिवारिक संबंध और आय संबंधी प्रमाण तैयार करें।",
+            "निर्धारित आवेदन जमा करें।",
+            "विभागीय सत्यापन पूरा करें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://saharanpur.nic.in/scheme/national-family-benefit-scheme/",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://saharanpur.nic.in/scheme/national-family-benefit-scheme/",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://saharanpur.nic.in/scheme/national-family-benefit-scheme/",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://saharanpur.nic.in/scheme/national-family-benefit-scheme/",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://saharanpur.nic.in/scheme/national-family-benefit-scheme/",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://saharanpur.nic.in/scheme/national-family-benefit-scheme/",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 24,
+        "name": "One Nation One Ration Card",
+        "name_hindi": "एक देश एक राशन कार्ड",
+        "category": "food",
+        "description": "Nationwide portability of eligible ration benefits.",
+        "description_hindi": "पात्र राशन लाभों की देशभर में पोर्टेबिलिटी।",
+        "benefits": "Allows eligible NFSA ration card beneficiaries to access their entitled foodgrains at participating fair price shops across India without applying for a new ration card solely because of migration.",
+        "benefits_hindi": "पात्र राष्ट्रीय खाद्य सुरक्षा अधिनियम राशन कार्ड लाभार्थी देशभर की संबंधित उचित मूल्य दुकानों से अपना निर्धारित खाद्यान्न प्राप्त कर सकते हैं। केवल स्थान बदलने के कारण नया राशन कार्ड बनवाना आवश्यक नहीं है।",
+        "eligibility": "Existing eligible NFSA ration card beneficiaries using the applicable portability authentication process.",
+        "eligibility_hindi": "मौजूदा पात्र एनएफएसए राशन कार्ड लाभार्थी जो लागू पोर्टेबिलिटी सत्यापन प्रक्रिया पूरी करते हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "onorc",
+            "ration card",
+            "ration",
+            "food grains",
+            "राशन कार्ड",
+            "अनाज"
+        ],
+        "official_website": "https://nfsa.gov.in/",
+        "source_url": "https://dfpd.gov.in/faqs/en",
+        "record_type": "service",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Locate a participating ePoS-enabled fair price shop.",
+            "Provide the required ration card or identity reference directly to the dealer.",
+            "Complete the applicable authentication.",
+            "Collect the eligible foodgrain entitlement."
+        ],
+        "application_steps_hindi": [
+            "ई-पॉस सुविधा वाली संबंधित उचित मूल्य दुकान खोजें।",
+            "आवश्यक राशन कार्ड या पहचान विवरण सीधे दुकानदार को दें।",
+            "लागू सत्यापन पूरा करें।",
+            "पात्र खाद्यान्न प्राप्त करें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://dfpd.gov.in/faqs/en",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://dfpd.gov.in/faqs/en",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://dfpd.gov.in/faqs/en",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://dfpd.gov.in/faqs/en",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://dfpd.gov.in/faqs/en",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://dfpd.gov.in/faqs/en",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 25,
+        "name": "UP ODOP Training and Toolkit Scheme",
+        "name_hindi": "एक जिला एक उत्पाद प्रशिक्षण एवं टूलकिट योजना",
+        "category": "employment",
+        "description": "Skill development, technical training, entrepreneurship guidance and applicable toolkit assistance for district-specific ODOP artisans.",
+        "description_hindi": "जिले के ओडीओपी उत्पाद से जुड़े कारीगरों को कौशल प्रशिक्षण, उद्यमिता मार्गदर्शन और लागू टूलकिट सहायता।",
+        "benefits": "Skill development, technical training, entrepreneurship guidance and applicable toolkit assistance for district-specific ODOP artisans.",
+        "benefits_hindi": "जिले के ओडीओपी उत्पाद से जुड़े कारीगरों को कौशल प्रशिक्षण, उद्यमिता मार्गदर्शन और लागू टूलकिट सहायता।",
+        "eligibility": "Eligible artisans associated with the district ODOP product. Age, residence and previous benefit conditions require verification.",
+        "eligibility_hindi": "जिले के ओडीओपी उत्पाद से जुड़े पात्र कारीगर। आयु, निवास और पूर्व लाभ की शर्तें जांचें।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "odop",
+            "toolkit",
+            "one district one product",
+            "ओडीओपी",
+            "एक जिला एक उत्पाद"
+        ],
+        "official_website": "https://odopup.in/",
+        "source_url": "https://msme1connect.up.gov.in/",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Identify district ODOP product",
+            "Visit UP MSME portal",
+            "Register",
+            "Check documents",
+            "Submit application",
+            "Attend training after selection"
+        ],
+        "application_steps_hindi": [
+            "जिले का ओडीओपी उत्पाद पहचानें",
+            "एमएसएमई पोर्टल खोलें",
+            "पंजीकरण करें",
+            "दस्तावेज जांचें",
+            "आवेदन जमा करें",
+            "चयन के बाद प्रशिक्षण लें"
+        ],
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "offline_application": "Contact the District Industries Centre.",
+        "offline_application_hindi": "जिला उद्योग केंद्र से संपर्क करें।"
+    },
+    {
+        "id": 26,
+        "name": "National Apprenticeship Promotion Scheme",
+        "name_hindi": "राष्ट्रीय प्रशिक्षुता प्रोत्साहन योजना",
+        "category": "employment",
+        "description": "Practical industry training, workplace experience and applicable apprenticeship stipend. Government stipend support under NAPS 2.0 is up to 25 percent of eligible stipend, capped at Rs. 1500 per month. Permanent employment is not guaranteed.",
+        "description_hindi": "उद्योग में व्यावहारिक प्रशिक्षण, कार्य अनुभव और लागू स्टाइपेंड। नैप्स 2.0 में सरकारी स्टाइपेंड योगदान पात्र राशि का 25 प्रतिशत तक, अधिकतम 1500 रुपये मासिक है। स्थायी नौकरी की गारंटी नहीं है।",
+        "benefits": "Practical industry training, workplace experience and applicable apprenticeship stipend. Government stipend support under NAPS 2.0 is up to 25 percent of eligible stipend, capped at Rs. 1500 per month. Permanent employment is not guaranteed.",
+        "benefits_hindi": "उद्योग में व्यावहारिक प्रशिक्षण, कार्य अनुभव और लागू स्टाइपेंड। नैप्स 2.0 में सरकारी स्टाइपेंड योगदान पात्र राशि का 25 प्रतिशत तक, अधिकतम 1500 रुपये मासिक है। स्थायी नौकरी की गारंटी नहीं है।",
+        "eligibility": "Age, education, technical qualification and trade-specific requirements apply.",
+        "eligibility_hindi": "आयु, शिक्षा, तकनीकी योग्यता और संबंधित ट्रेड की शर्तें लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "naps",
+            "apprenticeship",
+            "industrial training",
+            "प्रशिक्षुता",
+            "अप्रेंटिसशिप"
+        ],
+        "official_website": "https://www.apprenticeshipindia.gov.in/",
+        "source_url": "https://www.apprenticeshipindia.gov.in/",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Open Apprenticeship India",
+            "Register as candidate",
+            "Complete profile",
+            "Search vacancies",
+            "Apply",
+            "Complete apprenticeship contract"
+        ],
+        "application_steps_hindi": [
+            "अप्रेंटिसशिप इंडिया खोलें",
+            "अभ्यर्थी पंजीकरण करें",
+            "प्रोफाइल भरें",
+            "अवसर खोजें",
+            "आवेदन करें",
+            "प्रशिक्षण अनुबंध पूरा करें"
+        ],
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "offline_application": "Contact a government ITI or apprenticeship advisory office.",
+        "offline_application_hindi": "सरकारी आईटीआई या अप्रेंटिसशिप सलाह कार्यालय से संपर्क करें।"
+    },
+    {
+        "id": 27,
+        "name": "PM Vidyalaxmi Scheme",
+        "name_hindi": "पीएम विद्यालक्ष्मी योजना",
+        "category": "student",
+        "description": "Higher education loans and applicable interest support.",
+        "description_hindi": "उच्च शिक्षा ऋण और लागू ब्याज सहायता।",
+        "benefits": "Education loan support for eligible students in qualifying higher education institutions. Eligible students with annual family income up to Rs. 8 lakh can receive 3 percent interest subvention on loans up to Rs. 10 lakh during the applicable moratorium period, subject to scheme rules.",
+        "benefits_hindi": "पात्र उच्च शिक्षण संस्थानों के विद्यार्थियों के लिए शिक्षा ऋण सहायता। 8 लाख रुपये तक वार्षिक पारिवारिक आय वाले पात्र विद्यार्थियों को 10 लाख रुपये तक के ऋण पर लागू मोरेटोरियम अवधि में 3 प्रतिशत ब्याज सहायता मिल सकती है।",
+        "eligibility": "Students admitted to qualifying higher education institutions under PM Vidyalaxmi conditions. Income and other scholarship or subsidy restrictions apply to interest subvention.",
+        "eligibility_hindi": "पीएम विद्यालक्ष्मी के नियमों के अनुसार पात्र उच्च शिक्षण संस्थानों में प्रवेश प्राप्त विद्यार्थी। ब्याज सहायता के लिए आय और अन्य छात्रवृत्ति या सब्सिडी संबंधी प्रतिबंध लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "vidyalaxmi",
+            "vidyalakshmi",
+            "education loan",
+            "student loan",
+            "college fees",
+            "विद्यालक्ष्मी",
+            "शिक्षा ऋण"
+        ],
+        "official_website": "https://pmvidyalaxmi.co.in/",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&lang=2&reg=48",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Visit pmvidyalaxmi.co.in.",
+            "Check whether your institution qualifies.",
+            "Register on the education loan portal.",
+            "Complete course and admission information.",
+            "Submit the bank-required documents.",
+            "Track the loan and applicable interest subsidy request."
+        ],
+        "application_steps_hindi": [
+            "pmvidyalaxmi.co.in खोलें।",
+            "अपने संस्थान की पात्रता जांचें।",
+            "शिक्षा ऋण पोर्टल पर पंजीकरण करें।",
+            "पाठ्यक्रम और प्रवेश विवरण भरें।",
+            "बैंक द्वारा आवश्यक दस्तावेज जमा करें।",
+            "ऋण और लागू ब्याज सहायता की स्थिति देखें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&lang=2&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&lang=2&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&lang=2&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&lang=2&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&lang=2&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&lang=2&reg=48",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 28,
+        "name": "Soil Health Card Scheme",
+        "name_hindi": "मृदा स्वास्थ्य कार्ड योजना",
+        "category": "farmer",
+        "description": "Soil testing and nutrient management recommendations.",
+        "description_hindi": "मिट्टी परीक्षण और पोषक तत्व प्रबंधन संबंधी सुझाव।",
+        "benefits": "Soil testing and an advisory report covering 12 soil parameters. Helps farmers understand soil fertility, nutrient requirements and appropriate fertiliser use. It is an agricultural advisory service, not a fixed cash benefit.",
+        "benefits_hindi": "मिट्टी के 12 मानकों की जांच और सलाह रिपोर्ट। किसानों को मिट्टी की उर्वरता, पोषक तत्वों और उचित खाद उपयोग की जानकारी मिलती है। यह कृषि सलाह सेवा है, निश्चित नकद सहायता नहीं।",
+        "eligibility": "Farmers seeking soil testing under the applicable agricultural department arrangements.",
+        "eligibility_hindi": "कृषि विभाग की लागू व्यवस्था के अंतर्गत मिट्टी की जांच कराने वाले किसान।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "soil health",
+            "soil testing",
+            "soil card",
+            "मृदा स्वास्थ्य",
+            "मिट्टी जांच"
+        ],
+        "official_website": "https://soilhealth.dac.gov.in/",
+        "source_url": "https://ies.gov.in/arthapedia/concept/soil-health-card-shc",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Contact the local Agriculture Department or soil testing facility.",
+            "Arrange soil sample collection as instructed.",
+            "Complete sample testing.",
+            "Obtain the Soil Health Card.",
+            "Use the nutrient recommendations with agricultural advice."
+        ],
+        "application_steps_hindi": [
+            "स्थानीय कृषि विभाग या मिट्टी जांच केंद्र से संपर्क करें।",
+            "निर्देशों के अनुसार मिट्टी का नमूना दें।",
+            "नमूने की जांच पूरी कराएं।",
+            "मृदा स्वास्थ्य कार्ड प्राप्त करें।",
+            "कृषि सलाह के साथ पोषक तत्व संबंधी सुझाव अपनाएं।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://ies.gov.in/arthapedia/concept/soil-health-card-shc",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://ies.gov.in/arthapedia/concept/soil-health-card-shc",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://ies.gov.in/arthapedia/concept/soil-health-card-shc",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://ies.gov.in/arthapedia/concept/soil-health-card-shc",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://ies.gov.in/arthapedia/concept/soil-health-card-shc",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://ies.gov.in/arthapedia/concept/soil-health-card-shc",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 29,
+        "name": "National Agriculture Market eNAM",
+        "name_hindi": "राष्ट्रीय कृषि बाजार ई-नाम",
+        "category": "farmer",
+        "description": "Agricultural market information and electronic trading facilities.",
+        "description_hindi": "कृषि बाजार की जानकारी और इलेक्ट्रॉनिक व्यापार सुविधाएं।",
+        "benefits": "Electronic agricultural market access through participating mandis, supporting price discovery, trading and applicable digital settlement facilities. No guaranteed selling price or fixed cash grant.",
+        "benefits_hindi": "संबंधित मंडियों के माध्यम से इलेक्ट्रॉनिक कृषि बाजार की सुविधा। मूल्य की जानकारी, व्यापार और लागू डिजिटल भुगतान में सहायता। निश्चित बिक्री मूल्य या नकद अनुदान की गारंटी नहीं है।",
+        "eligibility": "Farmers registering to participate in eligible e-NAM mandi services under applicable rules.",
+        "eligibility_hindi": "लागू नियमों के अनुसार ई-नाम मंडी सेवाओं के लिए पंजीकरण कराने वाले किसान।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "enam",
+            "e nam",
+            "mandi",
+            "crop selling",
+            "ई नाम",
+            "मंडी",
+            "फसल बिक्री"
+        ],
+        "official_website": "https://www.enam.gov.in/",
+        "source_url": "https://www.enam.gov.in/web/stakeholders-Involved/farmers",
+        "record_type": "service",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Locate a participating e-NAM mandi.",
+            "Register through the portal or mandi registration facility.",
+            "Provide the required personal and bank information to the official service.",
+            "Bring produce to the participating market as required.",
+            "Follow the applicable trading and settlement procedure."
+        ],
+        "application_steps_hindi": [
+            "संबंधित ई-नाम मंडी खोजें।",
+            "पोर्टल या मंडी पंजीकरण केंद्र से पंजीकरण करें।",
+            "आवश्यक व्यक्तिगत और बैंक विवरण आधिकारिक सेवा को दें।",
+            "आवश्यकतानुसार उपज संबंधित मंडी में लाएं।",
+            "लागू व्यापार और भुगतान प्रक्रिया पूरी करें।"
+        ],
+        "source_reviewed_on": "2026-12-15",
+        "data_status": "partially_enriched",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.enam.gov.in/web/stakeholders-Involved/farmers",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.enam.gov.in/web/stakeholders-Involved/farmers",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.enam.gov.in/web/stakeholders-Involved/farmers",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.enam.gov.in/web/stakeholders-Involved/farmers",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.enam.gov.in/web/stakeholders-Involved/farmers",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.enam.gov.in/web/stakeholders-Involved/farmers",
+                "review_date": "2026-12-15"
+            }
+        },
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation."
+    },
+    {
+        "id": 30,
+        "name": "PM Surya Ghar Muft Bijli Yojana",
+        "name_hindi": "पीएम सूर्य घर मुफ्त बिजली योजना",
+        "category": "energy",
+        "description": "Applicable subsidies for residential rooftop solar systems.",
+        "description_hindi": "घरेलू रूफटॉप सोलर सिस्टम के लिए लागू सब्सिडी।",
+        "benefits": "Published central subsidy rates: Rs. 30000 for 1 kW, Rs. 60000 for 2 kW and up to Rs. 78000 for 3 kW or above, subject to scheme conditions.",
+        "benefits_hindi": "प्रकाशित केंद्रीय सब्सिडी दरें: 1 किलोवाट पर 30000 रुपये, 2 किलोवाट पर 60000 रुपये और 3 किलोवाट या अधिक पर अधिकतम 78000 रुपये। योजना की शर्तें लागू हैं।",
+        "eligibility": "Indian households with a suitable roof, valid residential electricity connection and compliance with subsidy requirements.",
+        "eligibility_hindi": "उपयुक्त छत और वैध घरेलू बिजली कनेक्शन वाले भारतीय परिवार जो सब्सिडी की शर्तें पूरी करते हैं।",
+        "documents": [
+            "Electricity consumer details",
+            "Mobile number and email",
+            "Bank account details",
+            "Cancelled cheque at subsidy claim stage"
+        ],
+        "documents_hindi": [
+            "बिजली उपभोक्ता का विवरण",
+            "मोबाइल नंबर और ईमेल",
+            "बैंक खाते का विवरण",
+            "सब्सिडी दावा करते समय निरस्त चेक"
+        ],
+        "keywords": [
+            "surya ghar",
+            "solar panel",
+            "solar subsidy",
+            "rooftop solar",
+            "सूर्य घर",
+            "सोलर पैनल",
+            "बिजली"
+        ],
+        "official_website": "https://www.pmsuryaghar.gov.in/",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010757&lang=2&reg=3",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_steps": [
+            "Register on pmsuryaghar.gov.in.",
+            "Select Uttar Pradesh and your DISCOM.",
+            "Submit the rooftop solar application.",
+            "Complete applicable feasibility requirements.",
+            "Choose a registered installation vendor.",
+            "Complete installation and net-meter process.",
+            "Submit bank details for subsidy after approval."
+        ],
+        "application_steps_hindi": [
+            "पीएम सूर्य घर पोर्टल पर पंजीकरण करें।",
+            "उत्तर प्रदेश और बिजली वितरण कंपनी चुनें।",
+            "रूफटॉप सोलर का आवेदन करें।",
+            "लागू तकनीकी आवश्यकताएं पूरी करें।",
+            "पंजीकृत सोलर विक्रेता चुनें।",
+            "सोलर स्थापना और नेट मीटर की प्रक्रिया पूरी करें।",
+            "स्वीकृति के बाद सब्सिडी के लिए बैंक विवरण जमा करें।"
+        ],
+        "data_status": "partially_enriched",
+        "source_reviewed_on": "2026-12-15",
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification."
+    },
+    {
+        "id": 31,
+        "name": "UP Widow Pension Scheme",
+        "name_hindi": "उत्तर प्रदेश निराश्रित महिला पेंशन योजना",
+        "category": "women",
+        "description": "Regular pension assistance for eligible widows.",
+        "description_hindi": "पात्र विधवा महिलाओं के लिए नियमित पेंशन सहायता।",
+        "benefits": "Regular pension assistance for eligible widows.",
+        "benefits_hindi": "पात्र विधवा महिलाओं के लिए नियमित पेंशन सहायता।",
+        "eligibility": "Applicants satisfying UP residence, widowhood, income and pension requirements.",
+        "eligibility_hindi": "उत्तर प्रदेश निवास, विधवा स्थिति, आय और पेंशन की शर्तें पूरी करने वाली आवेदक।",
+        "documents": [],
+        "documents_hindi": [],
+        "keywords": [
+            "widow pension",
+            "vidhwa pension",
+            "nirashrit mahila",
+            "विधवा पेंशन",
+            "निराश्रित महिला"
+        ],
+        "official_website": "https://sspy-up.gov.in/",
+        "source_url": "https://sspy-up.gov.in/",
+        "record_type": "scheme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false
+    },
+    {
+        "name": "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+        "name_hindi": "मुख्यमंत्री युवा उद्यमी विकास अभियान",
+        "category": "employment",
+        "description": "Support for new youth-owned micro enterprises.",
+        "description_hindi": "युवाओं के नए सूक्ष्म उद्यमों के लिए सहायता।",
+        "benefits": [
+            "First-phase business loan up to Rs. 5 lakh.",
+            "Applicable 100 percent interest subsidy for four years.",
+            "Collateral-free credit under scheme conditions.",
+            "Entrepreneurship training and business guidance."
+        ],
+        "benefits_hindi": [
+            "प्रथम चरण में 5 लाख रुपये तक व्यवसाय ऋण।",
+            "चार वर्षों तक लागू 100 प्रतिशत ब्याज सब्सिडी।",
+            "योजना की शर्तों के अनुसार बिना गिरवी ऋण।",
+            "उद्यमिता प्रशिक्षण और व्यवसाय मार्गदर्शन।"
+        ],
+        "eligibility": "Uttar Pradesh residents aged 21 to 40. Minimum Class 8 education or applicable recognised training qualification and other scheme conditions must be checked. Restrictions concerning other loan-subsidy schemes apply.",
+        "eligibility_hindi": "उत्तर प्रदेश के 21 से 40 वर्ष आयु वाले निवासी। न्यूनतम कक्षा 8 या लागू मान्यता प्राप्त प्रशिक्षण योग्यता और अन्य शर्तें जांचें। अन्य ऋण सब्सिडी योजनाओं से जुड़े प्रतिबंध लागू हैं।",
+        "documents": [
+            "Identity proof",
+            "Age proof",
+            "Applicable training certificate",
+            "Business project report"
+        ],
+        "documents_hindi": [
+            "पहचान प्रमाण",
+            "आयु प्रमाण",
+            "लागू प्रशिक्षण प्रमाण पत्र",
+            "व्यवसाय परियोजना रिपोर्ट"
+        ],
+        "application_steps": [
+            "Visit the Uttar Pradesh MSME portal.",
+            "Select the CM-YUVA scheme.",
+            "Register or log in.",
+            "Prepare and upload the required documents and project report.",
+            "Submit the application for departmental and lender verification."
+        ],
+        "application_steps_hindi": [
+            "उत्तर प्रदेश एमएसएमई पोर्टल खोलें।",
+            "सीएम युवा योजना चुनें।",
+            "पंजीकरण या लॉगिन करें।",
+            "आवश्यक दस्तावेज और परियोजना रिपोर्ट अपलोड करें।",
+            "विभागीय और ऋणदाता सत्यापन के लिए आवेदन जमा करें।"
+        ],
+        "keywords": [
+            "cm yuva",
+            "young entrepreneur",
+            "startup loan",
+            "युवा उद्यमी",
+            "स्वरोजगार"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+        "source_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation.",
+        "id": 32,
+        "helpline": "155343 - UP MSME assistance",
+        "helpline_hindi": "155343 - उत्तर प्रदेश एमएसएमई सहायता",
+        "source_reviewed_on": "2026-12-15",
+        "field_sources": {
+            "benefits": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "documents": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "documents_hindi": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "helpline": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            },
+            "helpline_hindi": {
+                "url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+                "review_date": "2026-12-15"
+            }
+        }
+    },
+    {
+        "name": "Mukhyamantri Yuva Swarojgar Yojana",
+        "name_hindi": "मुख्यमंत्री युवा स्वरोजगार योजना",
+        "category": "employment",
+        "description": "Self-employment assistance through eligible industrial and service enterprise loans. Published project loan limits include Rs. 25 lakh for industry and Rs. 10 lakh for services, with applicable margin money assistance.",
+        "description_hindi": "उद्योग और सेवा व्यवसाय स्थापित करने के लिए स्वरोजगार ऋण सहायता। प्रकाशित ऋण सीमा उद्योग के लिए 25 लाख और सेवा क्षेत्र के लिए 10 लाख रुपये है। लागू मार्जिन मनी सहायता उपलब्ध हो सकती है।",
+        "benefits": "Self-employment assistance through eligible industrial and service enterprise loans. Published project loan limits include Rs. 25 lakh for industry and Rs. 10 lakh for services, with applicable margin money assistance.",
+        "benefits_hindi": "उद्योग और सेवा व्यवसाय स्थापित करने के लिए स्वरोजगार ऋण सहायता। प्रकाशित ऋण सीमा उद्योग के लिए 25 लाख और सेवा क्षेत्र के लिए 10 लाख रुपये है। लागू मार्जिन मनी सहायता उपलब्ध हो सकती है।",
+        "eligibility": "UP residents aged 18 to 40 with high school or equivalent qualification, subject to current employment, previous benefit and loan default restrictions.",
+        "eligibility_hindi": "उत्तर प्रदेश के 18 से 40 वर्ष के निवासी, हाईस्कूल या समकक्ष योग्यता सहित। रोजगार, पूर्व लाभ और ऋण डिफॉल्ट संबंधी नियम लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Prepare business plan",
+            "Visit UP MSME portal",
+            "Register",
+            "Submit documents and project report",
+            "Complete district verification",
+            "Complete bank assessment"
+        ],
+        "application_steps_hindi": [
+            "व्यवसाय योजना बनाएं",
+            "एमएसएमई पोर्टल खोलें",
+            "पंजीकरण करें",
+            "दस्तावेज और परियोजना रिपोर्ट जमा करें",
+            "जिला सत्यापन कराएं",
+            "बैंक जांच पूरी करें"
+        ],
+        "keywords": [
+            "yuva swarojgar",
+            "self employment",
+            "युवा स्वरोजगार",
+            "व्यवसाय ऋण"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+        "source_url": "https://msme1connect.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 33,
+        "offline_application": "Contact the District Industries Centre.",
+        "offline_application_hindi": "जिला उद्योग केंद्र से संपर्क करें।"
+    },
+    {
+        "name": "Vishwakarma Shram Samman Yojana 2.0",
+        "name_hindi": "विश्वकर्मा श्रम सम्मान योजना 2.0",
+        "category": "employment",
+        "description": "Skill training, tools and applicable enterprise assistance for traditional artisans and covered technical occupations. Financial assistance depends on current scheme guidelines.",
+        "description_hindi": "पारंपरिक कारीगरों और शामिल तकनीकी व्यवसायों के लिए कौशल प्रशिक्षण, उपकरण और लागू उद्यम सहायता। आर्थिक सहायता वर्तमान योजना नियमों पर निर्भर है।",
+        "benefits": "Skill training, tools and applicable enterprise assistance for traditional artisans and covered technical occupations. Financial assistance depends on current scheme guidelines.",
+        "benefits_hindi": "पारंपरिक कारीगरों और शामिल तकनीकी व्यवसायों के लिए कौशल प्रशिक्षण, उपकरण और लागू उद्यम सहायता। आर्थिक सहायता वर्तमान योजना नियमों पर निर्भर है।",
+        "eligibility": "Eligible artisans and workers engaged in notified trades. Residence, age, training and financing requirements must be verified.",
+        "eligibility_hindi": "निर्धारित व्यवसायों से जुड़े पात्र कारीगर और श्रमिक। निवास, आयु, प्रशिक्षण और ऋण संबंधी शर्तें जांचें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Check covered trade",
+            "Contact district industries centre",
+            "Register on official portal",
+            "Submit required documents",
+            "Complete training",
+            "Apply for applicable assistance"
+        ],
+        "application_steps_hindi": [
+            "पात्र व्यवसाय जांचें",
+            "जिला उद्योग केंद्र जाएं",
+            "आधिकारिक पोर्टल पर पंजीकरण करें",
+            "दस्तावेज जमा करें",
+            "प्रशिक्षण पूरा करें",
+            "लागू सहायता के लिए आवेदन करें"
+        ],
+        "keywords": [
+            "shram samman",
+            "artisan",
+            "tailor",
+            "carpenter",
+            "कारीगर",
+            "दर्जी",
+            "बढ़ई",
+            "श्रम सम्मान"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme-list/vishwakarma-shram-samman-yojana-2.0",
+        "source_url": "https://msme1connect.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 34,
+        "offline_application": "Contact the District Industries Centre.",
+        "offline_application_hindi": "जिला उद्योग केंद्र से संपर्क करें।"
+    },
+    {
+        "name": "ODOP Margin Money Scheme",
+        "name_hindi": "एक जिला एक उत्पाद मार्जिन मनी योजना",
+        "category": "employment",
+        "description": "Credit-linked margin money assistance for eligible enterprises producing district-specific ODOP products. Subsidy depends on project cost, applicable slabs and bank approval.",
+        "description_hindi": "जिले के ओडीओपी उत्पाद से जुड़े पात्र उद्यमों को ऋण आधारित मार्जिन मनी सहायता। सब्सिडी परियोजना लागत, लागू श्रेणी और बैंक स्वीकृति पर निर्भर है।",
+        "benefits": "Credit-linked margin money assistance for eligible enterprises producing district-specific ODOP products. Subsidy depends on project cost, applicable slabs and bank approval.",
+        "benefits_hindi": "जिले के ओडीओपी उत्पाद से जुड़े पात्र उद्यमों को ऋण आधारित मार्जिन मनी सहायता। सब्सिडी परियोजना लागत, लागू श्रेणी और बैंक स्वीकृति पर निर्भर है।",
+        "eligibility": "Eligible entrepreneurs, artisans and enterprises connected with the designated ODOP product. Project and financing conditions apply.",
+        "eligibility_hindi": "निर्धारित ओडीओपी उत्पाद से जुड़े पात्र उद्यमी, कारीगर और उद्यम। परियोजना और ऋण संबंधी शर्तें लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Identify ODOP product",
+            "Prepare project report",
+            "Apply through MSME portal",
+            "Complete departmental verification",
+            "Complete bank assessment"
+        ],
+        "application_steps_hindi": [
+            "ओडीओपी उत्पाद पहचानें",
+            "परियोजना रिपोर्ट बनाएं",
+            "एमएसएमई पोर्टल से आवेदन करें",
+            "विभागीय सत्यापन पूरा करें",
+            "बैंक जांच पूरी करें"
+        ],
+        "keywords": [
+            "odop margin money",
+            "product business",
+            "ओडीओपी ऋण",
+            "मार्जिन मनी"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "source_url": "https://msme1connect.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 35,
+        "offline_application": "Contact the District Industries Centre.",
+        "offline_application_hindi": "जिला उद्योग केंद्र से संपर्क करें।"
+    },
+    {
+        "name": "ODOP Marketing Development Assistance",
+        "name_hindi": "एक जिला एक उत्पाद विपणन विकास सहायता योजना",
+        "category": "employment",
+        "description": "Marketing and exhibition assistance for eligible ODOP products, including applicable stall, travel and freight expense reimbursement.",
+        "description_hindi": "पात्र ओडीओपी उत्पादों के प्रचार और प्रदर्शनियों के लिए लागू स्टॉल, यात्रा और माल ढुलाई खर्च की प्रतिपूर्ति।",
+        "benefits": "Marketing and exhibition assistance for eligible ODOP products, including applicable stall, travel and freight expense reimbursement.",
+        "benefits_hindi": "पात्र ओडीओपी उत्पादों के प्रचार और प्रदर्शनियों के लिए लागू स्टॉल, यात्रा और माल ढुलाई खर्च की प्रतिपूर्ति।",
+        "eligibility": "Eligible artisans and enterprises associated with the district ODOP product. Event approval and previous assistance restrictions apply.",
+        "eligibility_hindi": "जिले के ओडीओपी उत्पाद से जुड़े पात्र कारीगर और उद्यम। आयोजन स्वीकृति और पूर्व सहायता संबंधी नियम लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Identify eligible exhibition",
+            "Check reimbursement rules",
+            "Apply for approval",
+            "Participate in event",
+            "Preserve receipts",
+            "Submit reimbursement claim"
+        ],
+        "application_steps_hindi": [
+            "पात्र प्रदर्शनी पहचानें",
+            "प्रतिपूर्ति नियम जांचें",
+            "स्वीकृति के लिए आवेदन करें",
+            "प्रदर्शनी में भाग लें",
+            "रसीद सुरक्षित रखें",
+            "प्रतिपूर्ति दावा जमा करें"
+        ],
+        "keywords": [
+            "odop marketing",
+            "market support",
+            "ओडीओपी विपणन"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "source_url": "https://msme1connect.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 36,
+        "offline_application": "Contact the District Industries Centre.",
+        "offline_application_hindi": "जिला उद्योग केंद्र से संपर्क करें।"
+    },
+    {
+        "name": "CM KAMAL Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana)",
+        "name_hindi": "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (सीएम कमल)",
+        "category": "women",
+        "description": "Financial support for eligible women in Uttar Pradesh for livelihood and enterprise activities.",
+        "description_hindi": "उत्तर प्रदेश की पात्र महिलाओं को स्वरोजगार और उद्यमशीलता के लिए आर्थिक सहायता।",
+        "benefits": "Announced financial assistance of up to Rs. 20000 in two stages, including a second grant linked to loan approval. Business loans are subject to applicable conditions.",
+        "benefits_hindi": "दो चरणों में 20000 रुपये तक की घोषित सहायता। दूसरी सहायता ऋण स्वीकृति से जुड़ी है। व्यवसाय ऋण पर लागू शर्तें प्रभावी होंगी।",
+        "eligibility": "Reported eligibility includes UP resident women aged 18 to 60 as of January 1, 2027, registered in the UP electoral roll, with one eligible woman per family. Complete rules require confirmation.",
+        "eligibility_hindi": "प्रकाशित जानकारी के अनुसार 1 जनवरी 2027 को 18 से 60 वर्ष की उत्तर प्रदेश निवासी महिला, जिसका नाम राज्य की मतदाता सूची में हो। एक परिवार से एक पात्र महिला। पूर्ण नियमों की पुष्टि आवश्यक है।",
+        "documents": [
+            "Aadhaar Card",
+            "Uttar Pradesh Voter ID",
+            "Other documents as specified by official guidelines"
+        ],
+        "documents_hindi": [
+            "आधार कार्ड",
+            "उत्तर प्रदेश मतदाता पहचान पत्र",
+            "आधिकारिक निर्देशों के अनुसार अन्य दस्तावेज"
+        ],
+        "application_steps": [
+            "Open cmkamal.up.gov.in.",
+            "Select the new application option.",
+            "Read the eligibility requirements.",
+            "Complete official identity verification.",
+            "Submit the required application details."
+        ],
+        "application_steps_hindi": [
+            "cmkamal.up.gov.in वेबसाइट खोलें।",
+            "नया आवेदन विकल्प चुनें।",
+            "पात्रता संबंधी निर्देश पढ़ें।",
+            "आधिकारिक पहचान सत्यापन पूरा करें।",
+            "आवेदन का आवश्यक विवरण जमा करें।"
+        ],
+        "keywords": [
+            "cm kamal",
+            "kamal yojana",
+            "kamal",
+            "कमल",
+            "कमल योजना",
+            "सीएम कमल",
+            "महिला स्वरोजगार"
+        ],
+        "official_website": "https://cmkamal.up.gov.in/",
+        "source_url": "https://cmkamal.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification.",
+        "id": 37,
+        "offline_application": "Application assistance through designated government centres, Gram Sachivalayas and CSCs as announced.",
+        "offline_application_hindi": "घोषित व्यवस्था के अनुसार निर्धारित सरकारी केंद्रों, ग्राम सचिवालय और जन सेवा केंद्र से आवेदन सहायता।",
+        "deadline": "Registration announced to begin on December 15, 2026. Closing date not confirmed.",
+        "deadline_hindi": "पंजीकरण 15 दिसंबर 2026 से शुरू होने की घोषणा। अंतिम तिथि की पुष्टि नहीं हुई है।",
+        "secondary_source": "https://indianexpress.com/article/cities/lucknow/up-cm-kamal-yojana-launched-benefits-eligibility-documents-11006473/",
+        "source_reviewed_on": "2026-12-15"
+    },
+    {
+        "name": "UP Training Scheme for SC ST",
+        "name_hindi": "अनुसूचित जाति जनजाति प्रशिक्षण योजना",
+        "category": "employment",
+        "description": "Vocational and entrepreneurship training for eligible Scheduled Caste and Scheduled Tribe beneficiaries. Applicable training support depends on the notified programme.",
+        "description_hindi": "अनुसूचित जाति और अनुसूचित जनजाति के पात्र लाभार्थियों को व्यावसायिक और उद्यमिता प्रशिक्षण। सहायता अधिसूचित कार्यक्रम पर निर्भर है।",
+        "benefits": "Vocational and entrepreneurship training for eligible Scheduled Caste and Scheduled Tribe beneficiaries. Applicable training support depends on the notified programme.",
+        "benefits_hindi": "अनुसूचित जाति और अनुसूचित जनजाति के पात्र लाभार्थियों को व्यावसायिक और उद्यमिता प्रशिक्षण। सहायता अधिसूचित कार्यक्रम पर निर्भर है।",
+        "eligibility": "Applicants belonging to eligible SC or ST categories and meeting applicable residence, age and training requirements.",
+        "eligibility_hindi": "पात्र अनुसूचित जाति या जनजाति के आवेदक, जो निवास, आयु और प्रशिक्षण की शर्तें पूरी करते हों।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Contact district industries centre",
+            "Check training notification",
+            "Register",
+            "Submit category and other required documents",
+            "Attend training after selection"
+        ],
+        "application_steps_hindi": [
+            "जिला उद्योग केंद्र जाएं",
+            "प्रशिक्षण सूचना जांचें",
+            "पंजीकरण करें",
+            "जाति और अन्य आवश्यक दस्तावेज जमा करें",
+            "चयन के बाद प्रशिक्षण लें"
+        ],
+        "keywords": [
+            "sc st training",
+            "skill training",
+            "अनुसूचित जाति प्रशिक्षण",
+            "जनजाति प्रशिक्षण"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "source_url": "https://msme1connect.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 38,
+        "offline_application": "Contact the District Industries Centre.",
+        "offline_application_hindi": "जिला उद्योग केंद्र से संपर्क करें।"
+    },
+    {
+        "name": "UP Training Scheme for OBC",
+        "name_hindi": "अन्य पिछड़ा वर्ग प्रशिक्षण योजना",
+        "category": "employment",
+        "description": "Skill development and vocational training for eligible Other Backward Class applicants to improve employment and self-employment opportunities.",
+        "description_hindi": "अन्य पिछड़ा वर्ग के पात्र आवेदकों के लिए रोजगार और स्वरोजगार के अवसर बढ़ाने हेतु कौशल विकास और व्यावसायिक प्रशिक्षण।",
+        "benefits": "Skill development and vocational training for eligible Other Backward Class applicants to improve employment and self-employment opportunities.",
+        "benefits_hindi": "अन्य पिछड़ा वर्ग के पात्र आवेदकों के लिए रोजगार और स्वरोजगार के अवसर बढ़ाने हेतु कौशल विकास और व्यावसायिक प्रशिक्षण।",
+        "eligibility": "Eligible OBC applicants satisfying current departmental age, residence, category and training conditions.",
+        "eligibility_hindi": "वर्तमान विभागीय आयु, निवास, जाति और प्रशिक्षण की शर्तें पूरी करने वाले पात्र अन्य पिछड़ा वर्ग के आवेदक।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Visit district industries centre",
+            "Check available courses",
+            "Register",
+            "Submit required documents",
+            "Complete selection",
+            "Attend training"
+        ],
+        "application_steps_hindi": [
+            "जिला उद्योग केंद्र जाएं",
+            "उपलब्ध पाठ्यक्रम जांचें",
+            "पंजीकरण करें",
+            "दस्तावेज जमा करें",
+            "चयन प्रक्रिया पूरी करें",
+            "प्रशिक्षण लें"
+        ],
+        "keywords": [
+            "obc training",
+            "skill training",
+            "पिछड़ा वर्ग प्रशिक्षण"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "source_url": "https://msme1connect.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 39,
+        "offline_application": "Contact the District Industries Centre.",
+        "offline_application_hindi": "जिला उद्योग केंद्र से संपर्क करें।"
+    },
+    {
+        "name": "Hastshilp Kaushal Vikas Training Scheme",
+        "name_hindi": "हस्तशिल्प कौशल विकास प्रशिक्षण योजना",
+        "category": "employment",
+        "description": "Handicraft skill development, production technique improvement and applicable training support for artisans.",
+        "description_hindi": "हस्तशिल्प कारीगरों के लिए कौशल विकास, उत्पादन तकनीक सुधार और लागू प्रशिक्षण सहायता।",
+        "benefits": "Handicraft skill development, production technique improvement and applicable training support for artisans.",
+        "benefits_hindi": "हस्तशिल्प कारीगरों के लिए कौशल विकास, उत्पादन तकनीक सुधार और लागू प्रशिक्षण सहायता।",
+        "eligibility": "Eligible handicraft artisans meeting current departmental training and selection requirements.",
+        "eligibility_hindi": "वर्तमान विभागीय प्रशिक्षण और चयन की शर्तें पूरी करने वाले पात्र हस्तशिल्प कारीगर।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Contact handicraft department",
+            "Identify training programme",
+            "Register",
+            "Submit artisan details",
+            "Complete verification",
+            "Attend training"
+        ],
+        "application_steps_hindi": [
+            "हस्तशिल्प विभाग से संपर्क करें",
+            "प्रशिक्षण कार्यक्रम पहचानें",
+            "पंजीकरण करें",
+            "कारीगर विवरण जमा करें",
+            "सत्यापन पूरा करें",
+            "प्रशिक्षण लें"
+        ],
+        "keywords": [
+            "handicraft training",
+            "artisan",
+            "हस्तशिल्प प्रशिक्षण"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "source_url": "https://msme1connect.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 40,
+        "offline_application": "Contact the District Industries Centre.",
+        "offline_application_hindi": "जिला उद्योग केंद्र से संपर्क करें।"
+    },
+    {
+        "name": "UP Micro and Small Industries Technical Upgradation Scheme",
+        "name_hindi": "उत्तर प्रदेश सूक्ष्म एवं लघु उद्योग तकनीकी उन्नयन योजना",
+        "category": "employment",
+        "description": "Technology improvement support for qualifying small industries.",
+        "description_hindi": "पात्र लघु उद्योगों के तकनीकी उन्नयन में सहायता।",
+        "benefits": "Technology improvement support for qualifying small industries.",
+        "benefits_hindi": "पात्र लघु उद्योगों के तकनीकी उन्नयन में सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "technical upgradation",
+            "msme",
+            "तकनीकी उन्नयन",
+            "लघु उद्योग"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "source_url": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 41
+    },
+    {
+        "name": "Mukhyamantri Sookshm Udyamee Durghatana Beema Yojana",
+        "name_hindi": "मुख्यमंत्री सूक्ष्म उद्यमी दुर्घटना बीमा योजना",
+        "category": "insurance",
+        "description": "Accident insurance support for eligible micro entrepreneurs.",
+        "description_hindi": "पात्र सूक्ष्म उद्यमियों के लिए दुर्घटना बीमा सहायता।",
+        "benefits": "Accident insurance support for eligible micro entrepreneurs.",
+        "benefits_hindi": "पात्र सूक्ष्म उद्यमियों के लिए दुर्घटना बीमा सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "micro entrepreneur accident insurance",
+            "उद्यमी दुर्घटना बीमा"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "source_url": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 42
+    },
+    {
+        "name": "Chief Minister Handicrafts Pension Scheme",
+        "name_hindi": "मुख्यमंत्री हस्तशिल्प पेंशन योजना",
+        "category": "pension",
+        "description": "Pension support for qualifying handicraft artisans.",
+        "description_hindi": "पात्र हस्तशिल्प कारीगरों के लिए पेंशन सहायता।",
+        "benefits": "Pension support for qualifying handicraft artisans.",
+        "benefits_hindi": "पात्र हस्तशिल्प कारीगरों के लिए पेंशन सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "handicraft pension",
+            "artisan pension",
+            "हस्तशिल्प पेंशन"
+        ],
+        "official_website": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "source_url": "https://msme1connect.up.gov.in/scheme/up-scheme",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 43
+    },
+    {
+        "name": "Nandini Krishak Samriddhi Yojana",
+        "name_hindi": "नन्दिनी कृषक समृद्धि योजना",
+        "category": "farmer",
+        "description": "Financial assistance for establishing eligible dairy units with indigenous cattle. Subsidy, project size and beneficiary contribution depend on the current official notification.",
+        "description_hindi": "देशी नस्ल की गायों की पात्र डेयरी इकाई स्थापित करने के लिए आर्थिक सहायता। अनुदान, परियोजना आकार और लाभार्थी अंशदान वर्तमान आधिकारिक अधिसूचना पर निर्भर हैं।",
+        "benefits": "Financial assistance for establishing eligible dairy units with indigenous cattle. Subsidy, project size and beneficiary contribution depend on the current official notification.",
+        "benefits_hindi": "देशी नस्ल की गायों की पात्र डेयरी इकाई स्थापित करने के लिए आर्थिक सहायता। अनुदान, परियोजना आकार और लाभार्थी अंशदान वर्तमान आधिकारिक अधिसूचना पर निर्भर हैं।",
+        "eligibility": "Eligible UP dairy entrepreneurs or livestock farmers meeting land, experience, infrastructure and project financing conditions.",
+        "eligibility_hindi": "भूमि, अनुभव, आधारभूत सुविधाओं और परियोजना वित्त की शर्तें पूरी करने वाले पात्र उत्तर प्रदेश डेयरी उद्यमी या पशुपालक।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Visit Nand Baba Milk Mission portal",
+            "Check current application round",
+            "Prepare dairy project",
+            "Submit required records",
+            "Complete departmental inspection",
+            "Wait for approval"
+        ],
+        "application_steps_hindi": [
+            "नन्द बाबा दुग्ध मिशन पोर्टल खोलें",
+            "वर्तमान आवेदन चरण जांचें",
+            "डेयरी परियोजना तैयार करें",
+            "आवश्यक रिकॉर्ड जमा करें",
+            "विभागीय निरीक्षण पूरा करें",
+            "स्वीकृति की प्रतीक्षा करें"
+        ],
+        "keywords": [
+            "nandini",
+            "dairy",
+            "cow",
+            "milk",
+            "नन्दिनी",
+            "नंदिनी",
+            "डेयरी",
+            "दूध",
+            "पशुपालन"
+        ],
+        "official_website": "https://nandbabadugdhmission.up.gov.in/Nandani-Krishak-Samridhi-Yojna.php",
+        "source_url": "https://nandbabadugdhmission.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 44,
+        "offline_application": "Contact the district Dairy Development Department or Chief Veterinary Officer.",
+        "offline_application_hindi": "जिला दुग्ध विकास विभाग या मुख्य पशु चिकित्साधिकारी से संपर्क करें।"
+    },
+    {
+        "name": "Mini Nandini Krishak Samriddhi Yojana",
+        "name_hindi": "मिनी नन्दिनी कृषक समृद्धि योजना",
+        "category": "farmer",
+        "description": "Applicable subsidy assistance for smaller indigenous cattle dairy units. The scheme supports dairy entrepreneurship and milk production.",
+        "description_hindi": "छोटी देशी गाय डेयरी इकाइयों के लिए लागू अनुदान सहायता। योजना डेयरी उद्यमिता और दुग्ध उत्पादन को बढ़ावा देती है।",
+        "benefits": "Applicable subsidy assistance for smaller indigenous cattle dairy units. The scheme supports dairy entrepreneurship and milk production.",
+        "benefits_hindi": "छोटी देशी गाय डेयरी इकाइयों के लिए लागू अनुदान सहायता। योजना डेयरी उद्यमिता और दुग्ध उत्पादन को बढ़ावा देती है।",
+        "eligibility": "Eligible livestock farmers satisfying current residence, land, experience, cattle and project requirements.",
+        "eligibility_hindi": "वर्तमान निवास, भूमि, अनुभव, पशु और परियोजना संबंधी शर्तें पूरी करने वाले पात्र पशुपालक।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Check official notification",
+            "Prepare dairy unit proposal",
+            "Register during application window",
+            "Submit documents",
+            "Complete inspection",
+            "Receive assistance after approval"
+        ],
+        "application_steps_hindi": [
+            "आधिकारिक अधिसूचना जांचें",
+            "डेयरी इकाई प्रस्ताव बनाएं",
+            "आवेदन अवधि में पंजीकरण करें",
+            "दस्तावेज जमा करें",
+            "निरीक्षण पूरा करें",
+            "स्वीकृति के बाद सहायता प्राप्त करें"
+        ],
+        "keywords": [
+            "mini nandini",
+            "dairy",
+            "मिनी नंदिनी",
+            "डेयरी"
+        ],
+        "official_website": "https://www.nandbabadugdhmission.up.gov.in/mini_nandini.php",
+        "source_url": "https://nandbabadugdhmission.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 45,
+        "offline_application": "Contact the district Dairy Development Department or Chief Veterinary Officer.",
+        "offline_application_hindi": "जिला दुग्ध विकास विभाग या मुख्य पशु चिकित्साधिकारी से संपर्क करें।"
+    },
+    {
+        "name": "Mukhyamantri Swadeshi Gau Samvardhan Yojana",
+        "name_hindi": "मुख्यमंत्री स्वदेशी गौ संवर्धन योजना",
+        "category": "farmer",
+        "description": "Applicable financial assistance for eligible purchase and maintenance of indigenous cattle under the notified dairy development programme.",
+        "description_hindi": "अधिसूचित डेयरी विकास कार्यक्रम के अंतर्गत पात्र देशी नस्ल की गायों की खरीद और पालन के लिए लागू आर्थिक सहायता।",
+        "benefits": "Applicable financial assistance for eligible purchase and maintenance of indigenous cattle under the notified dairy development programme.",
+        "benefits_hindi": "अधिसूचित डेयरी विकास कार्यक्रम के अंतर्गत पात्र देशी नस्ल की गायों की खरीद और पालन के लिए लागू आर्थिक सहायता।",
+        "eligibility": "Eligible UP livestock farmers meeting current cattle breed, purchase, residence and beneficiary conditions.",
+        "eligibility_hindi": "वर्तमान पशु नस्ल, खरीद, निवास और लाभार्थी संबंधी शर्तें पूरी करने वाले उत्तर प्रदेश के पात्र पशुपालक।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Visit official dairy portal",
+            "Check approved cattle breeds",
+            "Check application availability",
+            "Submit required records",
+            "Complete verification",
+            "Follow approved purchase procedure"
+        ],
+        "application_steps_hindi": [
+            "आधिकारिक डेयरी पोर्टल खोलें",
+            "मान्य पशु नस्ल जांचें",
+            "आवेदन उपलब्धता जांचें",
+            "आवश्यक रिकॉर्ड जमा करें",
+            "सत्यापन पूरा करें",
+            "स्वीकृत खरीद प्रक्रिया अपनाएं"
+        ],
+        "keywords": [
+            "swadeshi gau",
+            "cow subsidy",
+            "dairy",
+            "देशी गाय",
+            "गौ संवर्धन",
+            "ਪਸ਼ੂ ਪਾਲਣ"
+        ],
+        "official_website": "https://nandbabadugdhmission.up.gov.in/Mu-Swadeshi-Gau%20-Samvardhan-Yojna.php",
+        "source_url": "https://nandbabadugdhmission.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Preliminary information. Verify current benefits, documents, eligibility and application availability from official sources.",
+        "id": 46,
+        "offline_application": "Contact the district Dairy Development Department or Chief Veterinary Officer.",
+        "offline_application_hindi": "जिला दुग्ध विकास विभाग या मुख्य पशु चिकित्साधिकारी से संपर्क करें।"
+    },
+    {
+        "name": "Mukhyamantri Pragatisheel Pashupalak Protsahan Yojana",
+        "name_hindi": "मुख्यमंत्री प्रगतिशील पशुपालक प्रोत्साहन योजना",
+        "category": "farmer",
+        "description": "Incentives tied to specified milk productivity standards.",
+        "description_hindi": "निर्धारित दूध उत्पादकता मानकों के अनुसार प्रोत्साहन।",
+        "benefits": "Incentives tied to specified milk productivity standards.",
+        "benefits_hindi": "निर्धारित दूध उत्पादकता मानकों के अनुसार प्रोत्साहन।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "pashupalak",
+            "milk yield",
+            "dairy",
+            "पशुपालक",
+            "दूध उत्पादन"
+        ],
+        "official_website": "https://www.nandbabadugdhmission.up.gov.in/Mu-Pragatisheel-Protsahan-Yojna.php",
+        "source_url": "https://www.nandbabadugdhmission.up.gov.in/Mu-Pragatisheel-Protsahan-Yojna.php",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 47
+    },
+    {
+        "name": "Mukhyamantri Krishak Durghatna Kalyan Yojana",
+        "name_hindi": "मुख्यमंत्री कृषक दुर्घटना कल्याण योजना",
+        "category": "farmer",
+        "description": "Accident-related welfare assistance for eligible farming families.",
+        "description_hindi": "पात्र कृषक परिवारों के लिए दुर्घटना संबंधी कल्याण सहायता।",
+        "benefits": "Accident-related welfare assistance for eligible farming families.",
+        "benefits_hindi": "पात्र कृषक परिवारों के लिए दुर्घटना संबंधी कल्याण सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "krishak durghatna",
+            "farmer accident",
+            "कृषक दुर्घटना",
+            "किसान दुर्घटना"
+        ],
+        "official_website": "https://bor.up.gov.in/KAS/",
+        "source_url": "https://bor.up.gov.in/KAS/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 48
+    },
+    {
+        "name": "UP BOCW Matritva Shishu Evam Balika Madad Yojana",
+        "name_hindi": "मातृत्व शिशु एवं बालिका मदद योजना",
+        "category": "women",
+        "description": "Maternity and child welfare support for qualifying construction worker families.",
+        "description_hindi": "पात्र निर्माण श्रमिक परिवारों के लिए मातृत्व एवं बाल कल्याण सहायता।",
+        "benefits": "Maternity and child welfare support for qualifying construction worker families.",
+        "benefits_hindi": "पात्र निर्माण श्रमिक परिवारों के लिए मातृत्व एवं बाल कल्याण सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "construction worker maternity",
+            "baby support",
+            "श्रमिक मातृत्व",
+            "शिशु मदद"
+        ],
+        "official_website": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "source_url": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 49
+    },
+    {
+        "name": "UP BOCW Sant Ravidas Shiksha Protsahan Yojana",
+        "name_hindi": "संत रविदास शिक्षा प्रोत्साहन योजना",
+        "category": "student",
+        "description": "Education incentives for children of eligible registered construction workers.",
+        "description_hindi": "पात्र पंजीकृत निर्माण श्रमिकों के बच्चों के लिए शिक्षा प्रोत्साहन।",
+        "benefits": "Education incentives for children of eligible registered construction workers.",
+        "benefits_hindi": "पात्र पंजीकृत निर्माण श्रमिकों के बच्चों के लिए शिक्षा प्रोत्साहन।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "ravidas scholarship",
+            "worker children",
+            "रविदास शिक्षा",
+            "मजदूर बच्चे",
+            "छात्रवृत्ति"
+        ],
+        "official_website": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "source_url": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 50
+    },
+    {
+        "name": "UP BOCW Atal Awasiya Vidyalaya Yojana",
+        "name_hindi": "अटल आवासीय विद्यालय योजना",
+        "category": "student",
+        "description": "Residential schooling support for qualifying children.",
+        "description_hindi": "पात्र बच्चों के लिए आवासीय विद्यालय की सुविधा।",
+        "benefits": "Residential schooling support for qualifying children.",
+        "benefits_hindi": "पात्र बच्चों के लिए आवासीय विद्यालय की सुविधा।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "atal school",
+            "residential school",
+            "अटल विद्यालय",
+            "आवासीय विद्यालय"
+        ],
+        "official_website": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "source_url": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 51
+    },
+    {
+        "name": "UP BOCW Kanya Vivah Sahayata Yojana",
+        "name_hindi": "निर्माण श्रमिक कन्या विवाह सहायता योजना",
+        "category": "women",
+        "description": "Marriage-related aid for eligible construction worker families.",
+        "description_hindi": "पात्र निर्माण श्रमिक परिवारों के लिए कन्या विवाह सहायता।",
+        "benefits": "Marriage-related aid for eligible construction worker families.",
+        "benefits_hindi": "पात्र निर्माण श्रमिक परिवारों के लिए कन्या विवाह सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "worker daughter marriage",
+            "labour marriage",
+            "श्रमिक विवाह",
+            "मजदूर बेटी",
+            "कन्या विवाह"
+        ],
+        "official_website": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "source_url": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 52
+    },
+    {
+        "name": "UP BOCW Gambhir Bimari Sahayata Yojana",
+        "name_hindi": "निर्माण कामगार गंभीर बीमारी सहायता योजना",
+        "category": "health",
+        "description": "Serious illness assistance under construction worker welfare rules.",
+        "description_hindi": "निर्माण कामगार कल्याण नियमों के अनुसार गंभीर बीमारी सहायता।",
+        "benefits": "Serious illness assistance under construction worker welfare rules.",
+        "benefits_hindi": "निर्माण कामगार कल्याण नियमों के अनुसार गंभीर बीमारी सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "worker serious illness",
+            "medical assistance",
+            "कामगार बीमारी",
+            "गंभीर बीमारी"
+        ],
+        "official_website": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "source_url": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 53
+    },
+    {
+        "name": "UP BOCW Mahatma Gandhi Pension Yojana",
+        "name_hindi": "निर्माण श्रमिक महात्मा गांधी पेंशन योजना",
+        "category": "pension",
+        "description": "Pension assistance for qualifying registered construction workers.",
+        "description_hindi": "पात्र पंजीकृत निर्माण श्रमिकों के लिए पेंशन सहायता।",
+        "benefits": "Pension assistance for qualifying registered construction workers.",
+        "benefits_hindi": "पात्र पंजीकृत निर्माण श्रमिकों के लिए पेंशन सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "construction worker pension",
+            "labour pension",
+            "मजदूर पेंशन",
+            "गांधी पेंशन"
+        ],
+        "official_website": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "source_url": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 54
+    },
+    {
+        "name": "UP BOCW Death and Disability Assistance",
+        "name_hindi": "निर्माण कामगार मृत्यु एवं दिव्यांगता सहायता योजना",
+        "category": "disability",
+        "description": "Death or disability assistance under worker welfare rules.",
+        "description_hindi": "श्रमिक कल्याण नियमों के अनुसार मृत्यु या दिव्यांगता सहायता।",
+        "benefits": "Death or disability assistance under worker welfare rules.",
+        "benefits_hindi": "श्रमिक कल्याण नियमों के अनुसार मृत्यु या दिव्यांगता सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "worker death",
+            "worker disability",
+            "श्रमिक मृत्यु",
+            "कामगार दिव्यांगता"
+        ],
+        "official_website": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "source_url": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 55
+    },
+    {
+        "name": "UP BOCW Skill Development Technical Upgradation and Certification",
+        "name_hindi": "निर्माण श्रमिक कौशल विकास तकनीकी उन्नयन एवं प्रमाणन योजना",
+        "category": "employment",
+        "description": "Training and certification for qualifying construction workers.",
+        "description_hindi": "पात्र निर्माण श्रमिकों के लिए प्रशिक्षण और प्रमाणन।",
+        "benefits": "Training and certification for qualifying construction workers.",
+        "benefits_hindi": "पात्र निर्माण श्रमिकों के लिए प्रशिक्षण और प्रमाणन।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "construction worker training",
+            "श्रमिक कौशल",
+            "कामगार प्रशिक्षण"
+        ],
+        "official_website": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "source_url": "https://www.vidhanparishad.up.gov.in/question-answer",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 56
+    },
+    {
+        "name": "UP Interfaith Marriage Incentive Scheme",
+        "name_hindi": "उत्तर प्रदेश अन्तर्धार्मिक विवाह प्रोत्साहन योजना",
+        "category": "social_welfare",
+        "description": "Incentive for qualifying interfaith married couples.",
+        "description_hindi": "पात्र अंतर्धार्मिक विवाहित दंपतियों के लिए प्रोत्साहन।",
+        "benefits": "Incentive for qualifying interfaith married couples.",
+        "benefits_hindi": "पात्र अंतर्धार्मिक विवाहित दंपतियों के लिए प्रोत्साहन।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "interfaith marriage",
+            "अंतर्धार्मिक विवाह",
+            "अन्तर्धार्मिक विवाह"
+        ],
+        "official_website": "https://integration.up.gov.in/Interfaith-Marriage-Incentive-Scheme.aspx",
+        "source_url": "https://integration.up.gov.in/Interfaith-Marriage-Incentive-Scheme.aspx",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 57
+    },
+    {
+        "name": "UP Artificial Limbs and Assistive Devices Scheme",
+        "name_hindi": "उत्तर प्रदेश कृत्रिम अंग एवं सहायक उपकरण योजना",
+        "category": "disability",
+        "description": "Assistive devices for eligible people with certified disabilities.",
+        "description_hindi": "पात्र प्रमाणित दिव्यांगजनों के लिए सहायक उपकरण।",
+        "benefits": "Assistive devices for eligible people with certified disabilities.",
+        "benefits_hindi": "पात्र प्रमाणित दिव्यांगजनों के लिए सहायक उपकरण।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "artificial limb",
+            "wheelchair",
+            "hearing aid",
+            "कृत्रिम अंग",
+            "व्हीलचेयर",
+            "सहायक उपकरण"
+        ],
+        "official_website": "https://hamirpur.nic.in/hi/handicap-welfare-department/",
+        "source_url": "https://hamirpur.nic.in/hi/handicap-welfare-department/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 58
+    },
+    {
+        "name": "ADIP Scheme",
+        "name_hindi": "दिव्यांगजनों को सहायक उपकरण प्रदान करने की एडीआईपी योजना",
+        "category": "disability",
+        "description": "Aids and appliances for eligible persons with disabilities.",
+        "description_hindi": "पात्र दिव्यांगजनों को सहायक उपकरण उपलब्ध कराने की योजना।",
+        "benefits": "Aids and appliances for eligible persons with disabilities.",
+        "benefits_hindi": "पात्र दिव्यांगजनों को सहायक उपकरण उपलब्ध कराने की योजना।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "adip",
+            "assistive devices",
+            "wheelchair",
+            "दिव्यांग उपकरण",
+            "कृत्रिम अंग"
+        ],
+        "official_website": "https://depwd.gov.in/en/adip/",
+        "source_url": "https://depwd.gov.in/en/adip/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 59
+    },
+    {
+        "name": "UP OBC Shadi Anudan",
+        "name_hindi": "उत्तर प्रदेश पिछड़ा वर्ग शादी अनुदान योजना",
+        "category": "women",
+        "description": "Marriage grant for eligible OBC families.",
+        "description_hindi": "पात्र पिछड़ा वर्ग परिवारों के लिए शादी अनुदान।",
+        "benefits": "Marriage grant for eligible OBC families.",
+        "benefits_hindi": "पात्र पिछड़ा वर्ग परिवारों के लिए शादी अनुदान।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "shadi anudan",
+            "obc marriage",
+            "शादी अनुदान",
+            "पिछड़ा वर्ग विवाह"
+        ],
+        "official_website": "https://meerut.nic.in/shadi-anudan-for-other-backward-classes-by-backward-class-welfare-department/",
+        "source_url": "https://meerut.nic.in/shadi-anudan-for-other-backward-classes-by-backward-class-welfare-department/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 60
+    },
+    {
+        "name": "PM KUSUM",
+        "name_hindi": "प्रधानमंत्री किसान ऊर्जा सुरक्षा एवं उत्थान महाभियान",
+        "category": "farmer",
+        "description": "Solar-powered agricultural irrigation and related energy support.",
+        "description_hindi": "कृषि सिंचाई के लिए सौर ऊर्जा और संबंधित सहायता।",
+        "benefits": "Solar-powered agricultural irrigation and related energy support.",
+        "benefits_hindi": "कृषि सिंचाई के लिए सौर ऊर्जा और संबंधित सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "pm kusum",
+            "solar pump",
+            "irrigation",
+            "कुसुम",
+            "सोलर पंप",
+            "सिंचाई",
+            "ਸਿੰਚਾਈ"
+        ],
+        "official_website": "https://pmkusum.up.gov.in/",
+        "source_url": "https://pmkusum.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 61
+    },
+    {
+        "name": "Kisan Credit Card",
+        "name_hindi": "किसान क्रेडिट कार्ड",
+        "category": "farmer",
+        "description": "Institutional credit for eligible agricultural and allied activities.",
+        "description_hindi": "पात्र कृषि एवं संबंधित कार्यों के लिए बैंक ऋण।",
+        "benefits": "Access to bank credit for eligible agricultural cultivation and related requirements. Loan limits and applicable interest support depend on current banking and scheme rules. This is not the PM-KISAN cash assistance scheme.",
+        "benefits_hindi": "पात्र खेती और संबंधित आवश्यकताओं के लिए बैंक ऋण सुविधा। ऋण सीमा और ब्याज सहायता वर्तमान बैंकिंग तथा योजना नियमों पर निर्भर है। यह पीएम किसान की नकद सहायता योजना से अलग है।",
+        "eligibility": "Eligible owner cultivators, tenant farmers, sharecroppers and applicable farmer groups, subject to lender and activity requirements.",
+        "eligibility_hindi": "पात्र भूमिधारक किसान, किरायेदार किसान, बटाईदार और लागू किसान समूह। ऋणदाता और गतिविधि संबंधी नियम लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Contact a bank providing Kisan Credit Cards.",
+            "Explain your agricultural activity and credit requirement.",
+            "Submit the required identity and cultivation evidence.",
+            "Complete bank credit assessment.",
+            "Use sanctioned credit according to the loan terms."
+        ],
+        "application_steps_hindi": [
+            "किसान क्रेडिट कार्ड देने वाले बैंक से संपर्क करें।",
+            "अपनी कृषि गतिविधि और ऋण आवश्यकता बताएं।",
+            "आवश्यक पहचान और खेती संबंधी प्रमाण जमा करें।",
+            "बैंक की ऋण जांच पूरी करें।",
+            "स्वीकृत ऋण का निर्धारित शर्तों के अनुसार उपयोग करें।"
+        ],
+        "keywords": [
+            "kcc",
+            "farm loan",
+            "crop loan",
+            "किसान क्रेडिट कार्ड",
+            "खेती ऋण",
+            "ਕਿਸਾਨ ਕਰਜ਼ਾ"
+        ],
+        "official_website": "https://fasalrin.gov.in/eligibility",
+        "source_url": "https://fasalrin.gov.in/eligibility",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation.",
+        "id": 62,
+        "source_reviewed_on": "2026-12-15",
+        "field_sources": {
+            "benefits": {
+                "url": "https://fasalrin.gov.in/eligibility",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://fasalrin.gov.in/eligibility",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://fasalrin.gov.in/eligibility",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://fasalrin.gov.in/eligibility",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://fasalrin.gov.in/eligibility",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://fasalrin.gov.in/eligibility",
+                "review_date": "2026-12-15"
+            }
+        }
+    },
+    {
+        "name": "PM Kisan Maandhan Yojana",
+        "name_hindi": "प्रधानमंत्री किसान मानधन योजना",
+        "category": "pension",
+        "description": "Contribution-based retirement security for qualifying farmers.",
+        "description_hindi": "पात्र किसानों के लिए अंशदान आधारित वृद्धावस्था सुरक्षा।",
+        "benefits": "Minimum assured pension of Rs. 3,000 per month after attaining 60 years, subject to applicable contributions and enrollment conditions.",
+        "benefits_hindi": "लागू अंशदान और पंजीकरण शर्तों के अनुसार 60 वर्ष की आयु के बाद न्यूनतम 3,000 रुपये मासिक पेंशन।",
+        "eligibility": "Eligible small and marginal farmers aged 18 to 40 with cultivable landholdings up to two hectares, subject to official land records and exclusion rules.",
+        "eligibility_hindi": "18 से 40 वर्ष के पात्र लघु और सीमांत किसान जिनके पास दो हेक्टेयर तक खेती योग्य भूमि है। आधिकारिक भूमि रिकॉर्ड और अपात्रता नियम लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Check age and landholding eligibility.",
+            "Contact the authorised pension enrollment facility or CSC.",
+            "Complete official identity and land verification.",
+            "Complete the prescribed pension contribution arrangements."
+        ],
+        "application_steps_hindi": [
+            "आयु और भूमि संबंधी पात्रता जांचें।",
+            "अधिकृत पेंशन पंजीकरण केंद्र या जन सेवा केंद्र जाएं।",
+            "आधिकारिक पहचान और भूमि सत्यापन पूरा करें।",
+            "निर्धारित पेंशन अंशदान की व्यवस्था पूरी करें।"
+        ],
+        "keywords": [
+            "kisan maandhan",
+            "farmer pension",
+            "किसान मानधन",
+            "किसान पेंशन"
+        ],
+        "official_website": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2042244&lang=1&reg=3",
+        "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309204&lang=1&reg=3",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation.",
+        "id": 63,
+        "source_reviewed_on": "2026-12-15",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309204&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309204&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309204&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309204&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309204&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309204&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            }
+        }
+    },
+    {
+        "name": "PM Matsya Sampada Yojana",
+        "name_hindi": "प्रधानमंत्री मत्स्य संपदा योजना",
+        "category": "farmer",
+        "description": "Fisheries development and component-specific assistance.",
+        "description_hindi": "मत्स्य क्षेत्र का विकास और घटक आधारित सहायता।",
+        "benefits": "Fisheries development and component-specific assistance.",
+        "benefits_hindi": "मत्स्य क्षेत्र का विकास और घटक आधारित सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "pmmsy",
+            "fish farming",
+            "fisheries",
+            "मछली पालन",
+            "मत्स्य संपदा"
+        ],
+        "official_website": "https://pmmsy.dof.gov.in/",
+        "source_url": "https://pmmsy.dof.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 64
+    },
+    {
+        "name": "PM Matsya Kisan Samridhi Sah Yojana",
+        "name_hindi": "प्रधानमंत्री मत्स्य किसान समृद्धि सह योजना",
+        "category": "farmer",
+        "description": "Formalisation, finance and eligible fisheries enterprise support.",
+        "description_hindi": "मत्स्य क्षेत्र में औपचारिक पंजीकरण, वित्त और पात्र उद्यमों की सहायता।",
+        "benefits": "Formalisation, finance and eligible fisheries enterprise support.",
+        "benefits_hindi": "मत्स्य क्षेत्र में औपचारिक पंजीकरण, वित्त और पात्र उद्यमों की सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "pm mkssy",
+            "fish insurance",
+            "मत्स्य किसान",
+            "मछली बीमा"
+        ],
+        "official_website": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-matsya-kisan-samridhi-sah-yojana-pm-mkssy-a-central-sector-sub-scheme-under-the-pradhan-mantri-matsya-sampada-for-the-fisheries-sector-micro-and-small-enterprises/",
+        "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-matsya-kisan-samridhi-sah-yojana-pm-mkssy-a-central-sector-sub-scheme-under-the-pradhan-mantri-matsya-sampada-for-the-fisheries-sector-micro-and-small-enterprises/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 65
+    },
+    {
+        "name": "National Means cum Merit Scholarship Scheme",
+        "name_hindi": "राष्ट्रीय साधन सह मेधा छात्रवृत्ति योजना",
+        "category": "student",
+        "description": "Scholarships to help qualifying school students continue secondary education.",
+        "description_hindi": "पात्र स्कूली विद्यार्थियों को माध्यमिक शिक्षा जारी रखने के लिए छात्रवृत्ति।",
+        "benefits": "Scholarship of Rs. 12,000 per year for eligible students selected in Class IX, renewable through Classes X to XII under academic requirements.",
+        "benefits_hindi": "कक्षा 9 में चयनित पात्र विद्यार्थियों को 12,000 रुपये वार्षिक छात्रवृत्ति। शैक्षणिक शर्तों के अनुसार कक्षा 10 से 12 तक नवीनीकरण संभव है।",
+        "eligibility": "Parental annual income up to Rs. 3.5 lakh. Students must meet eligible school conditions and qualify in the selection examination. Normally at least 55 percent marks in Class VII are required, with five percentage points relaxation for SC/ST candidates.",
+        "eligibility_hindi": "माता-पिता की वार्षिक आय 3.5 लाख रुपये तक। पात्र विद्यालय और चयन परीक्षा की शर्तें पूरी करनी होंगी। सामान्यतः कक्षा 7 में कम से कम 55 प्रतिशत अंक आवश्यक हैं, अनुसूचित जाति और जनजाति के लिए 5 प्रतिशत अंक की छूट है।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Contact the school about the state selection examination.",
+            "Complete the selection process.",
+            "Register on the National Scholarship Portal.",
+            "Complete One-Time Registration.",
+            "Submit the scholarship or renewal application.",
+            "Complete school and district verification."
+        ],
+        "application_steps_hindi": [
+            "राज्य चयन परीक्षा के लिए विद्यालय से संपर्क करें।",
+            "चयन प्रक्रिया पूरी करें।",
+            "राष्ट्रीय छात्रवृत्ति पोर्टल पर पंजीकरण करें।",
+            "वन टाइम रजिस्ट्रेशन पूरा करें।",
+            "छात्रवृत्ति या नवीनीकरण आवेदन जमा करें।",
+            "विद्यालय और जिला सत्यापन पूरा करें।"
+        ],
+        "keywords": [
+            "nmmss",
+            "nmms",
+            "school scholarship",
+            "मेधा छात्रवृत्ति",
+            "स्कूल छात्रवृत्ति"
+        ],
+        "official_website": "https://www.india.gov.in/category/education-learning/subcategory/school-education/details/national-means-cum-merit-scholarship-scheme",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation.",
+        "id": 66,
+        "deadline": "For academic year 2026-27, the published application deadline was November 15, 2026. It has passed. Future application dates require a new official notification.",
+        "deadline_hindi": "शैक्षणिक वर्ष 2026-27 की प्रकाशित आवेदन अंतिम तिथि 15 नवंबर 2026 थी, जो बीत चुकी है। आगे की आवेदन तिथियों के लिए नई आधिकारिक सूचना देखें।",
+        "source_reviewed_on": "2026-12-15",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "deadline": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            },
+            "deadline_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&lang=1&reg=3",
+                "review_date": "2026-12-15"
+            }
+        }
+    },
+    {
+        "name": "PM POSHAN",
+        "name_hindi": "प्रधानमंत्री पोषण शक्ति निर्माण योजना",
+        "category": "food",
+        "description": "Cooked school meals for eligible pupils.",
+        "description_hindi": "पात्र स्कूली बच्चों के लिए पका हुआ भोजन।",
+        "benefits": "One cooked nutritious meal on school working days for eligible children. This is a school nutrition benefit rather than an individual cash scholarship.",
+        "benefits_hindi": "पात्र बच्चों को विद्यालय के कार्यदिवसों में एक पका हुआ पौष्टिक भोजन। यह विद्यालय पोषण सहायता है, व्यक्तिगत नकद छात्रवृत्ति नहीं।",
+        "eligibility": "Eligible children in Bal Vatika and Classes I to VIII of government and government-aided schools.",
+        "eligibility_hindi": "सरकारी और सरकारी सहायता प्राप्त विद्यालयों की बाल वाटिका तथा कक्षा 1 से 8 तक के पात्र बच्चे।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Confirm enrollment in an eligible school.",
+            "Contact school administration regarding meal availability.",
+            "Receive the benefit through the school programme."
+        ],
+        "application_steps_hindi": [
+            "पात्र विद्यालय में नामांकन की पुष्टि करें।",
+            "भोजन सुविधा के लिए विद्यालय प्रशासन से संपर्क करें।",
+            "विद्यालय कार्यक्रम के माध्यम से लाभ प्राप्त करें।"
+        ],
+        "keywords": [
+            "pm poshan",
+            "mid day meal",
+            "school meal",
+            "मध्याह्न भोजन",
+            "स्कूल भोजन"
+        ],
+        "official_website": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=1&reg=3",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=1&reg=48",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation.",
+        "id": 67,
+        "source_reviewed_on": "2026-12-15",
+        "field_sources": {
+            "benefits": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=1&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=1&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=1&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=1&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=1&reg=48",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290055&lang=1&reg=48",
+                "review_date": "2026-12-15"
+            }
+        }
+    },
+    {
+        "name": "National Career Service",
+        "name_hindi": "राष्ट्रीय करियर सेवा",
+        "category": "employment",
+        "description": "Job search, career guidance and employment services.",
+        "description_hindi": "नौकरी खोज, करियर मार्गदर्शन और रोजगार सेवाएं।",
+        "benefits": [
+            "Free job search and employment-related services.",
+            "Job matching and career information.",
+            "Career counselling and job fair information.",
+            "No guarantee of employment."
+        ],
+        "benefits_hindi": [
+            "निःशुल्क नौकरी खोज और रोजगार संबंधी सेवाएं।",
+            "उपयुक्त नौकरियों और करियर की जानकारी।",
+            "करियर मार्गदर्शन और रोजगार मेले की जानकारी।",
+            "नौकरी मिलने की गारंटी नहीं।"
+        ],
+        "eligibility": "Job seekers and citizens seeking career-related services, subject to the requirements of individual vacancies and services.",
+        "eligibility_hindi": "नौकरी खोजने वाले और करियर संबंधी सेवाएं चाहने वाले नागरिक। प्रत्येक नौकरी और सेवा की अलग पात्रता लागू होती है।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Visit ncs.gov.in.",
+            "Register as a job seeker.",
+            "Complete your profile.",
+            "Search for relevant vacancies and career services.",
+            "Apply according to the employer requirements."
+        ],
+        "application_steps_hindi": [
+            "ncs.gov.in खोलें।",
+            "नौकरी चाहने वाले व्यक्ति के रूप में पंजीकरण करें।",
+            "अपना प्रोफाइल पूरा करें।",
+            "संबंधित नौकरी और करियर सेवाएं खोजें।",
+            "नियोक्ता की आवश्यकताओं के अनुसार आवेदन करें।"
+        ],
+        "keywords": [
+            "ncs",
+            "job search",
+            "career guidance",
+            "नौकरी",
+            "रोजगार मेला",
+            "ਨੌਕਰੀ"
+        ],
+        "official_website": "https://ncs.gov.in/",
+        "source_url": "https://ncs.gov.in/",
+        "record_type": "service",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Selected information has been expanded using published references. Application availability, complete document lists, current rules and individual eligibility require official confirmation.",
+        "id": 68,
+        "helpline": "1514",
+        "helpline_hindi": "1514",
+        "source_reviewed_on": "2026-12-15",
+        "field_sources": {
+            "benefits": {
+                "url": "https://ncs.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "benefits_hindi": {
+                "url": "https://ncs.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "eligibility": {
+                "url": "https://ncs.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "eligibility_hindi": {
+                "url": "https://ncs.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "application_steps": {
+                "url": "https://ncs.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "application_steps_hindi": {
+                "url": "https://ncs.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "helpline": {
+                "url": "https://ncs.gov.in/",
+                "review_date": "2026-12-15"
+            },
+            "helpline_hindi": {
+                "url": "https://ncs.gov.in/",
+                "review_date": "2026-12-15"
+            }
+        }
+    },
+    {
+        "name": "Deendayal Antyodaya Yojana National Rural Livelihoods Mission",
+        "name_hindi": "दीनदयाल अंत्योदय योजना राष्ट्रीय ग्रामीण आजीविका मिशन",
+        "category": "employment",
+        "description": "Rural livelihood support through community institutions.",
+        "description_hindi": "सामुदायिक संस्थाओं के माध्यम से ग्रामीण आजीविका सहायता।",
+        "benefits": "Rural livelihood support through community institutions.",
+        "benefits_hindi": "सामुदायिक संस्थाओं के माध्यम से ग्रामीण आजीविका सहायता।",
+        "eligibility": "Detailed eligibility has not yet been verified. Check the government source. Do not assume eligibility from category alone.",
+        "eligibility_hindi": "विस्तृत पात्रता अभी सत्यापित नहीं है। सरकारी स्रोत से पुष्टि करें।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [],
+        "application_steps_hindi": [],
+        "keywords": [
+            "day nrlm",
+            "shg",
+            "self help group",
+            "स्वयं सहायता समूह",
+            "आजीविका",
+            "महिला समूह"
+        ],
+        "official_website": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294301&lang=2&reg=48",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294301&lang=2&reg=48",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "discovery_level",
+        "verification_note": "Current eligibility, benefits, documents and application availability require verification. Empty document lists mean information is missing, not that no documents are required.",
+        "id": 69
+    },
+    {
+        "name": "Swami Vivekananda Yuva Sashaktikaran Yojana (DigiShakti)",
+        "name_hindi": "स्वामी विवेकानंद युवा सशक्तीकरण योजना (डिजिशक्ति)",
+        "category": "student",
+        "description": "Free tablets or smartphones for eligible students under the Uttar Pradesh device distribution programme.",
+        "description_hindi": "उत्तर प्रदेश की योजना के अंतर्गत पात्र विद्यार्थियों को निःशुल्क टैबलेट या स्मार्टफोन वितरण।",
+        "benefits": "Free tablet or smartphone distribution to eligible students according to institution verification and government allocation.",
+        "benefits_hindi": "संस्थान सत्यापन और सरकारी आवंटन के अनुसार पात्र विद्यार्थियों को निःशुल्क टैबलेट या स्मार्टफोन।",
+        "eligibility": "Students enrolled in covered education or training programmes in Uttar Pradesh, subject to institutional verification and scheme rules.",
+        "eligibility_hindi": "उत्तर प्रदेश में योजना के अंतर्गत शामिल शिक्षा या प्रशिक्षण कार्यक्रमों में नामांकित विद्यार्थी। संस्थान सत्यापन और योजना के नियम लागू हैं।",
+        "documents": [],
+        "documents_hindi": [],
+        "application_steps": [
+            "Contact your college DigiShakti coordinator.",
+            "Confirm that the institution has uploaded your student details.",
+            "Open the official DigiShakti portal.",
+            "Follow the applicable student verification process.",
+            "Contact your institution for distribution information."
+        ],
+        "application_steps_hindi": [
+            "अपने कॉलेज के डिजिशक्ति समन्वयक से संपर्क करें।",
+            "सुनिश्चित करें कि संस्थान ने आपका विद्यार्थी विवरण अपलोड किया है।",
+            "आधिकारिक डिजिशक्ति पोर्टल खोलें।",
+            "लागू विद्यार्थी सत्यापन प्रक्रिया पूरी करें।",
+            "वितरण की जानकारी के लिए संस्थान से संपर्क करें।"
+        ],
+        "keywords": [
+            "digishakti",
+            "tablet",
+            "free tablet",
+            "tablet yojana",
+            "smartphone",
+            "free smartphone",
+            "swami vivekananda",
+            "टैबलेट",
+            "टेबलेट",
+            "टेबलेट योजना",
+            "टैबलेट योजना",
+            "फ्री टैबलेट",
+            "स्मार्टफोन",
+            "डिजिशक्ति",
+            "विवेकानंद",
+            "ਟੈਬਲੇਟ"
+        ],
+        "official_website": "https://digishakti.up.gov.in/",
+        "source_url": "https://digishakti.up.gov.in/",
+        "record_type": "scheme",
+        "coverage": "Uttar Pradesh / applicable central programme",
+        "verification_required": true,
+        "documents_verified": false,
+        "eligibility_verified": false,
+        "application_status": "not_verified",
+        "data_status": "partially_enriched",
+        "verification_note": "Available details have been expanded. Current rules, missing fields and individual eligibility may require further verification.",
+        "id": 70,
+        "offline_application": "Contact the nodal officer at your institution.",
+        "offline_application_hindi": "अपने शिक्षण संस्थान के नोडल अधिकारी से संपर्क करें।",
+        "deadline": "Distribution dates depend on institutional and government schedules.",
+        "deadline_hindi": "वितरण की तारीख संस्थान और सरकारी कार्यक्रम पर निर्भर करती है।",
+        "source_reviewed_on": "2026-12-15"
+    }
+]

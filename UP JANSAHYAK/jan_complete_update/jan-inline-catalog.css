@@ -1,0 +1,43 @@
+/* Same-page directory; isolated from other sections. */
+#janFullCatalog[hidden],.jan-catalog-hidden {display:none!important}
+#janFullCatalog.jc {box-sizing:border-box;max-width:1440px;width:100%;margin:24px auto;padding:clamp(12px,3vw,34px);color:var(--text,#172b43);background:var(--background,#f5f7fa);font-family:inherit;scroll-margin-top:var(--jan-catalog-offset,150px)}
+#janFullCatalog *,#janFullCatalog *::before,#janFullCatalog *::after{box-sizing:border-box}
+#janFullCatalog .jc-header{padding:20px 22px;margin-bottom:18px;border-radius:16px;background:linear-gradient(115deg,#fff0db,#fff 55%,#e3f5e8);color:#102c4c;text-align:left;border:1px solid #e0e6ed}
+#janFullCatalog .jc-eyebrow{font-weight:700;color:#166534;font-size:.82rem;letter-spacing:.04em}
+#janFullCatalog .jc-title{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25;margin:8px 0;color:inherit}
+#janFullCatalog .jc-description{margin:0;color:inherit}
+#janFullCatalog .jc-tools{display:grid;grid-template-columns:minmax(180px,2fr) repeat(2,minmax(120px,1fr)) auto auto;gap:10px;align-items:center;margin:14px 0}
+#janFullCatalog .jc-search-wrap{display:flex;align-items:center;gap:8px;min-width:0;border:1px solid var(--border,#dfe6ed);background:var(--surface,#fff);border-radius:10px;padding:0 10px}
+#janFullCatalog .jc-search{width:100%;min-width:0;border:0!important;background:transparent!important;padding:12px 4px!important;color:inherit!important}
+#janFullCatalog select,#janFullCatalog .jc-tools button{min-width:0;min-height:42px;white-space:normal;border:1px solid var(--border,#dfe6ed);border-radius:9px;background:var(--surface,#fff);color:var(--text,#172b43);padding:8px;font:inherit}
+#janFullCatalog .jc-categories{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+#janFullCatalog .jc-category{font:inherit;font-size:.85rem;background:var(--surface,#fff);color:var(--text,#172b43);border:1px solid var(--border,#dfe6ed);border-radius:30px;padding:8px 13px;cursor:pointer}
+#janFullCatalog .jc-category:is(.active,[aria-pressed=true]){background:#126a40;color:white;border-color:#126a40}
+#janFullCatalog .jc-result-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0}
+#janFullCatalog .jc-result-count{font-weight:600;color:var(--muted,#526477);margin:0}
+#janFullCatalog .jc-result-bar a[href*="all-schemes.html"]{display:none!important}
+#janFullCatalog .jc-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important;align-items:stretch}
+#janFullCatalog .jc-item{display:flex!important;flex-direction:column;min-width:0;padding:0!important;border:1px solid var(--border,#dfe6ed);border-radius:14px!important;overflow:hidden;background:var(--surface,#fff)!important;color:var(--text,#172b43)!important;box-shadow:0 4px 15px #102c4c0d}
+#janFullCatalog .jc-item>.jc-image,#janFullCatalog .jc-item>.jp-photo{display:block!important;margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;height:auto!important;background:#dce9e3}
+#janFullCatalog .jc-item:has(>.jc-image)>.jp-photo{display:none!important}
+#janFullCatalog .jc-image img{display:block;width:100%;height:100%;object-fit:cover}
+#janFullCatalog .jc-image-credit{position:absolute;bottom:5px;left:5px;max-width:95%;border-radius:5px;background:#102c4cdd;color:#fff;padding:3px 7px;font-size:.68rem;text-decoration:none}
+#janFullCatalog .jc-body{display:flex;flex-direction:column;gap:7px;padding:13px;flex:1;min-width:0}
+#janFullCatalog .jc-tag{align-self:flex-start;padding:4px 8px;border-radius:5px;background:#e3f4e8;color:#14532d;font-size:.75rem;font-weight:700}
+#janFullCatalog .jc-item h3{font-size:1rem;line-height:1.3;margin:0;color:inherit;overflow-wrap:anywhere}
+#janFullCatalog .jc-item p{font-size:.86rem;line-height:1.5;margin:0;overflow-wrap:anywhere;color:var(--muted,#526477)}
+#janFullCatalog .jc-description-short{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#janFullCatalog .jc-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:8px}
+#janFullCatalog .jc-actions button,#janFullCatalog .jc-pagination button,#janFullCatalog .jc-close-inline{font:inherit;font-size:.82rem;font-weight:650;padding:9px 10px;min-height:40px;border:1px solid #147446;border-radius:8px;cursor:pointer;background:var(--surface,#fff);color:var(--text,#172b43)}
+#janFullCatalog .jc-actions .jc-primary,#janFullCatalog .jc-pagination [aria-current=page]{background:#126a40;color:#fff}
+#janFullCatalog .jc-actions button{flex:1 1 auto;white-space:normal}
+#janFullCatalog .jc-pagination{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:22px}
+#janFullCatalog .jc-pagination button:disabled{opacity:.45;cursor:default}
+#janFullCatalog .jc-page-info,#janFullCatalog .jc-disclaimer{font-size:.8rem;text-align:center;color:var(--muted,#526477)}
+#janFullCatalog :is(.jc-empty,.jc-error){grid-column:1/-1;text-align:center;padding:28px}
+body.dark #janFullCatalog .jc-header,body.dark-mode #janFullCatalog .jc-header,html.jp-dark #janFullCatalog .jc-header,[data-theme=dark] #janFullCatalog .jc-header{background:linear-gradient(120deg,#182f4e,#123c33);color:#fff;border-color:#34506a}
+body.dark #janFullCatalog .jc-eyebrow,body.dark-mode #janFullCatalog .jc-eyebrow,html.jp-dark #janFullCatalog .jc-eyebrow{color:#a7f3d0}
+@media(max-width:1100px){#janFullCatalog .jc-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}#janFullCatalog .jc-tools{grid-template-columns:repeat(2,minmax(0,1fr))}#janFullCatalog .jc-search-wrap{grid-column:1/-1}}
+@media(max-width:700px){#janFullCatalog .jc-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}#janFullCatalog .jc-body{padding:9px}#janFullCatalog .jc-item h3{font-size:.92rem}#janFullCatalog .jc-item p{font-size:.79rem}#janFullCatalog .jc-actions button{font-size:.75rem;padding:7px 5px}#janFullCatalog .jc-header{padding:15px}#janFullCatalog .jc-category{font-size:.78rem;padding:7px 10px}}
+@media(max-width:350px){#janFullCatalog .jc-grid{grid-template-columns:1fr!important}}
+.jan-inline-entry{display:flex;justify-content:center;padding:20px 12px}.jan-inline-entry button{background:#126a40;color:white;border:0;border-radius:10px;padding:13px 24px;font:inherit;font-weight:700;cursor:pointer}.jan-inline-entry button:focus-visible,#janFullCatalog button:focus-visible{outline:3px solid #e98a27;outline-offset:3px}

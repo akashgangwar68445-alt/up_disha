@@ -1,0 +1,989 @@
+/* ==========================================
+   UP JANSAHAYAK - PREMIUM SCHEME CATALOG
+   ALL SCHEMES | LIGHT & DARK | RESPONSIVE
+========================================== */
+
+/* ================= MAIN CATALOG ================= */
+
+#janFullCatalog.jc {
+    width: 100%;
+    max-width: 1380px;
+    margin: 20px auto;
+    padding: 30px 24px;
+    color: var(--text, #172b43);
+    scroll-margin-top: 150px;
+    box-sizing: border-box;
+}
+
+#janFullCatalog * {
+    box-sizing: border-box;
+}
+
+/* ================= CATALOG HEADER ================= */
+
+#janFullCatalog .jc-header {
+    position: relative;
+    overflow: hidden;
+    padding: 25px 28px;
+    margin-bottom: 20px;
+
+    background: linear-gradient(
+        120deg,
+        #fff1df,
+        #ffffff 50%,
+        #e4f5e8
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+#janFullCatalog .jc-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #ff9933 0% 33.33%,
+        #ffffff 33.33% 66.66%,
+        #138808 66.66% 100%
+    );
+}
+
+#janFullCatalog .jc-eyebrow {
+    display: inline-block;
+    font-size: .78rem;
+    font-weight: 750;
+    letter-spacing: 1.2px;
+    color: #08743e;
+    text-transform: uppercase;
+}
+
+#janFullCatalog .jc-title {
+    color: #102c4c;
+    font-size: clamp(1.5rem, 3vw, 2.3rem);
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 7px 0 10px;
+}
+
+#janFullCatalog .jc-description {
+    color: #526477;
+    font-size: .92rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ================= DARK MODE HEADER ================= */
+
+body.dark #janFullCatalog .jc-header {
+    background: linear-gradient(
+        120deg,
+        #10243e,
+        #19364c,
+        #164137
+    );
+}
+
+body.dark #janFullCatalog .jc-title {
+    color: #edf4ff;
+}
+
+body.dark #janFullCatalog .jc-eyebrow {
+    color: #7ae0a6;
+}
+
+body.dark #janFullCatalog .jc-description {
+    color: #c4d4e8;
+}
+
+/* ================= SEARCH TOOLBAR ================= */
+
+#janFullCatalog .jc-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 10px;
+    padding: 15px;
+    margin: 15px 0;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+#janFullCatalog .jc-search-wrap {
+    display: flex;
+    align-items: center;
+    flex: 2 1 250px;
+    min-width: 0;
+    gap: 9px;
+
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0 12px;
+}
+
+#janFullCatalog .jc-search-wrap:focus-within {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px #13834b18;
+}
+
+#janFullCatalog .jc-search-icon {
+    flex-shrink: 0;
+    font-size: 1.1rem;
+}
+
+#janFullCatalog .jc-search {
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+
+    padding: 12px 5px;
+
+    background: transparent !important;
+    color: var(--text);
+    border: none !important;
+    outline: none;
+    box-shadow: none;
+}
+
+#janFullCatalog .jc-search::placeholder {
+    color: var(--muted);
+}
+
+#janFullCatalog .jc-tools select {
+    flex: 1 1 145px;
+    min-width: 0;
+    padding: 11px 12px;
+
+    background: var(--background);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+#janFullCatalog .jc-tools .btn {
+    min-height: 44px;
+    font-size: .8rem;
+    white-space: normal;
+}
+
+/* ================= CATEGORY FILTERS ================= */
+
+#janFullCatalog .jc-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0;
+}
+
+#janFullCatalog .jc-category {
+    min-height: 38px;
+    padding: 8px 15px;
+
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+
+    font-size: .8rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition:
+        background .2s,
+        color .2s,
+        border-color .2s,
+        transform .2s;
+}
+
+#janFullCatalog .jc-category:hover {
+    color: var(--green);
+    border-color: var(--green);
+    transform: translateY(-2px);
+}
+
+#janFullCatalog .jc-category.active,
+#janFullCatalog .jc-category[aria-pressed="true"] {
+    background: #08743e;
+    border-color: #08743e;
+    color: white;
+    box-shadow: 0 4px 12px #08743e25;
+}
+
+/* ================= RESULT INFORMATION ================= */
+
+#janFullCatalog .jc-result-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 0;
+    margin-bottom: 15px;
+
+    border-bottom: 1px solid var(--border);
+    scroll-margin-top: 150px;
+}
+
+#janFullCatalog .jc-result-count {
+    margin: 0;
+    color: var(--muted);
+    font-weight: 650;
+    font-size: .88rem;
+}
+
+#janFullCatalog .jc-result-bar .btn {
+    font-size: .82rem;
+}
+
+/* Hide old separate-page link */
+
+#janFullCatalog .jc-result-bar
+a[href*="all-schemes.html"] {
+    display: none !important;
+}
+
+/* ================= SCHEME GRID ================= */
+
+#janFullCatalog .jc-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+    align-items: stretch;
+}
+
+/* ================= PREMIUM SCHEME CARD ================= */
+
+#janFullCatalog .jc-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+
+    background: var(--surface);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    overflow: hidden;
+    box-shadow: var(--shadow);
+
+    transition:
+        transform .25s,
+        box-shadow .25s,
+        border-color .25s;
+}
+
+#janFullCatalog .jc-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--green);
+}
+
+#janFullCatalog .jc-item:focus-within {
+    border-color: var(--green);
+}
+
+/* ================= SCHEME IMAGES ================= */
+
+#janFullCatalog .jc-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    margin: 0;
+    overflow: hidden;
+    background: var(--background);
+}
+
+#janFullCatalog .jc-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: transform .45s ease;
+}
+
+#janFullCatalog .jc-item:hover
+.jc-image img {
+    transform: scale(1.045);
+}
+
+/* ================= IMAGE LABEL ================= */
+
+#janFullCatalog .jc-image-credit,
+#janFullCatalog .jan-local-image-label {
+    position: absolute;
+    right: 7px;
+    bottom: 7px;
+    z-index: 2;
+
+    max-width: calc(100% - 14px);
+
+    padding: 4px 7px;
+
+    background: #08254be6;
+    color: white;
+
+    border-radius: 5px;
+    font-size: .62rem;
+    line-height: 1.4;
+}
+
+/* ================= IMAGE FALLBACK ================= */
+
+#janFullCatalog .photo-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+    min-height: 130px;
+    padding: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #e3f4e8,
+        #f2f6fa
+    );
+
+    color: #176b3e;
+
+    text-align: center;
+    font-size: .9rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+body.dark #janFullCatalog .photo-placeholder {
+    background: linear-gradient(
+        135deg,
+        #193d35,
+        #152b45
+    );
+
+    color: #b6ebcb;
+}
+
+/* ================= SCHEME CARD CONTENT ================= */
+
+#janFullCatalog .jc-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: flex-start;
+
+    min-width: 0;
+    padding: 16px;
+    gap: 8px;
+}
+
+#janFullCatalog .jc-tag {
+    display: inline-block;
+    align-self: flex-start;
+
+    max-width: 100%;
+
+    padding: 5px 10px;
+
+    background: #e0f3e7;
+    color: #096438;
+
+    border-radius: 20px;
+
+    font-size: .7rem;
+    font-weight: 750;
+
+    overflow-wrap: anywhere;
+}
+
+body.dark #janFullCatalog .jc-tag {
+    background: #214a3b;
+    color: #9ceabb;
+}
+
+#janFullCatalog .jc-item h3 {
+    width: 100%;
+    margin: 4px 0;
+
+    color: var(--text);
+
+    font-size: 1.08rem;
+    font-weight: 750;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+#janFullCatalog .jc-item p {
+    width: 100%;
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: .85rem;
+    line-height: 1.65;
+
+    overflow-wrap: anywhere;
+}
+
+#janFullCatalog .jc-description-short {
+    margin-bottom: 5px;
+}
+
+/* ================= VERIFICATION WARNING ================= */
+
+#janFullCatalog .jc-item .jc-warning {
+    padding: 8px 10px;
+
+    background: #fff3dc;
+    color: #914900;
+
+    border-left: 3px solid #ed8b24;
+    border-radius: 5px;
+
+    font-size: .74rem;
+    font-weight: 600;
+}
+
+body.dark #janFullCatalog .jc-item .jc-warning {
+    background: #49351e;
+    color: #ffd18c;
+}
+
+/* ================= SCHEME ACTIONS ================= */
+
+#janFullCatalog .jc-actions {
+    display: flex;
+    align-items: stretch;
+    flex-wrap: wrap;
+
+    width: 100%;
+    gap: 7px;
+
+    padding-top: 12px;
+    margin-top: auto;
+}
+
+#janFullCatalog .jc-actions .btn {
+    flex: 1 1 auto;
+    min-width: 0;
+
+    padding: 9px 11px;
+    border-radius: 8px;
+
+    font-size: .78rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+#janFullCatalog .jc-primary {
+    background: #08743e;
+    color: white;
+    border: 1px solid #08743e;
+}
+
+#janFullCatalog .jc-primary:hover {
+    background: #065c32;
+    border-color: #065c32;
+}
+
+#janFullCatalog .jc-secondary {
+    background: var(--background);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+#janFullCatalog .jc-secondary:hover {
+    border-color: var(--green);
+    color: var(--green);
+}
+
+/* ================= OFFICIAL PORTAL BUTTON ================= */
+
+#janFullCatalog .jc-actions
+a[target="_blank"] {
+    flex: 1 1 100%;
+
+    color: #245b9e;
+    background: #edf4ff;
+    border: 1px solid #cbdcf1;
+}
+
+#janFullCatalog .jc-actions
+a[target="_blank"]:hover {
+    background: #245b9e;
+    color: white;
+}
+
+body.dark #janFullCatalog .jc-actions
+a[target="_blank"] {
+    background: #1b3858;
+    color: #b4d8ff;
+    border-color: #365b80;
+}
+
+/* ================= PAGINATION ================= */
+
+#janFullCatalog .jc-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 7px;
+    margin-top: 30px;
+}
+
+#janFullCatalog .jc-pagination button {
+    min-width: 40px;
+    min-height: 40px;
+    padding: 8px 12px;
+
+    background: var(--surface);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    font-size: .85rem;
+    font-weight: 650;
+
+    cursor: pointer;
+
+    transition:
+        background .2s,
+        color .2s,
+        border-color .2s;
+}
+
+#janFullCatalog .jc-pagination
+button:hover:not(:disabled) {
+    border-color: var(--green);
+    color: var(--green);
+}
+
+#janFullCatalog .jc-pagination
+button.active,
+
+#janFullCatalog .jc-pagination
+button[aria-current="page"] {
+    background: #08743e;
+    color: white;
+    border-color: #08743e;
+}
+
+#janFullCatalog .jc-pagination
+button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+#janFullCatalog .jc-page-info {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    margin-top: 12px;
+}
+
+/* ================= EMPTY RESULT ================= */
+
+#janFullCatalog .jc-empty,
+#janFullCatalog .jc-error {
+    grid-column: 1 / -1;
+
+    padding: 40px 20px;
+
+    background: var(--surface);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+#janFullCatalog .jc-empty h3,
+#janFullCatalog .jc-error h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+#janFullCatalog .jc-empty p,
+#janFullCatalog .jc-error p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+/* ================= LOADING SKELETON ================= */
+
+#janFullCatalog .jc-skeleton {
+    overflow: hidden;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    box-shadow: var(--shadow);
+}
+
+#janFullCatalog .jc-skeleton-image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    background: linear-gradient(
+        90deg,
+        var(--border) 25%,
+        var(--background) 50%,
+        var(--border) 75%
+    );
+
+    background-size: 200% 100%;
+
+    animation: catalogShimmer 1.5s infinite;
+}
+
+#janFullCatalog .jc-skeleton-body {
+    padding: 16px;
+}
+
+#janFullCatalog .jc-skeleton-line {
+    width: 100%;
+    height: 12px;
+    margin: 12px 0;
+
+    border-radius: 8px;
+
+    background: linear-gradient(
+        90deg,
+        var(--border) 25%,
+        var(--background) 50%,
+        var(--border) 75%
+    );
+
+    background-size: 200% 100%;
+
+    animation: catalogShimmer 1.5s infinite;
+}
+
+#janFullCatalog .jc-skeleton-line.short {
+    width: 40%;
+}
+
+#janFullCatalog .jc-skeleton-line.medium {
+    width: 70%;
+}
+
+@keyframes catalogShimmer {
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+/* ================= DISCLAIMER ================= */
+
+#janFullCatalog .jc-disclaimer {
+    padding: 14px 17px;
+    margin: 20px 0 0;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-left: 4px solid #f28c28;
+    border-radius: 8px;
+
+    color: var(--muted);
+
+    font-size: .76rem;
+    line-height: 1.6;
+}
+
+/* ================= PREVENT DUPLICATE SCHEMES ================= */
+
+body.jan-catalog-active #schemes {
+    display: none !important;
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+#janFullCatalog button:focus-visible,
+#janFullCatalog a:focus-visible,
+#janFullCatalog input:focus-visible,
+#janFullCatalog select:focus-visible {
+    outline: 3px solid #f28c28;
+    outline-offset: 3px;
+}
+
+/* ================= LARGE TABLET ================= */
+
+@media (max-width: 1100px) {
+
+    #janFullCatalog .jc-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 14px;
+    }
+
+    #janFullCatalog .jc-body {
+        padding: 13px;
+    }
+}
+
+/* ================= SMALL TABLET ================= */
+
+@media (max-width: 850px) {
+
+    #janFullCatalog.jc {
+        padding: 25px 16px;
+        scroll-margin-top: 110px;
+    }
+
+    #janFullCatalog .jc-result-bar {
+        scroll-margin-top: 110px;
+    }
+
+    #janFullCatalog .jc-tools {
+        padding: 12px;
+    }
+
+    #janFullCatalog .jc-tools .btn {
+        flex: 1 1 130px;
+    }
+
+    #janFullCatalog .jc-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 600px) {
+
+    #janFullCatalog.jc {
+        padding: 20px 12px;
+        margin: 10px auto;
+        scroll-margin-top: 110px;
+    }
+
+    #janFullCatalog .jc-header {
+        padding: 22px 15px 17px;
+        border-radius: 12px;
+    }
+
+    #janFullCatalog .jc-title {
+        font-size: 1.5rem;
+    }
+
+    #janFullCatalog .jc-description {
+        font-size: .82rem;
+    }
+
+    #janFullCatalog .jc-tools {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+        padding: 10px;
+    }
+
+    #janFullCatalog .jc-search-wrap {
+        grid-column: 1 / -1;
+    }
+
+    #janFullCatalog .jc-tools select {
+        width: 100%;
+        font-size: .78rem;
+        padding: 10px 8px;
+    }
+
+    #janFullCatalog .jc-tools .btn {
+        font-size: .75rem;
+        padding: 9px;
+    }
+
+    #janFullCatalog .jc-categories {
+        gap: 6px;
+    }
+
+    #janFullCatalog .jc-category {
+        min-height: 35px;
+        font-size: .72rem;
+        padding: 7px 11px;
+    }
+
+    #janFullCatalog .jc-result-bar {
+        align-items: center;
+        gap: 8px;
+        scroll-margin-top: 110px;
+    }
+
+    #janFullCatalog .jc-result-count {
+        font-size: .78rem;
+    }
+
+    #janFullCatalog .jc-result-bar .btn {
+        padding: 9px 11px;
+        font-size: .75rem;
+    }
+
+    #janFullCatalog .jc-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+    #janFullCatalog .jc-item {
+        border-radius: 12px;
+    }
+
+    #janFullCatalog .jc-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    #janFullCatalog .jc-body {
+        padding: 10px;
+        gap: 6px;
+    }
+
+    #janFullCatalog .jc-item h3 {
+        font-size: .95rem;
+    }
+
+    #janFullCatalog .jc-item p {
+        font-size: .78rem;
+        line-height: 1.5;
+    }
+
+    #janFullCatalog .jc-tag {
+        font-size: .64rem;
+        padding: 4px 7px;
+    }
+
+    #janFullCatalog .jc-actions {
+        gap: 5px;
+        padding-top: 8px;
+    }
+
+    #janFullCatalog .jc-actions .btn {
+        flex: 1 1 100%;
+        padding: 9px 7px;
+        font-size: .74rem;
+    }
+
+    #janFullCatalog .jan-local-image-label {
+        font-size: .56rem;
+        padding: 3px 5px;
+    }
+
+    #janFullCatalog .jc-pagination {
+        gap: 5px;
+        margin-top: 22px;
+    }
+
+    #janFullCatalog .jc-pagination button {
+        min-width: 32px;
+        min-height: 36px;
+        font-size: .75rem;
+        padding: 7px 9px;
+    }
+
+    #janFullCatalog .jc-disclaimer {
+        font-size: .7rem;
+    }
+}
+
+/* ================= VERY SMALL PHONES ================= */
+
+@media (max-width: 360px) {
+
+    #janFullCatalog .jc-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #janFullCatalog .jc-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    #janFullCatalog .jc-body {
+        padding: 13px;
+    }
+
+    #janFullCatalog .jc-item h3 {
+        font-size: 1.05rem;
+    }
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #janFullCatalog *,
+    #janFullCatalog *::before,
+    #janFullCatalog *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ================= PRINT SUPPORT ================= */
+
+@media print {
+
+    #janFullCatalog .jc-tools,
+    #janFullCatalog .jc-categories,
+    #janFullCatalog .jc-pagination,
+    #janFullCatalog .jc-actions,
+    #janFullCatalog .jc-result-bar button {
+        display: none !important;
+    }
+
+    #janFullCatalog .jc-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    #janFullCatalog .jc-item {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+}
+
+/* ==========================================
+   END OF JANSAHAYAK CATALOG CSS
+========================================== */

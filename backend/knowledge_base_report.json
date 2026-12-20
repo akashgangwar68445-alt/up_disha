@@ -1,0 +1,1223 @@
+{
+    "total_schemes": 70,
+    "updated_in_this_run": 23,
+    "partially_enriched_records": 33,
+    "other_records": 37,
+    "fully_verified": false,
+    "schemes": [
+        {
+            "scheme_id": 1,
+            "name": "PM Kisan Samman Nidhi",
+            "data_status": "partially_enriched",
+            "available_fields": 6,
+            "total_fields": 9,
+            "missing_fields": [
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 2,
+            "name": "Ayushman Bharat PM-JAY",
+            "data_status": "partially_enriched",
+            "available_fields": 7,
+            "total_fields": 9,
+            "missing_fields": [
+                "offline_application",
+                "deadline"
+            ],
+            "missing_hindi_fields": [
+                "eligibility",
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 3,
+            "name": "UP Scholarship",
+            "data_status": "existing",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "benefits",
+                "eligibility",
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 4,
+            "name": "Pradhan Mantri Awas Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 7,
+            "total_fields": 9,
+            "missing_fields": [
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 5,
+            "name": "Mukhyamantri Kanya Sumangala Yojana",
+            "data_status": "existing",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "benefits",
+                "eligibility",
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 6,
+            "name": "Pradhan Mantri Ujjwala Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 8,
+            "total_fields": 9,
+            "missing_fields": [
+                "deadline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 7,
+            "name": "Pradhan Mantri Fasal Bima Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 7,
+            "total_fields": 9,
+            "missing_fields": [
+                "offline_application",
+                "helpline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 8,
+            "name": "PM Vishwakarma Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 7,
+            "total_fields": 9,
+            "missing_fields": [
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 9,
+            "name": "Atal Pension Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 6,
+            "total_fields": 9,
+            "missing_fields": [
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 10,
+            "name": "UP Old Age Pension Scheme",
+            "data_status": "partially_enriched",
+            "available_fields": 7,
+            "total_fields": 9,
+            "missing_fields": [
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 11,
+            "name": "UP Divyang Pension Scheme",
+            "data_status": "existing",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 12,
+            "name": "PM SVANidhi Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 7,
+            "total_fields": 9,
+            "missing_fields": [
+                "offline_application",
+                "helpline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 13,
+            "name": "Pradhan Mantri MUDRA Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 6,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 14,
+            "name": "Prime Minister Employment Generation Programme",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 15,
+            "name": "PM Shram Yogi Maandhan Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 16,
+            "name": "e-Shram Registration",
+            "data_status": "partially_enriched",
+            "available_fields": 8,
+            "total_fields": 9,
+            "missing_fields": [
+                "deadline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 17,
+            "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 18,
+            "name": "Pradhan Mantri Suraksha Bima Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 19,
+            "name": "Pradhan Mantri Jan Dhan Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 20,
+            "name": "Sukanya Samriddhi Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 21,
+            "name": "Pradhan Mantri Matru Vandana Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 22,
+            "name": "Janani Suraksha Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 23,
+            "name": "UP National Family Benefit Scheme",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 24,
+            "name": "One Nation One Ration Card",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 25,
+            "name": "UP ODOP Training and Toolkit Scheme",
+            "data_status": "existing",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 26,
+            "name": "National Apprenticeship Promotion Scheme",
+            "data_status": "existing",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 27,
+            "name": "PM Vidyalaxmi Scheme",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 28,
+            "name": "Soil Health Card Scheme",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 29,
+            "name": "National Agriculture Market eNAM",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 30,
+            "name": "PM Surya Ghar Muft Bijli Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 6,
+            "total_fields": 9,
+            "missing_fields": [
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 31,
+            "name": "UP Widow Pension Scheme",
+            "data_status": "existing",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 32,
+            "name": "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+            "data_status": "partially_enriched",
+            "available_fields": 7,
+            "total_fields": 9,
+            "missing_fields": [
+                "offline_application",
+                "deadline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 33,
+            "name": "Mukhyamantri Yuva Swarojgar Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 34,
+            "name": "Vishwakarma Shram Samman Yojana 2.0",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 35,
+            "name": "ODOP Margin Money Scheme",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 36,
+            "name": "ODOP Marketing Development Assistance",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 37,
+            "name": "CM KAMAL Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana)",
+            "data_status": "partially_enriched",
+            "available_fields": 8,
+            "total_fields": 9,
+            "missing_fields": [
+                "helpline"
+            ],
+            "missing_hindi_fields": [],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 38,
+            "name": "UP Training Scheme for SC ST",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 39,
+            "name": "UP Training Scheme for OBC",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 40,
+            "name": "Hastshilp Kaushal Vikas Training Scheme",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 41,
+            "name": "UP Micro and Small Industries Technical Upgradation Scheme",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 42,
+            "name": "Mukhyamantri Sookshm Udyamee Durghatana Beema Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 43,
+            "name": "Chief Minister Handicrafts Pension Scheme",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 44,
+            "name": "Nandini Krishak Samriddhi Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 45,
+            "name": "Mini Nandini Krishak Samriddhi Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 46,
+            "name": "Mukhyamantri Swadeshi Gau Samvardhan Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 47,
+            "name": "Mukhyamantri Pragatisheel Pashupalak Protsahan Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 48,
+            "name": "Mukhyamantri Krishak Durghatna Kalyan Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 49,
+            "name": "UP BOCW Matritva Shishu Evam Balika Madad Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 50,
+            "name": "UP BOCW Sant Ravidas Shiksha Protsahan Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 51,
+            "name": "UP BOCW Atal Awasiya Vidyalaya Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 52,
+            "name": "UP BOCW Kanya Vivah Sahayata Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 53,
+            "name": "UP BOCW Gambhir Bimari Sahayata Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 54,
+            "name": "UP BOCW Mahatma Gandhi Pension Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 55,
+            "name": "UP BOCW Death and Disability Assistance",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 56,
+            "name": "UP BOCW Skill Development Technical Upgradation and Certification",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 57,
+            "name": "UP Interfaith Marriage Incentive Scheme",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 58,
+            "name": "UP Artificial Limbs and Assistive Devices Scheme",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 59,
+            "name": "ADIP Scheme",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 60,
+            "name": "UP OBC Shadi Anudan",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 61,
+            "name": "PM KUSUM",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 62,
+            "name": "Kisan Credit Card",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 63,
+            "name": "PM Kisan Maandhan Yojana",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 64,
+            "name": "PM Matsya Sampada Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 65,
+            "name": "PM Matsya Kisan Samridhi Sah Yojana",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 66,
+            "name": "National Means cum Merit Scholarship Scheme",
+            "data_status": "partially_enriched",
+            "available_fields": 6,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 67,
+            "name": "PM POSHAN",
+            "data_status": "partially_enriched",
+            "available_fields": 5,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 68,
+            "name": "National Career Service",
+            "data_status": "partially_enriched",
+            "available_fields": 6,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "offline_application",
+                "deadline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 69,
+            "name": "Deendayal Antyodaya Yojana National Rural Livelihoods Mission",
+            "data_status": "discovery_level",
+            "available_fields": 4,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "application_steps",
+                "offline_application",
+                "deadline",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents",
+                "application_steps"
+            ],
+            "verification_required": true
+        },
+        {
+            "scheme_id": 70,
+            "name": "Swami Vivekananda Yuva Sashaktikaran Yojana (DigiShakti)",
+            "data_status": "partially_enriched",
+            "available_fields": 7,
+            "total_fields": 9,
+            "missing_fields": [
+                "documents",
+                "helpline"
+            ],
+            "missing_hindi_fields": [
+                "documents"
+            ],
+            "verification_required": true
+        }
+    ]
+}

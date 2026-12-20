@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#102c4c">
+
+    <title>Live AI Assistant | UP JanSahayak</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="voice_assistant.js" defer></script>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #102c4c;
+        }
+
+        body.dark {
+            background: #091526;
+            color: #f1f5f9;
+        }
+
+        .live-tricolor {
+            height: 5px;
+            background: linear-gradient(
+                to right,
+                #ff9933 33.33%,
+                #ffffff 33.33%,
+                #ffffff 66.66%,
+                #138808 66.66%
+            );
+        }
+
+        /* ================= HEADER ================= */
+
+        .live-header {
+            background: #102c4c;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .live-brand h1 {
+            font-size: 23px;
+            margin: 0 0 5px;
+            color: white;
+        }
+
+        .live-brand p {
+            font-size: 12px;
+            margin: 0;
+            color: #cbd5e1;
+        }
+
+        .live-header-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .live-header-button {
+            padding: 10px 16px;
+            border: 1px solid #ffffff40;
+            border-radius: 8px;
+            background: #ffffff10;
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 13px;
+        }
+
+        .live-header-button:hover {
+            background: #ffffff25;
+        }
+
+        /* ================= MAIN AREA ================= */
+
+        .live-main {
+            max-width: 1250px;
+            margin: auto;
+            padding: 45px 25px;
+        }
+
+        .live-intro {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .live-badge {
+            display: inline-block;
+            background: #e3f3e9;
+            color: #13834b;
+            border-radius: 30px;
+            padding: 8px 16px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .live-intro h2 {
+            font-size: clamp(30px, 5vw, 48px);
+            margin: 18px 0 12px;
+        }
+
+        .live-intro p {
+            color: var(--muted, #64748b);
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .live-layout {
+            display: grid;
+            grid-template-columns:
+                minmax(0, 1.5fr)
+                minmax(0, 1fr);
+            gap: 25px;
+            align-items: start;
+        }
+
+        .live-card {
+            background: var(--surface, white);
+            border: 1px solid var(--border, #e2e8f0);
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 12px 40px #102c4c0c;
+        }
+
+        body.dark .live-card {
+            background: #13243a;
+            border-color: #30445c;
+        }
+
+        /* ================= ASSISTANT ================= */
+
+        #liveVoicePanel {
+            position: relative !important;
+            inset: auto !important;
+            width: 100% !important;
+            max-width: none !important;
+            z-index: auto !important;
+            background: var(--surface, white);
+            text-align: center;
+        }
+
+        .live-assistant-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .live-assistant-top h3 {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        .live-connection-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: var(--muted, #64748b);
+        }
+
+        .live-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #94a3b8;
+        }
+
+        #liveVoicePanel[data-voice-state="connected"]
+        .live-dot,
+
+        #liveVoicePanel[data-voice-state="speaking"]
+        .live-dot {
+            background: #22c55e;
+        }
+
+        #liveVoicePanel[data-voice-state="connecting"]
+        .live-dot {
+            background: #f59e0b;
+        }
+
+        #liveVoicePanel[data-voice-state="error"]
+        .live-dot {
+            background: #ef4444;
+        }
+
+        /* ================= ANIMATED ORB ================= */
+
+        .live-orb-area {
+            min-height: 290px;
+            display: grid;
+            place-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .live-orb-ring {
+            position: absolute;
+            width: 230px;
+            height: 230px;
+            border: 1px solid #13834b30;
+            border-radius: 50%;
+        }
+
+        .live-orb-ring.second {
+            width: 270px;
+            height: 270px;
+            border-color: #13834b18;
+        }
+
+        .voice-orb {
+            position: relative;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: radial-gradient(
+                circle at 30% 25%,
+                #79d8bd,
+                #13834b 50%,
+                #102c4c
+            );
+            box-shadow: 0 15px 50px #13834b35;
+        }
+
+        .voice-orb svg {
+            width: 64px;
+            height: 64px;
+            color: white;
+        }
+
+        .live-wave {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            height: 35px;
+            margin-bottom: 20px;
+        }
+
+        .live-wave span {
+            width: 5px;
+            height: 8px;
+            background: #13834b;
+            border-radius: 10px;
+        }
+
+        #liveVoicePanel[data-voice-state="connected"]
+        .live-wave span,
+
+        #liveVoicePanel[data-voice-state="speaking"]
+        .live-wave span {
+            animation: liveWave 1s infinite ease-in-out;
+        }
+
+        .live-wave span:nth-child(2) {
+            animation-delay: .1s !important;
+        }
+
+        .live-wave span:nth-child(3) {
+            animation-delay: .2s !important;
+        }
+
+        .live-wave span:nth-child(4) {
+            animation-delay: .3s !important;
+        }
+
+        .live-wave span:nth-child(5) {
+            animation-delay: .4s !important;
+        }
+
+        .live-wave span:nth-child(6) {
+            animation-delay: .3s !important;
+        }
+
+        .live-wave span:nth-child(7) {
+            animation-delay: .2s !important;
+        }
+
+        @keyframes liveWave {
+            0%, 100% {
+                height: 8px;
+            }
+            50% {
+                height: 32px;
+            }
+        }
+
+        /* ================= STATUS ================= */
+
+        #liveVoiceStatus {
+            font-size: 15px;
+            line-height: 1.7;
+            min-height: 55px;
+            margin: 10px 0 20px;
+            color: var(--muted, #64748b);
+        }
+
+        .live-language-label {
+            display: block;
+            text-align: left;
+            font-weight: 600;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        #liveVoiceLanguage {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid var(--border, #e2e8f0);
+            border-radius: 10px;
+            background: var(--background, #f4f7fb);
+            color: var(--text, #102c4c);
+            font-size: 15px;
+        }
+
+        .live-controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .live-control-button {
+            border: none;
+            border-radius: 12px;
+            padding: 17px 12px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform .2s;
+        }
+
+        .live-control-button:hover:not(:disabled) {
+            transform: translateY(-2px);
+        }
+
+        #liveVoiceStart {
+            background: #13834b;
+            color: white;
+        }
+
+        #liveVoiceStop {
+            background: #b91c1c;
+            color: white;
+        }
+
+        .live-control-button:disabled {
+            opacity: .4;
+            cursor: not-allowed;
+        }
+
+        .live-privacy {
+            margin-top: 20px;
+            font-size: 12px;
+            color: var(--muted, #64748b);
+            line-height: 1.8;
+        }
+
+        /* ================= INFORMATION ================= */
+
+        .live-side {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .live-side h3 {
+            margin: 0 0 18px;
+            font-size: 19px;
+        }
+
+        .live-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 13px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--border, #e2e8f0);
+        }
+
+        .live-feature:last-child {
+            border-bottom: none;
+        }
+
+        .live-feature-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            background: #e6f4eb;
+            color: #13834b;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+
+        .live-feature strong {
+            font-size: 14px;
+        }
+
+        .live-feature p {
+            font-size: 12px;
+            line-height: 1.7;
+            color: var(--muted, #64748b);
+            margin: 5px 0 0;
+        }
+
+        .live-example {
+            padding: 13px;
+            background: var(--background, #f4f7fb);
+            border: 1px solid var(--border, #e2e8f0);
+            border-radius: 9px;
+            font-size: 13px;
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+
+        .live-notice {
+            padding: 18px;
+            border-left: 4px solid #f28c28;
+            background: var(--surface, white);
+            border-radius: 10px;
+            font-size: 12px;
+            line-height: 1.8;
+            color: var(--muted, #64748b);
+            margin-top: 25px;
+        }
+
+        .live-footer {
+            text-align: center;
+            background: #102c4c;
+            color: #cbd5e1;
+            padding: 24px;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .live-footer a {
+            color: white;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width: 850px) {
+
+            .live-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .live-main {
+                padding: 30px 18px;
+            }
+        }
+
+        @media(max-width: 480px) {
+
+            .live-card {
+                padding: 20px;
+            }
+
+            .live-header {
+                padding: 15px;
+            }
+
+            .live-brand h1 {
+                font-size: 20px;
+            }
+
+            .voice-orb {
+                width: 145px;
+                height: 145px;
+            }
+
+            .live-orb-ring {
+                width: 190px;
+                height: 190px;
+            }
+
+            .live-orb-ring.second {
+                width: 220px;
+                height: 220px;
+            }
+
+            .live-orb-area {
+                min-height: 245px;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+
+            .voice-orb,
+            .live-wave span {
+                animation: none !important;
+            }
+
+            .live-control-button {
+                transition: none;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="live-tricolor"></div>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="live-header">
+
+        <div class="live-brand">
+
+            <h1>UP जनसहायक</h1>
+
+            <p
+                data-en="Independent Student Innovation"
+                data-hi="स्वतंत्र छात्र नवाचार">
+                Independent Student Innovation
+            </p>
+
+        </div>
+
+        <div class="live-header-actions">
+
+            <a href="index.html"
+               class="live-header-button"
+               data-en="← Back to Home"
+               data-hi="← होम पर जाएँ">
+
+                ← Back to Home
+
+            </a>
+
+            <button
+                id="pageLanguageToggle"
+                class="live-header-button"
+                type="button">
+
+                हिन्दी
+
+            </button>
+
+            <button
+                id="pageThemeToggle"
+                class="live-header-button"
+                type="button">
+
+                Dark Mode
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="live-main">
+
+        <section class="live-intro">
+
+            <span
+                class="live-badge"
+                data-en="VOICE-POWERED ASSISTANCE"
+                data-hi="आवाज़ आधारित सहायता">
+
+                VOICE-POWERED ASSISTANCE
+
+            </span>
+
+            <h2
+                data-en="Your AI Voice Assistant"
+                data-hi="आपका AI वॉइस सहायक">
+
+                Your AI Voice Assistant
+
+            </h2>
+
+            <p
+                data-en="Speak naturally and explore government schemes, eligibility requirements and application guidance."
+                data-hi="अपनी भाषा में बोलें और सरकारी योजनाओं, पात्रता तथा आवेदन प्रक्रिया की जानकारी प्राप्त करें।">
+
+                Speak naturally and explore government
+                schemes, eligibility requirements and
+                application guidance.
+
+            </p>
+
+        </section>
+
+
+        <div class="live-layout">
+
+            <!-- ================= LIVE ASSISTANT ================= -->
+
+            <section
+                id="liveVoicePanel"
+                class="live-card"
+                data-voice-state="idle">
+
+                <div class="live-assistant-top">
+
+                    <h3
+                        data-en="Live AI Conversation"
+                        data-hi="लाइव AI बातचीत">
+
+                        Live AI Conversation
+
+                    </h3>
+
+                    <div class="live-connection-label">
+
+                        <span class="live-dot"></span>
+
+                        <span id="connectionLabel">
+
+                            Standby
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= VOICE ORB ================= -->
+
+                <div class="live-orb-area"
+                     aria-hidden="true">
+
+                    <div class="live-orb-ring second"></div>
+
+                    <div class="live-orb-ring"></div>
+
+                    <div class="voice-orb">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.6"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+
+                            <rect
+                                x="9"
+                                y="2"
+                                width="6"
+                                height="12"
+                                rx="3"/>
+
+                            <path
+                                d="M5 10v2a7 7 0 0 0 14 0v-2"/>
+
+                            <path d="M12 19v3"/>
+
+                            <path d="M8 22h8"/>
+
+                        </svg>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= SOUND WAVES ================= -->
+
+                <div class="live-wave"
+                     aria-hidden="true">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+
+                <p
+                    id="liveVoiceStatus"
+                    role="status"
+                    aria-live="polite">
+
+                    Ready to start conversation
+
+                </p>
+
+
+                <!-- ================= LANGUAGE ================= -->
+
+                <label
+                    for="liveVoiceLanguage"
+                    class="live-language-label"
+                    data-en="Preferred Conversation Language"
+                    data-hi="बातचीत की पसंदीदा भाषा">
+
+                    Preferred Conversation Language
+
+                </label>
+
+                <select id="liveVoiceLanguage">
+
+                    <option value="en">
+
+                        English
+
+                    </option>
+
+                    <option value="hi" selected>
+
+                        हिन्दी — Hindi
+
+                    </option>
+
+                    <option value="hinglish">
+
+                        Hinglish
+
+                    </option>
+
+                    <option value="bho">
+
+                        भोजपुरी — Bhojpuri
+
+                    </option>
+
+                    <option value="pa">
+
+                        ਪੰਜਾਬੀ — Punjabi
+
+                    </option>
+
+                    <option value="awa">
+
+                        अवधी — Awadhi
+
+                    </option>
+
+                    <option value="braj">
+
+                        ब्रज भाषा — Braj
+
+                    </option>
+
+                </select>
+
+
+                <!-- ================= CONTROLS ================= -->
+
+                <div class="live-controls">
+
+                    <button
+                        id="liveVoiceStart"
+                        class="live-control-button"
+                        type="button"
+                        data-en="🎙 Start Conversation"
+                        data-hi="🎙 बातचीत शुरू करें">
+
+                        🎙 Start Conversation
+
+                    </button>
+
+                    <button
+                        id="liveVoiceStop"
+                        class="live-control-button"
+                        type="button"
+                        data-en="■ End Conversation"
+                        data-hi="■ बातचीत बंद करें"
+                        disabled>
+
+                        ■ End Conversation
+
+                    </button>
+
+                </div>
+
+
+                <p
+                    class="live-privacy"
+                    data-en="Microphone access is required. Your voice is transmitted to the AI service during conversation. Do not share Aadhaar numbers, OTPs, passwords or banking information."
+                    data-hi="माइक्रोफोन की अनुमति आवश्यक है। बातचीत के दौरान आपकी आवाज AI सेवा को भेजी जाती है। आधार नंबर, OTP, पासवर्ड या बैंक की जानकारी साझा न करें।">
+
+                    Microphone access is required.
+                    Your voice is transmitted to the AI
+                    service during conversation.
+                    Do not share Aadhaar numbers, OTPs,
+                    passwords or banking information.
+
+                </p>
+
+            </section>
+
+
+            <!-- ================= SIDE INFORMATION ================= -->
+
+            <aside class="live-side">
+
+                <section class="live-card">
+
+                    <h3
+                        data-en="How Can I Help You?"
+                        data-hi="मैं आपकी कैसे मदद कर सकता हूँ?">
+
+                        How Can I Help You?
+
+                    </h3>
+
+                    <div class="live-feature">
+
+                        <div class="live-feature-icon">
+
+                            ◉
+
+                        </div>
+
+                        <div>
+
+                            <strong
+                                data-en="Discover Government Schemes"
+                                data-hi="सरकारी योजनाएँ खोजें">
+
+                                Discover Government Schemes
+
+                            </strong>
+
+                            <p
+                                data-en="Explore schemes for farmers, students, women and families."
+                                data-hi="किसानों, छात्रों, महिलाओं और परिवारों के लिए योजनाएँ जानें।">
+
+                                Explore schemes for farmers,
+                                students, women and families.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="live-feature">
+
+                        <div class="live-feature-icon">
+
+                            ✓
+
+                        </div>
+
+                        <div>
+
+                            <strong
+                                data-en="Eligibility Guidance"
+                                data-hi="पात्रता संबंधी जानकारी">
+
+                                Eligibility Guidance
+
+                            </strong>
+
+                            <p
+                                data-en="Understand general eligibility conditions before applying."
+                                data-hi="आवेदन करने से पहले सामान्य पात्रता शर्तें समझें।">
+
+                                Understand general eligibility
+                                conditions before applying.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="live-feature">
+
+                        <div class="live-feature-icon">
+
+                            ▤
+
+                        </div>
+
+                        <div>
+
+                            <strong
+                                data-en="Document Assistance"
+                                data-hi="दस्तावेज सहायता">
+
+                                Document Assistance
+
+                            </strong>
+
+                            <p
+                                data-en="Learn which documents may be required for a scheme."
+                                data-hi="जानें कि किसी योजना के लिए कौन से दस्तावेज आवश्यक हो सकते हैं।">
+
+                                Learn which documents may
+                                be required for a scheme.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="live-feature">
+
+                        <div class="live-feature-icon">
+
+                            ◎
+
+                        </div>
+
+                        <div>
+
+                            <strong
+                                data-en="Multilingual Conversation"
+                                data-hi="बहुभाषी बातचीत">
+
+                                Multilingual Conversation
+
+                            </strong>
+
+                            <p
+                                data-en="Seven language preferences are available. Actual language accuracy depends on the AI model."
+                                data-hi="सात भाषा विकल्प उपलब्ध हैं। वास्तविक भाषा की सटीकता AI मॉडल पर निर्भर करती है।">
+
+                                Seven language preferences
+                                are available. Actual language
+                                accuracy depends on the AI model.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ================= EXAMPLE QUESTIONS ================= -->
+
+                <section class="live-card">
+
+                    <h3
+                        data-en="Try Asking"
+                        data-hi="ये सवाल पूछकर देखें">
+
+                        Try Asking
+
+                    </h3>
+
+                    <div
+                        class="live-example"
+                        data-en="What is PM Kisan Yojana?"
+                        data-hi="पीएम किसान योजना क्या है?">
+
+                        What is PM Kisan Yojana?
+
+                    </div>
+
+                    <div
+                        class="live-example"
+                        data-en="Which scholarships are available for students?"
+                        data-hi="छात्रों के लिए कौन सी छात्रवृत्ति उपलब्ध हैं?">
+
+                        Which scholarships are available
+                        for students?
+
+                    </div>
+
+                    <div
+                        class="live-example"
+                        data-en="What documents are required for Ayushman Bharat?"
+                        data-hi="आयुष्मान भारत के लिए कौन से दस्तावेज चाहिए?">
+
+                        What documents are required
+                        for Ayushman Bharat?
+
+                    </div>
+
+                    <div
+                        class="live-example"
+                        data-en="Tell me about schemes for women in Uttar Pradesh."
+                        data-hi="उत्तर प्रदेश में महिलाओं के लिए योजनाएँ बताइए।">
+
+                        Tell me about schemes for
+                        women in Uttar Pradesh.
+
+                    </div>
+
+                </section>
+
+            </aside>
+
+        </div>
+
+
+        <!-- ================= DISCLAIMER ================= -->
+
+        <div
+            class="live-notice"
+            data-en="UP JanSahayak is an independent student demonstration, not an official government service. Live AI answers may contain errors and are not currently verified through the scheme database. Confirm eligibility, benefits and application requirements on official government portals."
+            data-hi="UP जनसहायक एक स्वतंत्र छात्र डेमो है, आधिकारिक सरकारी सेवा नहीं। लाइव AI के उत्तरों में त्रुटियाँ हो सकती हैं और वर्तमान में योजना डेटाबेस से सत्यापित नहीं हैं। पात्रता, लाभ और आवेदन की जानकारी आधिकारिक सरकारी पोर्टल पर जाँचें।">
+
+            UP JanSahayak is an independent student
+            demonstration, not an official government
+            service. Live AI answers may contain errors
+            and are not currently verified through the
+            scheme database. Confirm eligibility, benefits
+            and application requirements on official
+            government portals.
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="live-footer">
+
+        <p>
+
+            © <span id="liveYear"></span> UP JanSahayak
+
+        </p>
+
+        <p
+            data-en="Student Innovation | Citizen Assistance Prototype"
+            data-hi="छात्र नवाचार | नागरिक सहायता प्रोटोटाइप">
+
+            Student Innovation |
+            Citizen Assistance Prototype
+
+        </p>
+
+        <a
+            href="index.html"
+            data-en="Return to Main Website"
+            data-hi="मुख्य वेबसाइट पर लौटें">
+
+            Return to Main Website
+
+        </a>
+
+    </footer>
+
+
+    <!-- ================= PAGE CONTROLLER ================= -->
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            () => {
+
+                const languageButton =
+                    document.getElementById(
+                        "pageLanguageToggle"
+                    );
+
+                const themeButton =
+                    document.getElementById(
+                        "pageThemeToggle"
+                    );
+
+                const connectionLabel =
+                    document.getElementById(
+                        "connectionLabel"
+                    );
+
+                const voiceLanguage =
+                    document.getElementById(
+                        "liveVoiceLanguage"
+                    );
+
+                let currentLanguage =
+
+                    localStorage.getItem("janLanguage")
+                    === "hi"
+
+                        ? "hi"
+
+                        : "en";
+
+                let currentTheme =
+
+                    localStorage.getItem("janTheme")
+                    === "dark"
+
+                        ? "dark"
+
+                        : "light";
+
+                let currentState = "idle";
+
+
+                // ================= TRANSLATION =================
+
+                function t(en, hi) {
+
+                    return currentLanguage === "hi"
+
+                        ? hi
+
+                        : en;
+                }
+
+
+                // ================= CONNECTION STATUS =================
+
+                function updateConnectionLabel() {
+
+                    const labels = {
+
+                        idle: t(
+                            "Standby",
+                            "तैयार"
+                        ),
+
+                        connecting: t(
+                            "Connecting",
+                            "कनेक्ट हो रहा है"
+                        ),
+
+                        connected: t(
+                            "Connected",
+                            "कनेक्टेड"
+                        ),
+
+                        speaking: t(
+                            "AI Speaking",
+                            "AI बोल रहा है"
+                        ),
+
+                        error: t(
+                            "Connection Error",
+                            "कनेक्शन त्रुटि"
+                        )
+                    };
+
+                    connectionLabel.textContent =
+
+                        labels[currentState]
+
+                        || labels.idle;
+                }
+
+
+                // ================= LANGUAGE =================
+
+                function updateLanguage() {
+
+                    document.documentElement.lang =
+
+                        currentLanguage;
+
+                    document.querySelectorAll(
+                        "[data-en][data-hi]"
+                    ).forEach(element => {
+
+                        element.textContent =
+
+                            currentLanguage === "hi"
+
+                                ? element.dataset.hi
+
+                                : element.dataset.en;
+                    });
+
+                    languageButton.textContent =
+
+                        currentLanguage === "hi"
+
+                            ? "English"
+
+                            : "हिन्दी";
+
+                    updateTheme();
+
+                    updateConnectionLabel();
+                }
+
+
+                // ================= THEME =================
+
+                function updateTheme() {
+
+                    document.body.classList.toggle(
+
+                        "dark",
+
+                        currentTheme === "dark"
+                    );
+
+                    themeButton.textContent =
+
+                        currentTheme === "dark"
+
+                            ? t(
+                                "Light Mode",
+                                "लाइट मोड"
+                            )
+
+                            : t(
+                                "Dark Mode",
+                                "डार्क मोड"
+                            );
+                }
+
+
+                // ================= LANGUAGE BUTTON =================
+
+                languageButton.addEventListener(
+                    "click",
+                    () => {
+
+                        currentLanguage =
+
+                            currentLanguage === "hi"
+
+                                ? "en"
+
+                                : "hi";
+
+                        localStorage.setItem(
+
+                            "janLanguage",
+
+                            currentLanguage
+                        );
+
+                        updateLanguage();
+
+                        window.dispatchEvent(
+
+                            new CustomEvent(
+
+                                "jan:languagechange",
+
+                                {
+
+                                    detail: {
+
+                                        language:
+                                            currentLanguage
+                                    }
+                                }
+                            )
+                        );
+                    }
+                );
+
+
+                // ================= THEME BUTTON =================
+
+                themeButton.addEventListener(
+                    "click",
+                    () => {
+
+                        currentTheme =
+
+                            currentTheme === "dark"
+
+                                ? "light"
+
+                                : "dark";
+
+                        localStorage.setItem(
+
+                            "janTheme",
+
+                            currentTheme
+                        );
+
+                        updateTheme();
+                    }
+                );
+
+
+                // ================= SAVE VOICE LANGUAGE =================
+
+                const savedVoiceLanguage =
+
+                    localStorage.getItem(
+                        "janLiveVoiceLanguage"
+                    );
+
+                const validLanguages = [
+
+                    "en",
+
+                    "hi",
+
+                    "hinglish",
+
+                    "bho",
+
+                    "pa",
+
+                    "awa",
+
+                    "braj"
+                ];
+
+                voiceLanguage.value =
+
+                    validLanguages.includes(
+                        savedVoiceLanguage
+                    )
+
+                        ? savedVoiceLanguage
+
+                        : currentLanguage;
+
+                voiceLanguage.addEventListener(
+                    "change",
+                    () => {
+
+                        localStorage.setItem(
+
+                            "janLiveVoiceLanguage",
+
+                            voiceLanguage.value
+                        );
+                    }
+                );
+
+
+                // ================= LIVE AI STATUS EVENT =================
+
+                window.addEventListener(
+
+                    "jan:livevoicestatus",
+
+                    event => {
+
+                        currentState =
+
+                            event.detail?.state
+
+                            || "idle";
+
+                        updateConnectionLabel();
+                    }
+                );
+
+
+                // ================= INITIALIZATION =================
+
+                document.getElementById(
+                    "liveYear"
+                ).textContent =
+
+                    new Date().getFullYear();
+
+                currentState =
+
+                    document.getElementById(
+                        "liveVoiceStatus"
+                    ).dataset.state
+
+                    || "idle";
+
+                updateLanguage();
+
+                console.log(
+
+                    "JANSAHAYAK FULLSCREEN LIVE AI READY"
+                );
+
+            }
+        );
+
+    </script>
+
+</body>
+</html>
