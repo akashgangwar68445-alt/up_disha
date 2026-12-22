@@ -7,7 +7,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "use strict";
 
-    const API_BASE_URL = "http://127.0.0.1:5000";
+    const API_BASE_URL = "";
+
 
     const $ = id => document.getElementById(id);
 
@@ -3115,7 +3116,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "use strict";
 
-    const API_BASE_URL = "http://127.0.0.1:5000";
+    const API_BASE_URL = "";
 
     const $ = id => document.getElementById(id);
 
@@ -3159,6 +3160,9 @@ document.addEventListener("DOMContentLoaded", () => {
         return Array.from(bytes)
             .map(byte =>
                 byte.toString(16).padStart(2, "0")
+
+
+
             )
             .join("");
     }
