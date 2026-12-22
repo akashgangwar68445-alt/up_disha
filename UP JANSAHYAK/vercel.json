@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "backend/api.py",
+      "use": "@vercel/python"
+    },
+    {
+      "src": "UP JANSAHAYAK/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/backend/api.py"
+    },
+    {
+      "src": "/ws/(.*)",
+      "dest": "/backend/api.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/UP JANSAHAYAK/$1"
+    }
+  ]
+}
