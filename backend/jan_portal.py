@@ -55,8 +55,12 @@ def suggestions(p,rows):
     return sorted(matches,key=lambda r:-r['score'])
 
 def attach(api,connect,cookie,digest):
-    with closing(connect()) as db:
-        db.executescript("""
+    # Vercel Functions have ephemeral local storage. Do not initialize
+    # the local SQLite workspace database during function import.
+    import os
+    if os.getenv('VERCEL') != '1':
+        with closing(connect()) as db:
+            db.executescript("""
         CREATE TABLE IF NOT EXISTS jp_roles(uid INTEGER PRIMARY KEY);
         CREATE TABLE IF NOT EXISTS jp_home(uid INTEGER PRIMARY KEY,fid TEXT UNIQUE,members TEXT,saved TEXT);
         CREATE TABLE IF NOT EXISTS jp_apps(id TEXT PRIMARY KEY,uid INTEGER,member TEXT,scheme TEXT,state TEXT,data TEXT,history TEXT,seen INTEGER,UNIQUE(uid,member,scheme));
