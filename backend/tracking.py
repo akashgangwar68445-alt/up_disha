@@ -292,13 +292,10 @@ def track_application():
 
 def tracking_link(application_id):
 
-    base_url = os.getenv(
-
-        "QR_PUBLIC_BASE_URL",
-
-        "http://127.0.0.1:5000"
-
-    ).rstrip("/")
+    base_url = (
+        os.getenv("QR_PUBLIC_BASE_URL", "").strip().rstrip("/")
+        or request.url_root.rstrip("/")
+    )
 
     return base_url + url_for(
 
