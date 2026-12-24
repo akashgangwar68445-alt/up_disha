@@ -1,4 +1,4 @@
-{
+﻿{
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
   "builds": [
@@ -7,7 +7,7 @@
       "use": "@vercel/python"
     },
     {
-      "src": "UP JANSAHYAK/**/*",
+      "src": "UP JANSAHYAK/**",
       "use": "@vercel/static"
     }
   ],

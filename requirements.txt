@@ -5,4 +5,4 @@ simple-websocket
 google-genai
 python-dotenv
 Werkzeug
-qrcode
+qrcode[pil]
