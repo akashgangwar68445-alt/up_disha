@@ -7,7 +7,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "use strict";
 
-    const API = "http://127.0.0.1:5000";
+    const API = (
+        window.JAN_CONFIG?.API_BASE_URL
+        || (["localhost", "127.0.0.1"].includes(window.location.hostname)
+            ? "http://127.0.0.1:5000"
+            : window.location.origin)
+    ).replace(/\/+$/, "");
 
     const IMAGE_PATH = "assets/jan-premium/";
 
