@@ -29,14 +29,17 @@
 
         // ================= DEPLOYMENT CONFIG =================
 
+        const localHost = ["localhost", "127.0.0.1"].includes(window.location.hostname);
         const API = (
             window.JAN_CONFIG?.API_BASE_URL
-            || "http://127.0.0.1:5000"
+            || (localHost
+                ? window.location.protocol + "//" + window.location.hostname + ":5000"
+                : window.location.origin)
         ).replace(/\/+$/, "");
 
         const WS_BASE = (
             window.JAN_CONFIG?.WS_BASE_URL
-            || API.replace(/^http/, "ws")
+            || API.replace(/^https:/, "wss:").replace(/^http:/, "ws:")
         ).replace(/\/+$/, "");
 
         const INPUT_RATE = 16000;
