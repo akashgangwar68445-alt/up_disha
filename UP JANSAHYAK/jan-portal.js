@@ -52,7 +52,7 @@ async function load(data,done){
  if(busy)return;
  const id=++cycle;busy=true;notice.textContent='Loading…';
  try{
- const r = await fetch('htts://'+location.hostname+'/api/account/workspace', {
+ const r = await fetch('/api/account/workspace', {
     credentials: 'include',
     cache: 'no-store',
     signal: AbortSignal.timeout(12000),
@@ -70,7 +70,7 @@ async function load(data,done){
   if(id!==cycle)return;
   if(!r.ok){if(r.status===409){clear();tabs.replaceChildren();btn(body,'Reload',()=>openDesk())}throw Error(res.error||'Could not save')}
   S=res;notice.textContent='';done();
- }catch(e){if(id===cycle)notice.textContent=e instanceof SyntaxError?'Check the updated Flask server on port 5000.':e.message}
+ }catch(e){if(id===cycle)notice.textContent=e instanceof SyntaxError?'The server returned an invalid response.':e.message}
  finally{if(id===cycle)busy=false}
 }
 function openDesk(page='Home',question=''){
