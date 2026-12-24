@@ -52,8 +52,19 @@ async function load(data,done){
  if(busy)return;
  const id=++cycle;busy=true;notice.textContent='Loading…';
  try{
-  const r=await fetch('http://'+location.hostname+':5000/api/account/workspace',{credentials:'include',cache:'no-store',signal:AbortSignal.timeout(12000),...(data?{method:'POST',headers:{'Content-Type':'application/json','X-Jan-Account':'1'},body:JSON.stringify({...data,key:S.key})}:{})});
-  if(id!==cycle)return;
+ const r = await fetch('htts://'+location.hostname+'/api/account/workspace', {
+    credentials: 'include',
+    cache: 'no-store',
+    signal: AbortSignal.timeout(12000),
+    ...(data ? {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            'X-Jan-Account': '1'
+        },
+        body: JSON.stringify({...data, key: S.key})
+    } : {})
+});
   if(r.status===401){wipe();para(body,'Please sign in to access your private dashboard.');btn(body,'Login',()=>{desk.close();document.getElementById('janAccount')?.click()},true);return}
   const res=await r.json();
   if(id!==cycle)return;
