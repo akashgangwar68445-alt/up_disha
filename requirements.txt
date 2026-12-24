@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+Flask-Sock
+simple-websocket
+google-genai
+python-dotenv
+Werkzeug
