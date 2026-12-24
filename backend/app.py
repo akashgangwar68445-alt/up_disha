@@ -2293,23 +2293,24 @@ def live_voice(ws):
         "Origin", ""
     )
 
-    if urlparse(origin).hostname not in (
+    parsed_origin = urlparse(origin)
+    origin_host = (parsed_origin.hostname or "").lower()
+    request_host = request.host.split(":")[0].lower()
 
-        "127.0.0.1",
+    local_origin = (
+        parsed_origin.scheme == "http"
+        and origin_host in ("127.0.0.1", "localhost", "::1")
+    )
+    secure_same_origin = (
+        parsed_origin.scheme == "https"
+        and origin_host == request_host
+    )
 
-        "localhost",
-
-        "::1"
-
-    ):
-
+    if not (local_origin or secure_same_origin):
         send(
-
             "error",
-
-            message="Only local website connections allowed."
+            message="Live voice must be opened from this website over HTTPS."
         )
-
         return
 
     if not GEMINI_API_KEY:
