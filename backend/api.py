@@ -1,3 +1,9 @@
-from app import app
+﻿import sys
+from pathlib import Path
 
-# Vercel Python serverless entry point
+BACKEND_DIR = str(Path(__file__).resolve().parent)
+
+if BACKEND_DIR not in sys.path:
+    sys.path.insert(0, BACKEND_DIR)
+
+from app import app
