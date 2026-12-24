@@ -15,14 +15,21 @@ class HybridRow(dict):
         self._columns = tuple(self.keys())
 
     def __getitem__(self, key):
-        if isinstance(key, int):
-            key = self._columns[key]
+        if isinstance(key, (int, slice)):
+            return tuple(self.values())[key]
         return super().__getitem__(key)
+
+    def __iter__(self):
+        return iter(self.values())
 
 
 def _postgres_row_factory(cursor):
-    columns = tuple(column.name for column in cursor.description)
-    return lambda values: HybridRow(zip(columns, values))
+    # psycopg calls the factory before executing the query, so defer
+    # reading cursor.description until a row is actually constructed.
+    def make_row(values):
+        columns = tuple(column.name for column in cursor.description)
+        return HybridRow(zip(columns, values))
+    return make_row
 
 
 class PostgresConnection:
