@@ -23,7 +23,7 @@ def install_accounts(app):
     def connect():
         return sqlite3.connect(database, timeout=5)
     if not vercel_environment:
-        with closing(connect()) as db:
+        with closing(connect()) as db, db:
             db.executescript("""
             CREATE TABLE IF NOT EXISTS users(
               id INTEGER PRIMARY KEY, name TEXT NOT NULL,

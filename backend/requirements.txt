@@ -6,3 +6,4 @@ google-genai
 python-dotenv
 Werkzeug
 qrcode[pil]
+psycopg[binary]>=3.2,<4

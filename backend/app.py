@@ -64,6 +64,16 @@ from tracking import tracking_api
 load_dotenv()
 
 app = Flask(__name__)
+
+# Initialize persistent data stores on each serverless cold start.
+# SQLite remains the local-development default; DATABASE_URL selects Neon.
+from database import init_db, sync_schemes, create_demo_data, database_stats
+from database_adapter import using_postgres
+
+init_db()
+if not using_postgres() or database_stats()["schemes"] == 0:
+    sync_schemes()
+create_demo_data()
 from jan_account_service import install_accounts
 install_accounts(app)
 

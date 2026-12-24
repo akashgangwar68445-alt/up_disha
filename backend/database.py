@@ -1,9 +1,9 @@
-import sqlite3
 import json
 import uuid
 
 from pathlib import Path
 from contextlib import contextmanager
+from database_adapter import connect_database, using_postgres
 
 
 # ================ FILE PATHS ================
@@ -20,11 +20,10 @@ SCHEMES_PATH = BASE_DIR / "data" / "schemes.json"
 @contextmanager
 def get_db():
 
-    conn = sqlite3.connect(DB_PATH, timeout=10)
+    conn = connect_database(DB_PATH, timeout=10)
 
-    conn.row_factory = sqlite3.Row
-
-    conn.execute("PRAGMA foreign_keys = ON")
+    if not using_postgres():
+        conn.execute("PRAGMA foreign_keys = ON")
 
     try:
         yield conn
@@ -43,7 +42,7 @@ def get_db():
 def init_db():
 
     # Preserve an invalid empty placeholder file
-    if DB_PATH.exists():
+    if not using_postgres() and DB_PATH.exists():
 
         size = DB_PATH.stat().st_size
 

@@ -59,7 +59,7 @@ def attach(api,connect,cookie,digest):
     # the local SQLite workspace database during function import.
     import os
     if os.getenv('VERCEL') != '1':
-        with closing(connect()) as db:
+        with closing(connect()) as db, db:
             db.executescript("""
         CREATE TABLE IF NOT EXISTS jp_roles(uid INTEGER PRIMARY KEY);
         CREATE TABLE IF NOT EXISTS jp_home(uid INTEGER PRIMARY KEY,fid TEXT UNIQUE,members TEXT,saved TEXT);
