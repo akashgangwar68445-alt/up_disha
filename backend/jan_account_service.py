@@ -131,10 +131,11 @@ def install_accounts(app):
         out.set_cookie(cookie,token,max_age=ttl,httponly=True,samesite="Strict",path="/api/account")
         return out
     import json
-    with closing(connect()) as db, db:
-        db.execute("""CREATE TABLE IF NOT EXISTS citizen_profiles(
-            uid INTEGER PRIMARY KEY REFERENCES users(id), details TEXT NOT NULL,
-            revision INTEGER NOT NULL)""")
+    if not vercel_environment:
+        with closing(connect()) as db, db:
+            db.execute("""CREATE TABLE IF NOT EXISTS citizen_profiles(
+                uid INTEGER PRIMARY KEY REFERENCES users(id), details TEXT NOT NULL,
+                revision INTEGER NOT NULL)""")
 
     @api.route("/profile",methods=["GET","POST"])
     def citizen_profile():
