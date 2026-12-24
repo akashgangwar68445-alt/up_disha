@@ -13,7 +13,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!root) return;
 
-    const API = "http://127.0.0.1:5000";
+    const API = (["localhost", "127.0.0.1"].includes(window.location.hostname)
+        ? "http://127.0.0.1:5000"
+        : window.location.origin);
     const IMAGE_PATH = "assets/jan-premium/";
     const PAGE_SIZE = 12;
 
