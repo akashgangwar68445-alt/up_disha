@@ -49,7 +49,7 @@
     const hi=()=>localStorage.getItem("janLanguage")==="hi";
     const t=(a,b)=>hi()?b:a;
     let user=null, signup=false, version=0, busy=false;
-    const base="http://"+location.hostname+":5000/api/account/";
+    const base="/api/account/";
     async function api(route,body){
       const controller=new AbortController();
       const timer=setTimeout(()=>controller.abort(),10000);
@@ -61,7 +61,7 @@
         return data.user;
       } catch(e){
         if(e instanceof TypeError || e instanceof SyntaxError || e.name==="AbortError")
-          throw new Error("Check Flask on port 5000 and open Live Server on port 5500.");
+          throw new Error("Could not reach the account API. Check the deployed backend configuration.");
         throw e;
       } finally {clearTimeout(timer)}
     }
