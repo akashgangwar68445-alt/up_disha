@@ -1,5 +1,6 @@
 """Local JanSahayak account service. Account data stays outside Live Server."""
 import hashlib
+import os
 import re
 import secrets
 import sqlite3
@@ -12,22 +13,25 @@ from werkzeug.security import generate_password_hash, check_password_hash
 
 def install_accounts(app):
     api = Blueprint("jan_accounts", __name__, url_prefix="/api/account")
+    vercel_environment = os.getenv("VERCEL") == "1"
     folder = Path.home() / ".jansahayak"
-    folder.mkdir(mode=0o700, exist_ok=True)
     database = folder / "accounts.sqlite3"
+    if not vercel_environment:
+        folder.mkdir(mode=0o700, exist_ok=True)
     cookie = "jan_account_v1"
     ttl = 8 * 3600
     def connect():
         return sqlite3.connect(database, timeout=5)
-    with closing(connect()) as db:
-        db.executescript("""
-        CREATE TABLE IF NOT EXISTS users(
-          id INTEGER PRIMARY KEY, name TEXT NOT NULL,
-          email TEXT UNIQUE NOT NULL, password_hash TEXT NOT NULL);
-        CREATE TABLE IF NOT EXISTS sessions(
-          digest TEXT PRIMARY KEY, uid INTEGER NOT NULL, expires INTEGER NOT NULL);
-        CREATE TABLE IF NOT EXISTS attempts(ip TEXT, created INTEGER);
-        """)
+    if not vercel_environment:
+        with closing(connect()) as db:
+            db.executescript("""
+            CREATE TABLE IF NOT EXISTS users(
+              id INTEGER PRIMARY KEY, name TEXT NOT NULL,
+              email TEXT UNIQUE NOT NULL, password_hash TEXT NOT NULL);
+            CREATE TABLE IF NOT EXISTS sessions(
+              digest TEXT PRIMARY KEY, uid INTEGER NOT NULL, expires INTEGER NOT NULL);
+            CREATE TABLE IF NOT EXISTS attempts(ip TEXT, created INTEGER);
+            """)
     def digest(token):
         return hashlib.sha256(token.encode()).hexdigest()
     def allowed():
@@ -43,6 +47,8 @@ def install_accounts(app):
 
     @api.before_request
     def validate():
+        if vercel_environment:
+            return jsonify(error="Citizen accounts are disabled on Vercel until a persistent database is configured."),503
         if request.host.split(':')[0] not in ('localhost','127.0.0.1'):
             return jsonify(error="Use localhost or 127.0.0.1."),403
         if (request.method != "GET" or request.headers.get("Origin")) and not allowed():
