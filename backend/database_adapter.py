@@ -20,8 +20,9 @@ class HybridRow(dict):
         return super().__getitem__(key)
 
 
-def _postgres_row(cursor, values):
-    return HybridRow((column.name, value) for column, value in zip(cursor.description, values))
+def _postgres_row_factory(cursor):
+    columns = tuple(column.name for column in cursor.description)
+    return lambda values: HybridRow(zip(columns, values))
 
 
 class PostgresConnection:
@@ -30,7 +31,7 @@ class PostgresConnection:
         self._connection = psycopg.connect(
             dsn,
             connect_timeout=max(1, int(timeout)),
-            row_factory=_postgres_row,
+            row_factory=_postgres_row_factory,
         )
 
     @staticmethod
