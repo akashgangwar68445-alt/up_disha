@@ -4,3 +4,12 @@
 .env.*
 !.env.example
 backend/.env
+
+__pycache__/
+*.pyc
+.env
+*.db
+jan­sahayak_backup_before_neon/
+neon_migration_backup/
+
+/jansahayak_backup_before_neon/
